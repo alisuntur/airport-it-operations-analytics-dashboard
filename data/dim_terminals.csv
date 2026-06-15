@@ -1,0 +1,6 @@
+﻿terminal_id,terminal_name,terminal_type,capacity_level
+T1,Terminal 1,International,High
+T2,Terminal 2,International,Very High
+DT,Domestic Terminal,Domestic,Medium
+CG,Cargo Area,Cargo,Low
+AO,Airport Operations Center,Operations,Medium

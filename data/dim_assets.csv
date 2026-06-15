@@ -1,0 +1,1801 @@
+﻿asset_id,asset_type,asset_category,terminal_id,zone,install_date,asset_age_months,warranty_status,vendor,is_critical_asset
+AST-00001,Access Role,Access Management,AO,IT Office,2021-11-19,54,Out of Warranty,Vendor A,No
+AST-00002,Scanner,Hardware,DT,Arrival Hall,2021-11-24,53,Out of Warranty,Vendor C,No
+AST-00003,CCTV Camera,Security Systems,AO,IT Office,2025-12-05,4,Under Warranty,Vendor A,No
+AST-00004,Shared Mailbox,Email / Collaboration,DT,Security Checkpoint,2024-06-20,22,Under Warranty,Internal IT,No
+AST-00005,Email Account,Email / Collaboration,DT,Baggage Claim,2025-08-05,8,Under Warranty,OEM Support,Yes
+AST-00006,ERP Module,Business Application,AO,Operations Room,2023-07-26,33,Under Warranty,Vendor A,Yes
+AST-00007,Email Account,Email / Collaboration,T1,Arrival Hall,2023-10-11,31,Out of Warranty,Vendor B,No
+AST-00008,Storage Unit,Server / Database,AO,Server Room,2019-09-21,80,Out of Warranty,Internal IT,No
+AST-00009,Kiosk Printer,Self-Service Kiosk,T1,Departure Gates,2020-02-01,76,Out of Warranty,Vendor A,No
+AST-00010,Kiosk Printer,Self-Service Kiosk,AO,Server Room,2022-10-24,42,Out of Warranty,Vendor C,No
+AST-00011,Identity System,Access Management,CG,Warehouse,2019-03-19,86,Out of Warranty,Vendor B,No
+AST-00012,Kiosk Scanner,Self-Service Kiosk,AO,IT Office,2024-02-28,26,Under Warranty,Internal IT,No
+AST-00013,Access Role,Access Management,T1,Departure Gates,2018-12-23,89,Out of Warranty,Vendor B,No
+AST-00014,Sorter Controller,Baggage Systems,CG,Cargo Office,2023-03-04,38,Out of Warranty,Vendor B,Yes
+AST-00015,Office Printer,Printer,T1,Retail Area,2024-01-28,27,Under Warranty,OEM Support,No
+AST-00016,Check-in Kiosk,Self-Service Kiosk,T2,Arrival Hall,2021-10-01,55,Out of Warranty,Internal IT,No
+AST-00017,Storage Unit,Server / Database,T2,Security Checkpoint,2018-02-23,99,Out of Warranty,Internal IT,No
+AST-00018,FIDS Controller,Flight Information Display,T2,Check-in Hall,2020-08-05,69,Out of Warranty,Vendor B,Yes
+AST-00019,Database Server,Server / Database,T1,Arrival Hall,2020-10-04,67,Out of Warranty,Internal IT,No
+AST-00020,Switch,Network,T1,Passport Control,2024-11-27,17,Under Warranty,Vendor C,No
+AST-00021,FIDS Controller,Flight Information Display,DT,Arrival Hall,2024-03-28,25,Out of Warranty,Vendor B,No
+AST-00022,POS Terminal,POS / Payment,T2,Departure Gates,2022-12-19,40,Out of Warranty,Vendor C,Yes
+AST-00023,Baggage Belt Sensor,Baggage Systems,T1,Baggage Claim,2018-07-23,94,Out of Warranty,Vendor C,Yes
+AST-00024,FIDS Display,Flight Information Display,T1,Arrival Hall,2021-12-08,53,Out of Warranty,Internal IT,No
+AST-00025,Router,Network,T2,Retail Area,2022-02-05,51,Out of Warranty,Vendor C,Yes
+AST-00026,Sorter Controller,Baggage Systems,DT,Check-in Hall,2021-10-16,55,Out of Warranty,Vendor A,No
+AST-00027,Baggage Belt Sensor,Baggage Systems,DT,Security Checkpoint,2024-02-26,26,Under Warranty,Vendor C,Yes
+AST-00028,Desktop PC,Hardware,T1,Retail Area,2020-11-16,66,Out of Warranty,Vendor B,Yes
+AST-00029,Kiosk Printer,Self-Service Kiosk,T1,Baggage Claim,2022-06-12,47,Out of Warranty,Internal IT,No
+AST-00030,Email Account,Email / Collaboration,T2,Security Checkpoint,2019-07-25,82,Out of Warranty,OEM Support,Yes
+AST-00031,Receipt Printer,POS / Payment,AO,Server Room,2020-11-08,66,Out of Warranty,OEM Support,No
+AST-00032,Boarding Pass Printer,Printer,DT,Departure Gates,2021-05-23,60,Out of Warranty,Vendor A,Yes
+AST-00033,Router,Network,DT,Departure Gates,2025-06-27,10,Under Warranty,Vendor C,No
+AST-00034,Access Point,Network,AO,Operations Room,2024-07-30,21,Under Warranty,Internal IT,No
+AST-00035,ERP Module,Business Application,AO,Helpdesk Office,2021-09-06,56,Out of Warranty,Vendor B,Yes
+AST-00036,Access Role,Access Management,T2,Arrival Hall,2025-05-11,11,Under Warranty,Vendor C,Yes
+AST-00037,Boarding Pass Printer,Printer,T1,Arrival Hall,2018-06-22,95,Out of Warranty,Internal IT,Yes
+AST-00038,Peripheral,Hardware,AO,IT Office,2025-03-18,13,Under Warranty,Internal IT,No
+AST-00039,Virtual Server,Server / Database,AO,Helpdesk Office,2019-05-19,84,Out of Warranty,Internal IT,Yes
+AST-00040,Collaboration App,Email / Collaboration,T2,Departure Gates,2020-07-19,70,Out of Warranty,Internal IT,Yes
+AST-00041,Shared Mailbox,Email / Collaboration,T1,Arrival Hall,2025-06-17,10,Under Warranty,Vendor A,No
+AST-00042,Virtual Server,Server / Database,T1,Departure Gates,2022-04-28,48,Out of Warranty,Vendor A,No
+AST-00043,Collaboration App,Email / Collaboration,T1,Security Checkpoint,2021-10-09,55,Out of Warranty,Internal IT,No
+AST-00044,Storage Unit,Server / Database,T1,Check-in Hall,2022-03-23,50,Out of Warranty,Vendor A,No
+AST-00045,Email Account,Email / Collaboration,T2,Baggage Claim,2019-09-26,80,Out of Warranty,Vendor B,Yes
+AST-00046,Switch,Network,DT,Departure Gates,2022-05-02,48,Out of Warranty,Vendor B,No
+AST-00047,Monitor,Hardware,DT,Check-in Hall,2024-06-28,22,Under Warranty,Vendor C,Yes
+AST-00048,Monitor,Hardware,DT,Security Checkpoint,2024-02-16,26,Under Warranty,Internal IT,Yes
+AST-00049,Network Cable,Network,AO,Operations Room,2024-02-14,26,Under Warranty,Vendor A,No
+AST-00050,CCTV Camera,Security Systems,T1,Arrival Hall,2020-07-29,70,Out of Warranty,Vendor C,No
+AST-00051,Baggage Scanner,Baggage Systems,AO,Operations Room,2020-09-20,68,Out of Warranty,Vendor A,No
+AST-00052,Virtual Server,Server / Database,CG,Warehouse,2020-03-22,74,Out of Warranty,Vendor C,Yes
+AST-00053,FIDS Display,Flight Information Display,AO,IT Office,2020-12-17,65,Out of Warranty,Vendor C,No
+AST-00054,FIDS Display,Flight Information Display,CG,Warehouse,2024-07-02,22,Under Warranty,Vendor A,No
+AST-00055,User Account,Access Management,AO,IT Office,2020-12-14,65,Out of Warranty,Internal IT,No
+AST-00056,Boarding Pass Printer,Printer,T1,Check-in Hall,2023-12-11,29,Under Warranty,Vendor B,No
+AST-00057,Collaboration App,Email / Collaboration,T2,Retail Area,2020-09-06,68,Out of Warranty,Internal IT,No
+AST-00058,FIDS Display,Flight Information Display,T1,Baggage Claim,2024-07-02,22,Under Warranty,OEM Support,No
+AST-00059,User Account,Access Management,AO,Server Room,2019-05-26,84,Out of Warranty,Vendor B,No
+AST-00060,Bag Tag Printer,Printer,T2,Retail Area,2020-01-25,76,Out of Warranty,Internal IT,No
+AST-00061,Firewall,Network,T1,Passport Control,2025-11-29,5,Under Warranty,OEM Support,No
+AST-00062,Baggage Scanner,Baggage Systems,DT,Baggage Claim,2024-05-22,23,Under Warranty,Vendor C,No
+AST-00063,POS Terminal,POS / Payment,AO,IT Office,2021-01-11,64,Out of Warranty,Internal IT,No
+AST-00064,Desktop PC,Hardware,T2,Retail Area,2018-03-24,98,Out of Warranty,Vendor A,No
+AST-00065,Access Card Reader,Security Systems,DT,Arrival Hall,2019-03-03,87,Out of Warranty,Vendor A,No
+AST-00066,Access Card Reader,Security Systems,T2,Baggage Claim,2020-03-14,74,Out of Warranty,OEM Support,Yes
+AST-00067,CCTV Camera,Security Systems,T2,Arrival Hall,2022-05-14,48,Out of Warranty,Vendor C,No
+AST-00068,Kiosk Printer,Self-Service Kiosk,T1,Departure Gates,2019-09-04,81,Out of Warranty,Internal IT,No
+AST-00069,Router,Network,DT,Security Checkpoint,2018-02-02,100,Out of Warranty,Vendor C,Yes
+AST-00070,Kiosk Printer,Self-Service Kiosk,CG,Warehouse,2025-04-15,12,Under Warranty,Vendor C,No
+AST-00071,Shared Mailbox,Email / Collaboration,AO,Operations Room,2023-10-08,31,Under Warranty,Internal IT,No
+AST-00072,Baggage Belt Sensor,Baggage Systems,T2,Departure Gates,2019-06-06,84,Out of Warranty,Internal IT,No
+AST-00073,Check-in Kiosk,Self-Service Kiosk,CG,Ramp Access,2024-04-09,25,Under Warranty,Vendor A,Yes
+AST-00074,Check-in Kiosk,Self-Service Kiosk,T2,Security Checkpoint,2024-06-17,22,Under Warranty,Vendor C,No
+AST-00075,Scanner,Hardware,T2,Passport Control,2019-12-27,77,Out of Warranty,Vendor A,Yes
+AST-00076,FIDS Controller,Flight Information Display,T2,Retail Area,2025-07-21,9,Under Warranty,Vendor C,No
+AST-00077,Office Printer,Printer,AO,IT Office,2020-01-23,76,Out of Warranty,Vendor C,No
+AST-00078,X-ray Workstation,Security Systems,T2,Passport Control,2025-02-26,14,Under Warranty,Vendor C,No
+AST-00079,Peripheral,Hardware,DT,Security Checkpoint,2021-11-20,54,Out of Warranty,OEM Support,No
+AST-00080,Receipt Printer,POS / Payment,T2,Baggage Claim,2021-01-07,64,Out of Warranty,Internal IT,Yes
+AST-00081,Access Role,Access Management,CG,Warehouse,2022-11-22,41,Out of Warranty,Internal IT,Yes
+AST-00082,Media Player,Flight Information Display,AO,Server Room,2018-05-16,96,Out of Warranty,Vendor A,Yes
+AST-00083,Media Player,Flight Information Display,DT,Security Checkpoint,2019-05-21,84,Out of Warranty,Internal IT,No
+AST-00084,Access Card Reader,Security Systems,AO,Operations Room,2023-06-28,34,Under Warranty,Vendor C,Yes
+AST-00085,Boarding Pass Printer,Printer,AO,Server Room,2021-01-28,63,Out of Warranty,Vendor C,Yes
+AST-00086,Baggage Scanner,Baggage Systems,AO,IT Office,2019-07-20,82,Out of Warranty,Internal IT,No
+AST-00087,Identity System,Access Management,AO,Operations Room,2020-09-07,68,Out of Warranty,OEM Support,No
+AST-00088,Check-in Kiosk,Self-Service Kiosk,AO,IT Office,2025-01-21,15,Under Warranty,Internal IT,Yes
+AST-00089,Switch,Network,CG,Ramp Access,2024-07-10,22,Under Warranty,Vendor B,No
+AST-00090,FIDS Display,Flight Information Display,AO,Helpdesk Office,2025-12-04,4,Under Warranty,Vendor C,Yes
+AST-00091,Scanner,Hardware,CG,Cargo Office,2022-09-21,43,Out of Warranty,Internal IT,No
+AST-00092,Check-in Kiosk,Self-Service Kiosk,T2,Passport Control,2023-02-28,38,Out of Warranty,Vendor B,No
+AST-00093,Reporting System,Business Application,T1,Check-in Hall,2018-11-04,91,Out of Warranty,Vendor A,No
+AST-00094,CCTV Camera,Security Systems,AO,Operations Room,2023-10-13,31,Under Warranty,Vendor B,Yes
+AST-00095,X-ray Workstation,Security Systems,T1,Departure Gates,2019-09-10,80,Out of Warranty,Vendor A,No
+AST-00096,Peripheral,Hardware,AO,Helpdesk Office,2025-01-11,15,Under Warranty,Internal IT,No
+AST-00097,Backup System,Server / Database,T2,Retail Area,2018-02-14,99,Out of Warranty,Internal IT,Yes
+AST-00098,Receipt Printer,POS / Payment,T1,Check-in Hall,2019-05-30,84,Out of Warranty,Vendor C,Yes
+AST-00099,Sorter Controller,Baggage Systems,T2,Security Checkpoint,2024-04-04,25,Out of Warranty,Vendor A,Yes
+AST-00100,Switch,Network,AO,Server Room,2020-08-14,69,Out of Warranty,Vendor A,Yes
+AST-00101,Firewall,Network,DT,Baggage Claim,2020-03-24,74,Out of Warranty,Vendor C,No
+AST-00102,FIDS Controller,Flight Information Display,AO,Server Room,2023-06-27,34,Out of Warranty,Vendor B,No
+AST-00103,X-ray Workstation,Security Systems,T2,Security Checkpoint,2025-11-20,5,Under Warranty,Internal IT,No
+AST-00104,Email Account,Email / Collaboration,T1,Retail Area,2022-02-24,50,Out of Warranty,Vendor B,Yes
+AST-00105,Baggage Belt Sensor,Baggage Systems,DT,Arrival Hall,2022-11-08,42,Under Warranty,Vendor A,No
+AST-00106,Access Role,Access Management,T1,Baggage Claim,2018-05-19,96,Out of Warranty,Vendor C,No
+AST-00107,Backup System,Server / Database,AO,Server Room,2023-07-20,33,Under Warranty,Vendor C,Yes
+AST-00108,FIDS Display,Flight Information Display,T1,Passport Control,2024-05-01,24,Under Warranty,Internal IT,No
+AST-00109,Baggage Scanner,Baggage Systems,T1,Arrival Hall,2024-10-09,18,Under Warranty,OEM Support,No
+AST-00110,Switch,Network,T2,Arrival Hall,2025-12-06,4,Under Warranty,Internal IT,No
+AST-00111,Kiosk Printer,Self-Service Kiosk,AO,Operations Room,2018-01-11,101,Out of Warranty,Internal IT,No
+AST-00112,Sorter Controller,Baggage Systems,DT,Departure Gates,2022-01-15,52,Out of Warranty,Vendor B,Yes
+AST-00113,Sorter Controller,Baggage Systems,T1,Departure Gates,2024-03-19,25,Under Warranty,Internal IT,No
+AST-00114,Shared Mailbox,Email / Collaboration,AO,IT Office,2020-07-14,70,Out of Warranty,Vendor B,No
+AST-00115,Access Point,Network,T1,Baggage Claim,2019-10-30,79,Out of Warranty,Vendor A,No
+AST-00116,Office Printer,Printer,T2,Arrival Hall,2018-01-04,101,Out of Warranty,Vendor C,No
+AST-00117,Office Printer,Printer,T1,Passport Control,2024-04-23,24,Out of Warranty,Internal IT,No
+AST-00118,CCTV Camera,Security Systems,CG,Warehouse,2019-06-12,83,Out of Warranty,OEM Support,Yes
+AST-00119,Kiosk Printer,Self-Service Kiosk,T2,Arrival Hall,2023-07-25,33,Under Warranty,Vendor C,No
+AST-00120,X-ray Workstation,Security Systems,T2,Baggage Claim,2018-02-28,99,Out of Warranty,Vendor C,Yes
+AST-00121,Bag Tag Printer,Printer,AO,Server Room,2020-07-06,70,Out of Warranty,OEM Support,Yes
+AST-00122,Access Point,Network,AO,Operations Room,2023-03-06,38,Out of Warranty,Vendor C,No
+AST-00123,Airport App,Business Application,T2,Check-in Hall,2024-12-03,17,Under Warranty,OEM Support,No
+AST-00124,X-ray Workstation,Security Systems,AO,IT Office,2021-10-06,55,Out of Warranty,Internal IT,No
+AST-00125,Bag Tag Printer,Printer,T2,Check-in Hall,2023-07-02,34,Under Warranty,Internal IT,No
+AST-00126,Access Card Reader,Security Systems,T2,Check-in Hall,2018-12-07,90,Out of Warranty,Vendor C,No
+AST-00127,Email Account,Email / Collaboration,AO,Operations Room,2022-03-01,50,Out of Warranty,OEM Support,No
+AST-00128,Access Role,Access Management,T2,Passport Control,2025-12-19,4,Under Warranty,Internal IT,Yes
+AST-00129,Identity System,Access Management,T1,Passport Control,2018-04-24,97,Out of Warranty,Vendor C,No
+AST-00130,Kiosk Printer,Self-Service Kiosk,AO,Operations Room,2024-11-19,17,Under Warranty,Internal IT,Yes
+AST-00131,Bag Tag Printer,Printer,DT,Baggage Claim,2021-01-07,64,Out of Warranty,Internal IT,No
+AST-00132,Receipt Printer,POS / Payment,T1,Security Checkpoint,2020-02-03,75,Out of Warranty,Vendor A,No
+AST-00133,Access Card Reader,Security Systems,DT,Departure Gates,2019-03-21,86,Out of Warranty,Internal IT,No
+AST-00134,Boarding Pass Printer,Printer,CG,Cargo Office,2021-12-05,53,Out of Warranty,Internal IT,No
+AST-00135,Network Cable,Network,T1,Security Checkpoint,2023-12-12,29,Out of Warranty,Vendor A,Yes
+AST-00136,Collaboration App,Email / Collaboration,T1,Check-in Hall,2020-08-09,69,Out of Warranty,Vendor A,No
+AST-00137,Access Point,Network,DT,Baggage Claim,2024-11-16,17,Under Warranty,Internal IT,No
+AST-00138,Email Account,Email / Collaboration,T1,Security Checkpoint,2022-07-19,46,Out of Warranty,Vendor C,No
+AST-00139,Boarding Pass Printer,Printer,DT,Security Checkpoint,2020-07-19,70,Out of Warranty,Vendor B,No
+AST-00140,Storage Unit,Server / Database,AO,Operations Room,2018-11-23,90,Out of Warranty,Vendor B,No
+AST-00141,Peripheral,Hardware,T1,Baggage Claim,2019-10-29,79,Out of Warranty,Vendor C,No
+AST-00142,Boarding Pass Printer,Printer,T2,Arrival Hall,2020-01-23,76,Out of Warranty,OEM Support,No
+AST-00143,FIDS Controller,Flight Information Display,DT,Arrival Hall,2020-05-02,73,Out of Warranty,Vendor B,No
+AST-00144,Email Account,Email / Collaboration,DT,Departure Gates,2022-10-27,42,Out of Warranty,Internal IT,No
+AST-00145,Kiosk Printer,Self-Service Kiosk,T2,Baggage Claim,2018-12-30,89,Out of Warranty,Vendor A,No
+AST-00146,Access Role,Access Management,T2,Check-in Hall,2025-09-10,7,Under Warranty,Internal IT,No
+AST-00147,Network Cable,Network,T1,Arrival Hall,2023-05-14,36,Out of Warranty,Internal IT,No
+AST-00148,FIDS Display,Flight Information Display,T1,Security Checkpoint,2023-01-12,40,Out of Warranty,Internal IT,No
+AST-00149,Shared Mailbox,Email / Collaboration,T2,Retail Area,2020-10-23,67,Out of Warranty,Vendor B,No
+AST-00150,Access Point,Network,T1,Baggage Claim,2021-10-16,55,Out of Warranty,Vendor A,No
+AST-00151,Media Player,Flight Information Display,T2,Arrival Hall,2024-02-03,27,Under Warranty,Vendor A,No
+AST-00152,Media Player,Flight Information Display,T2,Retail Area,2019-10-25,79,Out of Warranty,Internal IT,No
+AST-00153,Thin Client,Hardware,T2,Arrival Hall,2021-10-26,54,Out of Warranty,Vendor C,No
+AST-00154,Check-in Kiosk,Self-Service Kiosk,AO,Helpdesk Office,2023-05-30,35,Under Warranty,Vendor A,No
+AST-00155,Identity System,Access Management,T1,Retail Area,2021-04-03,61,Out of Warranty,OEM Support,No
+AST-00156,Scanner,Hardware,T2,Retail Area,2019-05-26,84,Out of Warranty,Vendor C,No
+AST-00157,Payment Gateway,POS / Payment,T1,Baggage Claim,2020-03-11,74,Out of Warranty,Vendor B,No
+AST-00158,Office Printer,Printer,AO,Helpdesk Office,2021-02-15,63,Out of Warranty,Vendor B,No
+AST-00159,Backup System,Server / Database,T1,Check-in Hall,2020-01-11,76,Out of Warranty,Internal IT,No
+AST-00160,Firewall,Network,AO,Operations Room,2019-06-04,84,Out of Warranty,OEM Support,No
+AST-00161,Bag Tag Printer,Printer,T2,Baggage Claim,2020-07-20,70,Out of Warranty,OEM Support,No
+AST-00162,Shared Mailbox,Email / Collaboration,AO,IT Office,2023-05-01,36,Out of Warranty,Vendor C,No
+AST-00163,Scanner,Hardware,T2,Arrival Hall,2021-03-28,62,Out of Warranty,Vendor A,Yes
+AST-00164,POS Terminal,POS / Payment,AO,Server Room,2023-06-21,34,Under Warranty,Internal IT,No
+AST-00165,POS Terminal,POS / Payment,AO,Server Room,2021-11-24,53,Out of Warranty,Vendor B,No
+AST-00166,Media Player,Flight Information Display,T1,Arrival Hall,2023-05-17,36,Out of Warranty,Vendor B,No
+AST-00167,FIDS Display,Flight Information Display,T2,Security Checkpoint,2021-12-15,53,Out of Warranty,Internal IT,No
+AST-00168,Router,Network,T1,Passport Control,2024-02-24,26,Under Warranty,Internal IT,No
+AST-00169,X-ray Workstation,Security Systems,AO,Helpdesk Office,2021-10-20,55,Out of Warranty,Internal IT,No
+AST-00170,Identity System,Access Management,T1,Retail Area,2021-11-03,54,Out of Warranty,Internal IT,No
+AST-00171,Firewall,Network,T1,Passport Control,2024-01-27,27,Under Warranty,Vendor C,No
+AST-00172,Media Player,Flight Information Display,T2,Arrival Hall,2024-03-06,26,Under Warranty,Vendor C,No
+AST-00173,Office Printer,Printer,CG,Ramp Access,2019-12-15,77,Out of Warranty,Vendor C,No
+AST-00174,Reporting System,Business Application,T2,Departure Gates,2024-10-24,18,Under Warranty,Vendor C,No
+AST-00175,ERP Module,Business Application,T2,Arrival Hall,2023-12-20,28,Out of Warranty,Vendor A,No
+AST-00176,Collaboration App,Email / Collaboration,T2,Arrival Hall,2024-12-01,17,Under Warranty,Vendor A,Yes
+AST-00177,Payment Gateway,POS / Payment,T1,Arrival Hall,2023-10-20,30,Under Warranty,Vendor C,No
+AST-00178,Workflow App,Business Application,T2,Passport Control,2018-03-05,99,Out of Warranty,Vendor B,Yes
+AST-00179,Access Card Reader,Security Systems,T2,Security Checkpoint,2018-02-26,99,Out of Warranty,Vendor B,No
+AST-00180,Sorter Controller,Baggage Systems,DT,Check-in Hall,2025-01-25,15,Under Warranty,Vendor A,No
+AST-00181,Check-in Kiosk,Self-Service Kiosk,AO,Operations Room,2023-06-25,34,Under Warranty,Internal IT,No
+AST-00182,Kiosk Scanner,Self-Service Kiosk,T1,Baggage Claim,2024-02-19,26,Under Warranty,Vendor B,No
+AST-00183,Sorter Controller,Baggage Systems,AO,IT Office,2023-03-18,38,Out of Warranty,Vendor C,Yes
+AST-00184,Access Card Reader,Security Systems,T2,Departure Gates,2019-03-04,87,Out of Warranty,OEM Support,Yes
+AST-00185,Baggage Scanner,Baggage Systems,T1,Check-in Hall,2018-08-11,94,Out of Warranty,Vendor B,No
+AST-00186,Office Printer,Printer,AO,Operations Room,2021-05-18,60,Out of Warranty,Internal IT,No
+AST-00187,Kiosk Scanner,Self-Service Kiosk,T2,Passport Control,2023-04-28,36,Under Warranty,Internal IT,No
+AST-00188,Router,Network,AO,Server Room,2020-06-19,71,Out of Warranty,Vendor B,No
+AST-00189,Media Player,Flight Information Display,T2,Security Checkpoint,2021-02-08,63,Out of Warranty,Vendor B,No
+AST-00190,Workflow App,Business Application,T2,Passport Control,2025-03-25,13,Under Warranty,Vendor B,Yes
+AST-00191,Shared Mailbox,Email / Collaboration,T2,Security Checkpoint,2025-06-02,11,Under Warranty,Internal IT,Yes
+AST-00192,Sorter Controller,Baggage Systems,DT,Check-in Hall,2024-10-16,18,Under Warranty,Internal IT,No
+AST-00193,X-ray Workstation,Security Systems,DT,Security Checkpoint,2019-07-18,82,Out of Warranty,Vendor B,Yes
+AST-00194,User Account,Access Management,DT,Departure Gates,2019-01-17,88,Out of Warranty,Vendor A,No
+AST-00195,POS Terminal,POS / Payment,T1,Security Checkpoint,2023-11-01,30,Out of Warranty,Vendor A,No
+AST-00196,Bag Tag Printer,Printer,DT,Check-in Hall,2022-10-03,43,Out of Warranty,Vendor B,Yes
+AST-00197,Kiosk Scanner,Self-Service Kiosk,T2,Retail Area,2022-04-05,49,Out of Warranty,Vendor C,No
+AST-00198,Backup System,Server / Database,T1,Departure Gates,2021-08-16,57,Out of Warranty,Vendor A,No
+AST-00199,Peripheral,Hardware,CG,Cargo Office,2018-04-14,97,Out of Warranty,Vendor A,Yes
+AST-00200,Payment Gateway,POS / Payment,T1,Departure Gates,2020-06-06,71,Out of Warranty,Internal IT,No
+AST-00201,Airport App,Business Application,T2,Retail Area,2022-07-14,46,Out of Warranty,Vendor A,No
+AST-00202,Workflow App,Business Application,T1,Check-in Hall,2021-02-13,63,Out of Warranty,Vendor C,No
+AST-00203,Access Role,Access Management,T1,Arrival Hall,2020-01-12,76,Out of Warranty,Internal IT,No
+AST-00204,Firewall,Network,CG,Warehouse,2020-02-11,75,Out of Warranty,Vendor A,No
+AST-00205,Access Card Reader,Security Systems,CG,Warehouse,2019-04-07,86,Out of Warranty,Internal IT,No
+AST-00206,Peripheral,Hardware,AO,Helpdesk Office,2019-01-19,88,Out of Warranty,Internal IT,No
+AST-00207,Shared Mailbox,Email / Collaboration,T1,Baggage Claim,2020-08-10,69,Out of Warranty,Internal IT,Yes
+AST-00208,Virtual Server,Server / Database,T2,Baggage Claim,2019-01-04,89,Out of Warranty,Vendor C,No
+AST-00209,Thin Client,Hardware,DT,Security Checkpoint,2019-07-15,82,Out of Warranty,Internal IT,Yes
+AST-00210,Access Role,Access Management,AO,Helpdesk Office,2024-06-07,23,Under Warranty,Vendor C,No
+AST-00211,Email Account,Email / Collaboration,DT,Departure Gates,2022-03-18,50,Out of Warranty,Vendor C,Yes
+AST-00212,Kiosk Printer,Self-Service Kiosk,T1,Retail Area,2022-10-13,43,Out of Warranty,OEM Support,No
+AST-00213,POS Terminal,POS / Payment,AO,Operations Room,2024-05-28,23,Under Warranty,Internal IT,No
+AST-00214,Virtual Server,Server / Database,AO,Server Room,2021-04-23,61,Out of Warranty,Vendor B,No
+AST-00215,FIDS Display,Flight Information Display,AO,Helpdesk Office,2019-11-15,78,Out of Warranty,Internal IT,Yes
+AST-00216,CCTV Camera,Security Systems,T2,Check-in Hall,2019-09-09,80,Out of Warranty,Vendor A,Yes
+AST-00217,Media Player,Flight Information Display,T2,Passport Control,2024-12-08,16,Under Warranty,Vendor C,No
+AST-00218,Baggage Scanner,Baggage Systems,T2,Passport Control,2025-03-06,14,Under Warranty,Internal IT,No
+AST-00219,Identity System,Access Management,T1,Passport Control,2022-04-28,48,Out of Warranty,Vendor A,No
+AST-00220,Access Card Reader,Security Systems,AO,Server Room,2021-03-20,62,Out of Warranty,Vendor A,Yes
+AST-00221,User Account,Access Management,T2,Arrival Hall,2024-08-03,21,Under Warranty,Vendor B,Yes
+AST-00222,Scanner,Hardware,T2,Retail Area,2023-11-20,29,Under Warranty,Internal IT,No
+AST-00223,Sorter Controller,Baggage Systems,AO,Operations Room,2021-06-10,59,Out of Warranty,Vendor B,No
+AST-00224,User Account,Access Management,DT,Baggage Claim,2023-04-17,37,Under Warranty,Internal IT,No
+AST-00225,Collaboration App,Email / Collaboration,DT,Arrival Hall,2025-01-25,15,Under Warranty,Internal IT,No
+AST-00226,Firewall,Network,T2,Security Checkpoint,2025-06-18,10,Under Warranty,Vendor B,No
+AST-00227,User Account,Access Management,AO,Helpdesk Office,2024-03-04,26,Out of Warranty,Internal IT,Yes
+AST-00228,Kiosk Scanner,Self-Service Kiosk,T2,Passport Control,2023-12-13,29,Under Warranty,Vendor A,No
+AST-00229,Storage Unit,Server / Database,T1,Passport Control,2024-01-18,27,Out of Warranty,Vendor C,Yes
+AST-00230,Workflow App,Business Application,DT,Departure Gates,2024-05-18,23,Under Warranty,OEM Support,No
+AST-00231,Email Account,Email / Collaboration,T2,Retail Area,2023-10-23,30,Under Warranty,Internal IT,No
+AST-00232,Thin Client,Hardware,T2,Baggage Claim,2024-10-10,18,Under Warranty,Vendor A,No
+AST-00233,FIDS Display,Flight Information Display,DT,Baggage Claim,2019-09-12,80,Out of Warranty,Internal IT,No
+AST-00234,X-ray Workstation,Security Systems,AO,Server Room,2025-08-23,8,Under Warranty,Internal IT,No
+AST-00235,Baggage Scanner,Baggage Systems,T2,Check-in Hall,2019-06-25,83,Out of Warranty,Vendor A,No
+AST-00236,Baggage Scanner,Baggage Systems,T2,Retail Area,2020-05-12,72,Out of Warranty,Vendor A,No
+AST-00237,Payment Gateway,POS / Payment,T1,Arrival Hall,2022-09-02,44,Out of Warranty,Vendor C,No
+AST-00238,Sorter Controller,Baggage Systems,T2,Security Checkpoint,2023-11-06,30,Under Warranty,Vendor B,No
+AST-00239,Access Role,Access Management,T2,Departure Gates,2024-09-25,19,Under Warranty,Vendor B,Yes
+AST-00240,Peripheral,Hardware,AO,Server Room,2020-02-15,75,Out of Warranty,Vendor A,No
+AST-00241,Network Cable,Network,T1,Passport Control,2022-11-10,42,Under Warranty,Vendor A,No
+AST-00242,Reporting System,Business Application,T1,Arrival Hall,2020-04-22,73,Out of Warranty,Vendor A,No
+AST-00243,Firewall,Network,T1,Departure Gates,2023-10-27,30,Out of Warranty,Internal IT,No
+AST-00244,Thin Client,Hardware,DT,Baggage Claim,2019-01-27,88,Out of Warranty,Internal IT,No
+AST-00245,Bag Tag Printer,Printer,T2,Security Checkpoint,2024-04-30,24,Under Warranty,Internal IT,No
+AST-00246,X-ray Workstation,Security Systems,DT,Baggage Claim,2018-12-08,90,Out of Warranty,Internal IT,No
+AST-00247,Router,Network,T2,Passport Control,2018-12-19,89,Out of Warranty,Vendor A,No
+AST-00248,Switch,Network,T1,Check-in Hall,2018-05-13,97,Out of Warranty,Vendor A,No
+AST-00249,Office Printer,Printer,DT,Departure Gates,2018-09-06,93,Out of Warranty,Vendor B,No
+AST-00250,Virtual Server,Server / Database,T1,Security Checkpoint,2023-06-13,35,Out of Warranty,Vendor C,No
+AST-00251,Database Server,Server / Database,AO,IT Office,2022-05-04,48,Out of Warranty,Vendor C,No
+AST-00252,Kiosk Scanner,Self-Service Kiosk,DT,Departure Gates,2023-04-07,37,Out of Warranty,Vendor A,No
+AST-00253,Access Point,Network,T2,Baggage Claim,2020-02-04,75,Out of Warranty,Vendor C,No
+AST-00254,FIDS Display,Flight Information Display,DT,Arrival Hall,2020-08-19,69,Out of Warranty,Vendor C,No
+AST-00255,Boarding Pass Printer,Printer,AO,Helpdesk Office,2021-10-10,55,Out of Warranty,Internal IT,No
+AST-00256,Desktop PC,Hardware,T2,Check-in Hall,2022-08-25,44,Out of Warranty,Internal IT,No
+AST-00257,Identity System,Access Management,T1,Arrival Hall,2021-09-27,55,Out of Warranty,Vendor A,No
+AST-00258,Access Role,Access Management,DT,Baggage Claim,2023-09-21,31,Out of Warranty,OEM Support,No
+AST-00259,Payment Gateway,POS / Payment,T2,Passport Control,2022-11-21,41,Under Warranty,Vendor A,Yes
+AST-00260,Workflow App,Business Application,T1,Passport Control,2025-01-10,15,Under Warranty,Internal IT,Yes
+AST-00261,FIDS Display,Flight Information Display,AO,Server Room,2022-05-05,48,Out of Warranty,Internal IT,No
+AST-00262,Backup System,Server / Database,DT,Check-in Hall,2021-08-31,56,Out of Warranty,Vendor B,No
+AST-00263,Office Printer,Printer,T2,Security Checkpoint,2021-04-12,61,Out of Warranty,Vendor B,No
+AST-00264,Airport App,Business Application,T2,Retail Area,2020-10-20,67,Out of Warranty,Vendor A,No
+AST-00265,Thin Client,Hardware,AO,Server Room,2020-04-21,73,Out of Warranty,Internal IT,No
+AST-00266,Shared Mailbox,Email / Collaboration,T2,Check-in Hall,2024-09-23,19,Under Warranty,Vendor B,No
+AST-00267,POS Terminal,POS / Payment,AO,Operations Room,2020-09-10,68,Out of Warranty,Vendor A,No
+AST-00268,Collaboration App,Email / Collaboration,T1,Passport Control,2025-07-06,9,Under Warranty,Internal IT,No
+AST-00269,Workflow App,Business Application,T1,Check-in Hall,2020-04-02,74,Out of Warranty,Vendor B,No
+AST-00270,Access Point,Network,T2,Baggage Claim,2024-05-18,23,Under Warranty,OEM Support,Yes
+AST-00271,POS Terminal,POS / Payment,T1,Passport Control,2019-07-03,83,Out of Warranty,Vendor A,Yes
+AST-00272,Sorter Controller,Baggage Systems,T2,Arrival Hall,2025-12-18,4,Under Warranty,Vendor C,No
+AST-00273,FIDS Controller,Flight Information Display,CG,Cargo Office,2021-06-27,58,Out of Warranty,Vendor A,No
+AST-00274,Workflow App,Business Application,DT,Security Checkpoint,2018-04-02,98,Out of Warranty,Vendor A,No
+AST-00275,X-ray Workstation,Security Systems,T2,Security Checkpoint,2018-09-15,92,Out of Warranty,Vendor A,Yes
+AST-00276,Scanner,Hardware,AO,Helpdesk Office,2018-12-17,89,Out of Warranty,Vendor B,Yes
+AST-00277,Access Role,Access Management,CG,Warehouse,2025-12-17,4,Under Warranty,Vendor C,No
+AST-00278,FIDS Controller,Flight Information Display,AO,IT Office,2022-03-17,50,Out of Warranty,Vendor B,No
+AST-00279,Email Account,Email / Collaboration,CG,Ramp Access,2020-03-08,74,Out of Warranty,Vendor B,No
+AST-00280,Office Printer,Printer,DT,Baggage Claim,2020-11-27,66,Out of Warranty,Vendor A,No
+AST-00281,Collaboration App,Email / Collaboration,AO,Server Room,2022-04-14,49,Out of Warranty,Vendor A,Yes
+AST-00282,Kiosk Scanner,Self-Service Kiosk,DT,Baggage Claim,2022-07-30,45,Out of Warranty,OEM Support,No
+AST-00283,Baggage Belt Sensor,Baggage Systems,DT,Arrival Hall,2023-10-05,31,Under Warranty,Vendor B,No
+AST-00284,Desktop PC,Hardware,T2,Security Checkpoint,2024-07-20,21,Under Warranty,Vendor A,No
+AST-00285,Sorter Controller,Baggage Systems,CG,Cargo Office,2022-08-14,45,Under Warranty,Vendor A,No
+AST-00286,Desktop PC,Hardware,T2,Security Checkpoint,2022-09-23,43,Under Warranty,OEM Support,No
+AST-00287,Kiosk Printer,Self-Service Kiosk,T1,Departure Gates,2022-02-08,51,Out of Warranty,Vendor B,No
+AST-00288,POS Terminal,POS / Payment,DT,Check-in Hall,2020-12-02,65,Out of Warranty,Vendor B,No
+AST-00289,FIDS Controller,Flight Information Display,T2,Passport Control,2020-08-14,69,Out of Warranty,Vendor B,No
+AST-00290,Peripheral,Hardware,AO,Operations Room,2023-12-03,29,Out of Warranty,Internal IT,No
+AST-00291,Thin Client,Hardware,AO,Operations Room,2023-01-16,40,Out of Warranty,Internal IT,Yes
+AST-00292,Kiosk Scanner,Self-Service Kiosk,T1,Arrival Hall,2023-07-10,34,Under Warranty,Vendor A,Yes
+AST-00293,POS Terminal,POS / Payment,DT,Arrival Hall,2020-06-13,71,Out of Warranty,Vendor B,Yes
+AST-00294,Email Account,Email / Collaboration,DT,Security Checkpoint,2024-12-03,17,Under Warranty,Vendor A,No
+AST-00295,Office Printer,Printer,DT,Security Checkpoint,2021-03-04,62,Out of Warranty,Vendor B,Yes
+AST-00296,Monitor,Hardware,T1,Baggage Claim,2023-07-19,33,Under Warranty,Vendor B,No
+AST-00297,Workflow App,Business Application,T2,Passport Control,2024-07-23,21,Under Warranty,Internal IT,No
+AST-00298,Airport App,Business Application,T2,Security Checkpoint,2021-09-04,56,Out of Warranty,Vendor C,No
+AST-00299,Email Account,Email / Collaboration,DT,Baggage Claim,2019-07-21,82,Out of Warranty,Vendor C,No
+AST-00300,Payment Gateway,POS / Payment,AO,Operations Room,2019-08-12,81,Out of Warranty,Vendor A,Yes
+AST-00301,Storage Unit,Server / Database,T2,Passport Control,2025-05-14,11,Under Warranty,Vendor C,Yes
+AST-00302,Network Cable,Network,AO,IT Office,2023-06-02,35,Under Warranty,Internal IT,No
+AST-00303,Monitor,Hardware,CG,Warehouse,2025-09-18,7,Under Warranty,Vendor C,Yes
+AST-00304,POS Terminal,POS / Payment,T1,Retail Area,2018-01-28,100,Out of Warranty,Internal IT,No
+AST-00305,Shared Mailbox,Email / Collaboration,DT,Security Checkpoint,2024-12-15,16,Under Warranty,Internal IT,No
+AST-00306,Check-in Kiosk,Self-Service Kiosk,T2,Baggage Claim,2025-10-15,6,Under Warranty,Vendor A,Yes
+AST-00307,Collaboration App,Email / Collaboration,T2,Arrival Hall,2025-07-04,10,Under Warranty,Vendor B,No
+AST-00308,CCTV Camera,Security Systems,DT,Check-in Hall,2018-12-26,89,Out of Warranty,Vendor B,No
+AST-00309,Thin Client,Hardware,T2,Check-in Hall,2021-09-03,56,Out of Warranty,Vendor A,Yes
+AST-00310,FIDS Display,Flight Information Display,T2,Baggage Claim,2019-01-04,89,Out of Warranty,Vendor C,Yes
+AST-00311,Identity System,Access Management,T1,Departure Gates,2022-03-25,49,Out of Warranty,Vendor B,Yes
+AST-00312,Sorter Controller,Baggage Systems,AO,Helpdesk Office,2022-02-16,51,Out of Warranty,OEM Support,No
+AST-00313,Baggage Scanner,Baggage Systems,T1,Departure Gates,2021-09-07,56,Out of Warranty,OEM Support,No
+AST-00314,Peripheral,Hardware,T2,Retail Area,2021-12-21,53,Out of Warranty,Vendor C,No
+AST-00315,FIDS Display,Flight Information Display,T1,Security Checkpoint,2018-07-04,95,Out of Warranty,Internal IT,Yes
+AST-00316,Scanner,Hardware,DT,Departure Gates,2025-12-23,4,Under Warranty,Vendor B,No
+AST-00317,Thin Client,Hardware,AO,Server Room,2021-03-08,62,Out of Warranty,Vendor C,No
+AST-00318,Email Account,Email / Collaboration,DT,Arrival Hall,2024-11-24,17,Under Warranty,Vendor B,Yes
+AST-00319,Media Player,Flight Information Display,T1,Departure Gates,2020-09-27,68,Out of Warranty,Vendor A,No
+AST-00320,Kiosk Scanner,Self-Service Kiosk,T1,Arrival Hall,2023-02-08,39,Under Warranty,Internal IT,No
+AST-00321,Airport App,Business Application,AO,Server Room,2022-09-11,44,Out of Warranty,Vendor C,No
+AST-00322,Boarding Pass Printer,Printer,T1,Arrival Hall,2021-06-24,59,Out of Warranty,Vendor C,No
+AST-00323,POS Terminal,POS / Payment,T1,Departure Gates,2020-04-04,73,Out of Warranty,Internal IT,Yes
+AST-00324,Payment Gateway,POS / Payment,T2,Check-in Hall,2018-08-09,94,Out of Warranty,Internal IT,No
+AST-00325,Peripheral,Hardware,DT,Baggage Claim,2021-01-18,64,Out of Warranty,Internal IT,No
+AST-00326,FIDS Display,Flight Information Display,CG,Warehouse,2021-06-12,59,Out of Warranty,Vendor C,No
+AST-00327,Access Card Reader,Security Systems,DT,Departure Gates,2019-05-17,84,Out of Warranty,Vendor C,No
+AST-00328,Identity System,Access Management,T2,Check-in Hall,2022-01-30,51,Out of Warranty,Vendor C,Yes
+AST-00329,Collaboration App,Email / Collaboration,T2,Retail Area,2022-11-28,41,Out of Warranty,OEM Support,No
+AST-00330,Access Card Reader,Security Systems,T1,Passport Control,2025-11-15,5,Under Warranty,Vendor B,No
+AST-00331,Workflow App,Business Application,T2,Arrival Hall,2024-05-05,24,Out of Warranty,Vendor C,No
+AST-00332,X-ray Workstation,Security Systems,AO,IT Office,2019-09-21,80,Out of Warranty,Vendor B,No
+AST-00333,User Account,Access Management,AO,Helpdesk Office,2025-03-15,13,Under Warranty,Vendor A,No
+AST-00334,Virtual Server,Server / Database,AO,Helpdesk Office,2025-11-22,5,Under Warranty,Vendor A,No
+AST-00335,Database Server,Server / Database,T2,Baggage Claim,2022-08-12,45,Under Warranty,Vendor A,No
+AST-00336,Office Printer,Printer,T1,Retail Area,2018-07-09,95,Out of Warranty,Vendor B,Yes
+AST-00337,FIDS Controller,Flight Information Display,T2,Arrival Hall,2022-10-23,42,Under Warranty,Internal IT,No
+AST-00338,Check-in Kiosk,Self-Service Kiosk,AO,Operations Room,2020-03-28,74,Out of Warranty,Internal IT,Yes
+AST-00339,Boarding Pass Printer,Printer,T1,Retail Area,2021-04-23,61,Out of Warranty,Vendor B,No
+AST-00340,FIDS Display,Flight Information Display,DT,Departure Gates,2022-01-02,52,Out of Warranty,OEM Support,No
+AST-00341,Access Role,Access Management,T2,Check-in Hall,2022-09-27,43,Out of Warranty,Internal IT,No
+AST-00342,Baggage Belt Sensor,Baggage Systems,T2,Baggage Claim,2025-06-19,10,Under Warranty,Vendor B,Yes
+AST-00343,ERP Module,Business Application,T2,Passport Control,2020-01-04,76,Out of Warranty,Internal IT,No
+AST-00344,FIDS Controller,Flight Information Display,T1,Check-in Hall,2020-10-14,67,Out of Warranty,Vendor A,No
+AST-00345,Boarding Pass Printer,Printer,T1,Baggage Claim,2024-04-13,24,Under Warranty,Internal IT,No
+AST-00346,Kiosk Printer,Self-Service Kiosk,T2,Security Checkpoint,2019-06-26,83,Out of Warranty,Internal IT,No
+AST-00347,Monitor,Hardware,CG,Cargo Office,2018-07-14,94,Out of Warranty,Vendor B,Yes
+AST-00348,FIDS Controller,Flight Information Display,DT,Security Checkpoint,2020-04-19,73,Out of Warranty,Vendor B,No
+AST-00349,Kiosk Scanner,Self-Service Kiosk,AO,Helpdesk Office,2022-08-21,44,Out of Warranty,Internal IT,No
+AST-00350,Storage Unit,Server / Database,T2,Passport Control,2018-04-18,97,Out of Warranty,Vendor B,No
+AST-00351,Receipt Printer,POS / Payment,T2,Passport Control,2019-10-11,79,Out of Warranty,Vendor B,No
+AST-00352,Kiosk Scanner,Self-Service Kiosk,AO,Server Room,2018-11-22,90,Out of Warranty,Vendor B,No
+AST-00353,Office Printer,Printer,CG,Warehouse,2025-03-07,14,Under Warranty,Vendor C,No
+AST-00354,Bag Tag Printer,Printer,AO,Server Room,2021-03-16,62,Out of Warranty,Internal IT,No
+AST-00355,Access Card Reader,Security Systems,CG,Ramp Access,2024-01-23,27,Under Warranty,Vendor C,No
+AST-00356,Boarding Pass Printer,Printer,DT,Departure Gates,2019-06-23,83,Out of Warranty,Vendor C,Yes
+AST-00357,Baggage Belt Sensor,Baggage Systems,DT,Check-in Hall,2024-02-29,26,Under Warranty,Internal IT,Yes
+AST-00358,Airport App,Business Application,T2,Passport Control,2018-05-20,96,Out of Warranty,Internal IT,No
+AST-00359,Kiosk Scanner,Self-Service Kiosk,DT,Security Checkpoint,2025-03-02,14,Under Warranty,Vendor C,Yes
+AST-00360,Sorter Controller,Baggage Systems,T2,Check-in Hall,2025-09-25,7,Under Warranty,Internal IT,Yes
+AST-00361,Firewall,Network,T2,Security Checkpoint,2021-12-19,53,Out of Warranty,Internal IT,No
+AST-00362,Boarding Pass Printer,Printer,T1,Departure Gates,2018-09-02,93,Out of Warranty,Vendor B,Yes
+AST-00363,Office Printer,Printer,AO,Operations Room,2021-02-10,63,Out of Warranty,Internal IT,No
+AST-00364,Office Printer,Printer,DT,Check-in Hall,2018-10-06,92,Out of Warranty,Internal IT,Yes
+AST-00365,Media Player,Flight Information Display,DT,Baggage Claim,2018-08-15,93,Out of Warranty,Vendor A,No
+AST-00366,Storage Unit,Server / Database,T1,Baggage Claim,2023-04-23,36,Out of Warranty,OEM Support,No
+AST-00367,POS Terminal,POS / Payment,T2,Departure Gates,2018-05-24,96,Out of Warranty,Internal IT,No
+AST-00368,Virtual Server,Server / Database,AO,IT Office,2021-05-29,59,Out of Warranty,Vendor B,No
+AST-00369,Switch,Network,T2,Check-in Hall,2020-12-04,65,Out of Warranty,Vendor B,Yes
+AST-00370,Workflow App,Business Application,T2,Baggage Claim,2018-05-10,97,Out of Warranty,Internal IT,Yes
+AST-00371,Baggage Belt Sensor,Baggage Systems,T2,Baggage Claim,2019-05-04,85,Out of Warranty,Internal IT,No
+AST-00372,FIDS Display,Flight Information Display,AO,Server Room,2025-11-11,5,Under Warranty,OEM Support,No
+AST-00373,Payment Gateway,POS / Payment,AO,IT Office,2023-08-05,33,Under Warranty,Vendor B,Yes
+AST-00374,FIDS Controller,Flight Information Display,AO,Helpdesk Office,2020-01-20,76,Out of Warranty,Vendor B,No
+AST-00375,Virtual Server,Server / Database,DT,Arrival Hall,2023-11-08,30,Under Warranty,Vendor B,Yes
+AST-00376,FIDS Controller,Flight Information Display,AO,IT Office,2019-10-04,80,Out of Warranty,Vendor C,Yes
+AST-00377,Bag Tag Printer,Printer,T2,Security Checkpoint,2024-12-24,16,Under Warranty,Vendor A,Yes
+AST-00378,Office Printer,Printer,T1,Retail Area,2022-08-29,44,Out of Warranty,Vendor B,Yes
+AST-00379,User Account,Access Management,T1,Check-in Hall,2024-10-20,18,Under Warranty,Internal IT,No
+AST-00380,Media Player,Flight Information Display,T1,Security Checkpoint,2024-12-26,16,Under Warranty,Vendor A,No
+AST-00381,Reporting System,Business Application,T1,Departure Gates,2022-11-26,41,Out of Warranty,Vendor A,No
+AST-00382,Access Point,Network,DT,Security Checkpoint,2019-07-18,82,Out of Warranty,Internal IT,No
+AST-00383,Email Account,Email / Collaboration,T2,Check-in Hall,2025-01-23,15,Under Warranty,Vendor A,No
+AST-00384,User Account,Access Management,T1,Security Checkpoint,2025-11-29,5,Under Warranty,Internal IT,No
+AST-00385,Switch,Network,T2,Arrival Hall,2024-08-16,20,Under Warranty,Vendor B,No
+AST-00386,Sorter Controller,Baggage Systems,T2,Check-in Hall,2025-09-22,7,Under Warranty,Vendor B,Yes
+AST-00387,Access Card Reader,Security Systems,T2,Arrival Hall,2019-06-03,84,Out of Warranty,Internal IT,No
+AST-00388,Email Account,Email / Collaboration,T2,Arrival Hall,2018-12-30,89,Out of Warranty,OEM Support,Yes
+AST-00389,Virtual Server,Server / Database,DT,Arrival Hall,2019-12-15,77,Out of Warranty,Vendor A,Yes
+AST-00390,Payment Gateway,POS / Payment,DT,Check-in Hall,2019-03-11,86,Out of Warranty,OEM Support,No
+AST-00391,Kiosk Printer,Self-Service Kiosk,AO,Operations Room,2023-06-28,34,Out of Warranty,Internal IT,Yes
+AST-00392,Access Role,Access Management,T1,Passport Control,2022-11-03,42,Out of Warranty,Vendor C,No
+AST-00393,Receipt Printer,POS / Payment,T1,Passport Control,2025-03-21,13,Under Warranty,Internal IT,Yes
+AST-00394,Database Server,Server / Database,DT,Security Checkpoint,2020-05-05,72,Out of Warranty,Vendor C,Yes
+AST-00395,X-ray Workstation,Security Systems,T2,Baggage Claim,2025-12-06,4,Under Warranty,Vendor C,Yes
+AST-00396,Baggage Belt Sensor,Baggage Systems,AO,IT Office,2021-03-17,62,Out of Warranty,Vendor C,No
+AST-00397,User Account,Access Management,T2,Baggage Claim,2024-08-09,21,Under Warranty,Vendor C,Yes
+AST-00398,Kiosk Scanner,Self-Service Kiosk,AO,Server Room,2020-03-18,74,Out of Warranty,OEM Support,Yes
+AST-00399,Bag Tag Printer,Printer,T2,Retail Area,2025-04-18,12,Under Warranty,Vendor B,No
+AST-00400,Monitor,Hardware,AO,IT Office,2023-01-24,39,Out of Warranty,Vendor B,No
+AST-00401,Collaboration App,Email / Collaboration,DT,Baggage Claim,2024-01-30,27,Under Warranty,Vendor A,No
+AST-00402,Reporting System,Business Application,AO,IT Office,2025-12-05,4,Under Warranty,Vendor C,No
+AST-00403,Baggage Belt Sensor,Baggage Systems,DT,Security Checkpoint,2018-08-22,93,Out of Warranty,Vendor C,Yes
+AST-00404,FIDS Controller,Flight Information Display,AO,Operations Room,2021-07-02,58,Out of Warranty,Vendor C,No
+AST-00405,Check-in Kiosk,Self-Service Kiosk,DT,Arrival Hall,2024-11-04,18,Under Warranty,OEM Support,Yes
+AST-00406,Storage Unit,Server / Database,T2,Arrival Hall,2023-07-30,33,Under Warranty,Vendor B,No
+AST-00407,Email Account,Email / Collaboration,T1,Security Checkpoint,2023-11-26,29,Under Warranty,Vendor B,No
+AST-00408,ERP Module,Business Application,AO,Operations Room,2018-03-12,99,Out of Warranty,Vendor C,No
+AST-00409,Thin Client,Hardware,T2,Retail Area,2020-11-03,66,Out of Warranty,Internal IT,No
+AST-00410,POS Terminal,POS / Payment,DT,Security Checkpoint,2023-12-27,28,Out of Warranty,Vendor B,No
+AST-00411,Monitor,Hardware,AO,Operations Room,2021-06-12,59,Out of Warranty,Vendor A,No
+AST-00412,X-ray Workstation,Security Systems,DT,Baggage Claim,2024-02-18,26,Under Warranty,Vendor B,No
+AST-00413,User Account,Access Management,AO,Server Room,2020-04-26,73,Out of Warranty,Internal IT,No
+AST-00414,CCTV Camera,Security Systems,T2,Retail Area,2022-11-12,42,Out of Warranty,Vendor A,No
+AST-00415,Baggage Scanner,Baggage Systems,AO,Server Room,2023-02-01,39,Out of Warranty,Vendor A,No
+AST-00416,Email Account,Email / Collaboration,AO,Helpdesk Office,2023-03-13,38,Under Warranty,Vendor A,Yes
+AST-00417,User Account,Access Management,AO,Helpdesk Office,2025-05-29,11,Under Warranty,Vendor B,No
+AST-00418,FIDS Controller,Flight Information Display,DT,Check-in Hall,2020-01-08,76,Out of Warranty,OEM Support,No
+AST-00419,Scanner,Hardware,DT,Departure Gates,2021-10-04,55,Out of Warranty,Internal IT,No
+AST-00420,POS Terminal,POS / Payment,T2,Departure Gates,2018-12-15,89,Out of Warranty,Vendor C,No
+AST-00421,CCTV Camera,Security Systems,T2,Baggage Claim,2022-09-03,44,Out of Warranty,OEM Support,No
+AST-00422,Access Point,Network,T2,Security Checkpoint,2020-06-01,72,Out of Warranty,Internal IT,No
+AST-00423,Check-in Kiosk,Self-Service Kiosk,AO,Helpdesk Office,2019-06-06,84,Out of Warranty,Vendor B,Yes
+AST-00424,Scanner,Hardware,T1,Check-in Hall,2024-04-26,24,Under Warranty,Vendor B,No
+AST-00425,Baggage Belt Sensor,Baggage Systems,T1,Check-in Hall,2020-02-07,75,Out of Warranty,Vendor C,No
+AST-00426,Storage Unit,Server / Database,DT,Arrival Hall,2024-08-24,20,Under Warranty,Vendor B,Yes
+AST-00427,Desktop PC,Hardware,T2,Baggage Claim,2020-08-01,69,Out of Warranty,Vendor B,No
+AST-00428,Email Account,Email / Collaboration,T1,Security Checkpoint,2019-05-21,84,Out of Warranty,Internal IT,Yes
+AST-00429,Backup System,Server / Database,CG,Cargo Office,2025-09-10,7,Under Warranty,Vendor A,No
+AST-00430,Router,Network,AO,Operations Room,2022-12-09,41,Out of Warranty,Vendor B,No
+AST-00431,Check-in Kiosk,Self-Service Kiosk,DT,Departure Gates,2018-04-30,97,Out of Warranty,Vendor B,Yes
+AST-00432,Workflow App,Business Application,CG,Warehouse,2023-11-14,29,Under Warranty,Internal IT,Yes
+AST-00433,Storage Unit,Server / Database,AO,Helpdesk Office,2020-10-10,67,Out of Warranty,Internal IT,No
+AST-00434,Sorter Controller,Baggage Systems,T2,Arrival Hall,2023-05-01,36,Out of Warranty,Internal IT,Yes
+AST-00435,Access Point,Network,T2,Check-in Hall,2021-03-28,62,Out of Warranty,Internal IT,No
+AST-00436,User Account,Access Management,AO,IT Office,2021-06-22,59,Out of Warranty,Internal IT,No
+AST-00437,Baggage Scanner,Baggage Systems,T2,Baggage Claim,2020-08-25,69,Out of Warranty,Internal IT,Yes
+AST-00438,Office Printer,Printer,DT,Arrival Hall,2021-08-20,57,Out of Warranty,Vendor A,No
+AST-00439,Scanner,Hardware,AO,IT Office,2024-12-02,17,Under Warranty,Vendor C,No
+AST-00440,Baggage Belt Sensor,Baggage Systems,CG,Ramp Access,2020-03-28,74,Out of Warranty,Internal IT,No
+AST-00441,Office Printer,Printer,CG,Warehouse,2021-08-05,57,Out of Warranty,Vendor C,No
+AST-00442,Monitor,Hardware,T2,Retail Area,2023-07-17,33,Under Warranty,Vendor A,Yes
+AST-00443,Receipt Printer,POS / Payment,T2,Check-in Hall,2023-06-09,35,Under Warranty,Internal IT,No
+AST-00444,Identity System,Access Management,T1,Baggage Claim,2024-11-19,17,Under Warranty,Vendor C,No
+AST-00445,Check-in Kiosk,Self-Service Kiosk,AO,Helpdesk Office,2021-05-03,60,Out of Warranty,Vendor A,Yes
+AST-00446,CCTV Camera,Security Systems,T2,Retail Area,2019-04-06,86,Out of Warranty,Internal IT,Yes
+AST-00447,Workflow App,Business Application,DT,Arrival Hall,2021-08-26,56,Out of Warranty,Vendor B,No
+AST-00448,Access Role,Access Management,AO,Operations Room,2023-07-13,34,Under Warranty,Vendor B,No
+AST-00449,Collaboration App,Email / Collaboration,T1,Departure Gates,2018-11-07,91,Out of Warranty,Internal IT,No
+AST-00450,Office Printer,Printer,AO,Helpdesk Office,2025-02-02,15,Under Warranty,Vendor C,No
+AST-00451,Airport App,Business Application,T2,Check-in Hall,2018-01-04,101,Out of Warranty,Internal IT,No
+AST-00452,Collaboration App,Email / Collaboration,T1,Departure Gates,2025-09-08,7,Under Warranty,OEM Support,No
+AST-00453,Boarding Pass Printer,Printer,T2,Retail Area,2021-05-28,59,Out of Warranty,Vendor B,No
+AST-00454,Baggage Scanner,Baggage Systems,T2,Departure Gates,2022-02-11,51,Out of Warranty,Internal IT,Yes
+AST-00455,Kiosk Scanner,Self-Service Kiosk,T1,Security Checkpoint,2022-01-13,52,Out of Warranty,Internal IT,No
+AST-00456,Identity System,Access Management,T1,Departure Gates,2019-04-02,86,Out of Warranty,Vendor A,No
+AST-00457,Workflow App,Business Application,AO,IT Office,2025-04-22,12,Under Warranty,Vendor B,No
+AST-00458,Desktop PC,Hardware,DT,Check-in Hall,2018-08-31,93,Out of Warranty,Internal IT,Yes
+AST-00459,Reporting System,Business Application,AO,IT Office,2025-10-27,6,Under Warranty,Vendor B,Yes
+AST-00460,Email Account,Email / Collaboration,T1,Departure Gates,2020-03-30,74,Out of Warranty,OEM Support,No
+AST-00461,Receipt Printer,POS / Payment,AO,Operations Room,2025-03-12,13,Under Warranty,Internal IT,No
+AST-00462,Backup System,Server / Database,DT,Departure Gates,2021-10-11,55,Out of Warranty,OEM Support,No
+AST-00463,Receipt Printer,POS / Payment,AO,Operations Room,2024-05-01,24,Under Warranty,Vendor A,No
+AST-00464,Airport App,Business Application,T2,Passport Control,2025-09-24,7,Under Warranty,Internal IT,No
+AST-00465,Collaboration App,Email / Collaboration,T2,Baggage Claim,2021-07-22,58,Out of Warranty,Vendor A,Yes
+AST-00466,Kiosk Scanner,Self-Service Kiosk,T2,Security Checkpoint,2024-06-27,22,Under Warranty,Internal IT,Yes
+AST-00467,Workflow App,Business Application,T1,Passport Control,2020-01-30,76,Out of Warranty,Vendor B,Yes
+AST-00468,Virtual Server,Server / Database,AO,IT Office,2021-12-09,53,Out of Warranty,Vendor A,No
+AST-00469,POS Terminal,POS / Payment,T2,Departure Gates,2018-11-13,90,Out of Warranty,Internal IT,No
+AST-00470,Peripheral,Hardware,T2,Passport Control,2022-05-21,48,Out of Warranty,Vendor B,No
+AST-00471,CCTV Camera,Security Systems,DT,Baggage Claim,2021-04-25,61,Out of Warranty,Vendor A,No
+AST-00472,Database Server,Server / Database,T2,Departure Gates,2022-08-08,45,Out of Warranty,OEM Support,Yes
+AST-00473,Sorter Controller,Baggage Systems,T2,Security Checkpoint,2022-01-29,51,Out of Warranty,Vendor C,No
+AST-00474,Access Role,Access Management,DT,Departure Gates,2022-04-15,49,Out of Warranty,Internal IT,No
+AST-00475,CCTV Camera,Security Systems,AO,IT Office,2020-06-18,71,Out of Warranty,Vendor A,No
+AST-00476,ERP Module,Business Application,CG,Warehouse,2025-01-16,15,Under Warranty,OEM Support,No
+AST-00477,Network Cable,Network,T1,Departure Gates,2024-07-16,21,Under Warranty,OEM Support,No
+AST-00478,POS Terminal,POS / Payment,T2,Departure Gates,2025-04-01,13,Under Warranty,Vendor A,No
+AST-00479,POS Terminal,POS / Payment,T2,Check-in Hall,2022-05-13,48,Out of Warranty,Internal IT,No
+AST-00480,Airport App,Business Application,T2,Departure Gates,2022-09-24,43,Out of Warranty,Internal IT,No
+AST-00481,CCTV Camera,Security Systems,CG,Warehouse,2019-03-21,86,Out of Warranty,OEM Support,No
+AST-00482,Office Printer,Printer,T2,Departure Gates,2024-01-15,27,Out of Warranty,Internal IT,Yes
+AST-00483,Workflow App,Business Application,AO,IT Office,2019-09-24,80,Out of Warranty,Vendor A,No
+AST-00484,POS Terminal,POS / Payment,T2,Retail Area,2022-05-23,47,Out of Warranty,Vendor A,Yes
+AST-00485,Check-in Kiosk,Self-Service Kiosk,T2,Arrival Hall,2018-04-11,98,Out of Warranty,Vendor C,Yes
+AST-00486,User Account,Access Management,CG,Ramp Access,2018-07-06,95,Out of Warranty,Vendor B,No
+AST-00487,User Account,Access Management,T1,Arrival Hall,2024-09-04,20,Under Warranty,Vendor C,No
+AST-00488,Database Server,Server / Database,AO,Helpdesk Office,2021-07-21,58,Out of Warranty,Vendor C,No
+AST-00489,Identity System,Access Management,T2,Security Checkpoint,2024-08-20,20,Under Warranty,OEM Support,Yes
+AST-00490,Access Role,Access Management,T1,Baggage Claim,2025-11-19,5,Under Warranty,OEM Support,No
+AST-00491,Database Server,Server / Database,T2,Security Checkpoint,2025-08-22,8,Under Warranty,Vendor A,No
+AST-00492,Storage Unit,Server / Database,DT,Security Checkpoint,2021-02-24,63,Out of Warranty,Internal IT,No
+AST-00493,Airport App,Business Application,T1,Departure Gates,2020-01-14,76,Out of Warranty,Vendor B,No
+AST-00494,Media Player,Flight Information Display,T1,Baggage Claim,2025-03-13,13,Under Warranty,Vendor A,No
+AST-00495,Access Card Reader,Security Systems,CG,Ramp Access,2023-07-26,33,Out of Warranty,Vendor A,No
+AST-00496,Office Printer,Printer,T1,Security Checkpoint,2022-09-22,43,Out of Warranty,OEM Support,Yes
+AST-00497,ERP Module,Business Application,DT,Departure Gates,2020-07-02,70,Out of Warranty,Internal IT,No
+AST-00498,Access Role,Access Management,T1,Check-in Hall,2022-07-05,46,Out of Warranty,Internal IT,Yes
+AST-00499,Email Account,Email / Collaboration,T2,Departure Gates,2025-03-10,13,Under Warranty,Vendor A,No
+AST-00500,CCTV Camera,Security Systems,CG,Ramp Access,2018-03-03,99,Out of Warranty,Internal IT,No
+AST-00501,Payment Gateway,POS / Payment,T1,Arrival Hall,2019-03-29,86,Out of Warranty,Vendor B,No
+AST-00502,Bag Tag Printer,Printer,T2,Departure Gates,2018-03-01,99,Out of Warranty,Internal IT,Yes
+AST-00503,FIDS Display,Flight Information Display,T1,Departure Gates,2023-10-17,30,Under Warranty,Internal IT,Yes
+AST-00504,Identity System,Access Management,T2,Security Checkpoint,2021-11-19,54,Out of Warranty,Vendor B,Yes
+AST-00505,Kiosk Scanner,Self-Service Kiosk,CG,Warehouse,2018-07-06,95,Out of Warranty,Vendor B,Yes
+AST-00506,Collaboration App,Email / Collaboration,DT,Departure Gates,2022-04-02,49,Out of Warranty,Vendor B,No
+AST-00507,Receipt Printer,POS / Payment,T2,Security Checkpoint,2021-11-29,53,Out of Warranty,Vendor A,No
+AST-00508,Check-in Kiosk,Self-Service Kiosk,T2,Departure Gates,2018-01-10,101,Out of Warranty,Vendor C,No
+AST-00509,Workflow App,Business Application,T1,Baggage Claim,2020-08-28,69,Out of Warranty,Vendor A,Yes
+AST-00510,FIDS Controller,Flight Information Display,DT,Arrival Hall,2025-05-14,11,Under Warranty,Vendor C,Yes
+AST-00511,Desktop PC,Hardware,CG,Ramp Access,2018-03-14,99,Out of Warranty,Vendor A,Yes
+AST-00512,Collaboration App,Email / Collaboration,DT,Baggage Claim,2021-08-20,57,Out of Warranty,Vendor B,No
+AST-00513,Sorter Controller,Baggage Systems,T1,Arrival Hall,2023-05-08,36,Under Warranty,OEM Support,Yes
+AST-00514,FIDS Controller,Flight Information Display,AO,Helpdesk Office,2023-04-30,36,Out of Warranty,Vendor A,No
+AST-00515,Identity System,Access Management,AO,Helpdesk Office,2020-02-24,75,Out of Warranty,Internal IT,No
+AST-00516,Thin Client,Hardware,T1,Security Checkpoint,2020-04-09,73,Out of Warranty,Vendor A,No
+AST-00517,Workflow App,Business Application,AO,Operations Room,2018-08-12,93,Out of Warranty,Vendor B,No
+AST-00518,Backup System,Server / Database,CG,Cargo Office,2022-10-06,43,Out of Warranty,Vendor A,No
+AST-00519,FIDS Display,Flight Information Display,T2,Departure Gates,2023-04-30,36,Under Warranty,Vendor A,No
+AST-00520,FIDS Controller,Flight Information Display,CG,Cargo Office,2018-09-20,92,Out of Warranty,Vendor B,No
+AST-00521,Bag Tag Printer,Printer,DT,Departure Gates,2025-05-21,11,Under Warranty,Vendor C,No
+AST-00522,Firewall,Network,T2,Passport Control,2020-08-19,69,Out of Warranty,Vendor A,No
+AST-00523,CCTV Camera,Security Systems,AO,Server Room,2024-06-29,22,Under Warranty,Internal IT,No
+AST-00524,Scanner,Hardware,DT,Check-in Hall,2019-11-27,78,Out of Warranty,Internal IT,No
+AST-00525,POS Terminal,POS / Payment,T2,Passport Control,2023-06-14,35,Out of Warranty,Vendor B,No
+AST-00526,User Account,Access Management,DT,Check-in Hall,2018-04-14,97,Out of Warranty,OEM Support,Yes
+AST-00527,Sorter Controller,Baggage Systems,DT,Check-in Hall,2024-09-13,19,Under Warranty,Vendor A,No
+AST-00528,Collaboration App,Email / Collaboration,T1,Security Checkpoint,2024-09-07,20,Under Warranty,Vendor A,No
+AST-00529,Payment Gateway,POS / Payment,DT,Arrival Hall,2021-07-08,58,Out of Warranty,Vendor B,No
+AST-00530,Identity System,Access Management,AO,Operations Room,2024-10-14,18,Under Warranty,Vendor B,No
+AST-00531,ERP Module,Business Application,T2,Departure Gates,2025-12-09,4,Under Warranty,Internal IT,Yes
+AST-00532,Virtual Server,Server / Database,T1,Departure Gates,2018-04-29,97,Out of Warranty,Vendor A,No
+AST-00533,Collaboration App,Email / Collaboration,AO,Server Room,2018-04-29,97,Out of Warranty,Internal IT,Yes
+AST-00534,Boarding Pass Printer,Printer,DT,Departure Gates,2025-04-04,13,Under Warranty,Vendor A,No
+AST-00535,Airport App,Business Application,DT,Check-in Hall,2025-01-07,15,Under Warranty,Internal IT,Yes
+AST-00536,FIDS Controller,Flight Information Display,AO,Operations Room,2024-05-16,23,Under Warranty,Internal IT,No
+AST-00537,Payment Gateway,POS / Payment,T2,Passport Control,2025-04-11,12,Under Warranty,Internal IT,No
+AST-00538,Baggage Belt Sensor,Baggage Systems,AO,Operations Room,2021-09-08,56,Out of Warranty,Vendor B,No
+AST-00539,Payment Gateway,POS / Payment,T1,Security Checkpoint,2022-02-22,50,Out of Warranty,Vendor B,No
+AST-00540,Media Player,Flight Information Display,AO,Operations Room,2024-09-08,20,Under Warranty,Vendor A,Yes
+AST-00541,Storage Unit,Server / Database,T2,Security Checkpoint,2023-04-16,37,Out of Warranty,Vendor C,Yes
+AST-00542,Peripheral,Hardware,T1,Security Checkpoint,2018-02-15,99,Out of Warranty,Internal IT,No
+AST-00543,Office Printer,Printer,AO,Helpdesk Office,2023-09-19,31,Under Warranty,Vendor B,Yes
+AST-00544,FIDS Controller,Flight Information Display,AO,Operations Room,2024-12-10,16,Under Warranty,Vendor B,No
+AST-00545,POS Terminal,POS / Payment,T1,Baggage Claim,2025-10-03,7,Under Warranty,Vendor B,No
+AST-00546,Sorter Controller,Baggage Systems,AO,Server Room,2019-06-06,84,Out of Warranty,Vendor A,Yes
+AST-00547,FIDS Controller,Flight Information Display,T1,Departure Gates,2025-08-06,8,Under Warranty,Internal IT,No
+AST-00548,Collaboration App,Email / Collaboration,AO,Server Room,2019-08-02,82,Out of Warranty,Internal IT,No
+AST-00549,CCTV Camera,Security Systems,AO,Operations Room,2019-04-15,85,Out of Warranty,Vendor B,Yes
+AST-00550,Check-in Kiosk,Self-Service Kiosk,T2,Check-in Hall,2021-06-23,59,Out of Warranty,Internal IT,Yes
+AST-00551,Access Card Reader,Security Systems,T2,Retail Area,2021-02-23,63,Out of Warranty,Internal IT,No
+AST-00552,Boarding Pass Printer,Printer,T1,Baggage Claim,2025-07-15,9,Under Warranty,Vendor A,No
+AST-00553,Switch,Network,CG,Warehouse,2025-09-03,8,Under Warranty,Vendor A,No
+AST-00554,Email Account,Email / Collaboration,CG,Ramp Access,2021-02-05,63,Out of Warranty,Vendor B,No
+AST-00555,Kiosk Scanner,Self-Service Kiosk,AO,Helpdesk Office,2024-10-20,18,Under Warranty,Vendor B,No
+AST-00556,Storage Unit,Server / Database,T2,Check-in Hall,2025-03-08,13,Under Warranty,Vendor B,No
+AST-00557,Sorter Controller,Baggage Systems,DT,Security Checkpoint,2020-10-07,67,Out of Warranty,Internal IT,No
+AST-00558,Access Role,Access Management,T2,Passport Control,2018-08-01,94,Out of Warranty,Internal IT,No
+AST-00559,Peripheral,Hardware,T2,Check-in Hall,2020-07-19,70,Out of Warranty,Internal IT,No
+AST-00560,Access Point,Network,T1,Baggage Claim,2024-07-01,22,Under Warranty,OEM Support,Yes
+AST-00561,Baggage Belt Sensor,Baggage Systems,T1,Check-in Hall,2022-04-25,48,Out of Warranty,OEM Support,Yes
+AST-00562,Email Account,Email / Collaboration,T2,Departure Gates,2022-05-28,47,Out of Warranty,Internal IT,No
+AST-00563,Access Card Reader,Security Systems,T1,Baggage Claim,2022-12-27,40,Out of Warranty,Vendor C,No
+AST-00564,Sorter Controller,Baggage Systems,T1,Departure Gates,2025-08-23,8,Under Warranty,Vendor A,No
+AST-00565,Identity System,Access Management,T2,Baggage Claim,2022-02-24,50,Out of Warranty,Vendor C,No
+AST-00566,FIDS Controller,Flight Information Display,AO,Server Room,2021-01-28,63,Out of Warranty,Vendor A,Yes
+AST-00567,Airport App,Business Application,T1,Retail Area,2021-10-13,55,Out of Warranty,Vendor B,No
+AST-00568,FIDS Display,Flight Information Display,AO,Server Room,2018-12-03,90,Out of Warranty,Internal IT,No
+AST-00569,Virtual Server,Server / Database,CG,Ramp Access,2023-09-24,31,Out of Warranty,Vendor C,No
+AST-00570,Sorter Controller,Baggage Systems,AO,Helpdesk Office,2025-02-12,14,Under Warranty,Vendor A,Yes
+AST-00571,Network Cable,Network,DT,Baggage Claim,2021-12-19,53,Out of Warranty,Internal IT,Yes
+AST-00572,Workflow App,Business Application,CG,Warehouse,2023-10-26,30,Under Warranty,OEM Support,Yes
+AST-00573,Boarding Pass Printer,Printer,T2,Arrival Hall,2019-01-24,88,Out of Warranty,Vendor A,Yes
+AST-00574,Workflow App,Business Application,T2,Arrival Hall,2025-01-06,16,Under Warranty,Internal IT,No
+AST-00575,Boarding Pass Printer,Printer,T1,Passport Control,2019-01-13,88,Out of Warranty,Vendor C,No
+AST-00576,Kiosk Scanner,Self-Service Kiosk,CG,Cargo Office,2023-05-08,36,Out of Warranty,Internal IT,No
+AST-00577,Baggage Scanner,Baggage Systems,T2,Arrival Hall,2019-12-08,77,Out of Warranty,Internal IT,No
+AST-00578,Workflow App,Business Application,DT,Arrival Hall,2024-09-07,20,Under Warranty,Internal IT,Yes
+AST-00579,Access Card Reader,Security Systems,T1,Security Checkpoint,2024-04-25,24,Out of Warranty,Vendor A,No
+AST-00580,Baggage Scanner,Baggage Systems,T2,Retail Area,2019-09-02,81,Out of Warranty,Internal IT,No
+AST-00581,Monitor,Hardware,T1,Retail Area,2018-08-01,94,Out of Warranty,Internal IT,No
+AST-00582,Bag Tag Printer,Printer,T2,Departure Gates,2021-10-30,54,Out of Warranty,Internal IT,No
+AST-00583,X-ray Workstation,Security Systems,T2,Departure Gates,2023-01-17,40,Under Warranty,Internal IT,No
+AST-00584,Kiosk Printer,Self-Service Kiosk,AO,IT Office,2021-04-29,60,Out of Warranty,Vendor C,No
+AST-00585,Kiosk Printer,Self-Service Kiosk,T1,Arrival Hall,2021-06-26,59,Out of Warranty,Internal IT,No
+AST-00586,Shared Mailbox,Email / Collaboration,DT,Security Checkpoint,2022-10-22,42,Out of Warranty,Vendor B,No
+AST-00587,Peripheral,Hardware,T1,Departure Gates,2021-09-22,56,Out of Warranty,Vendor B,No
+AST-00588,Reporting System,Business Application,CG,Warehouse,2018-02-12,100,Out of Warranty,Vendor B,No
+AST-00589,Sorter Controller,Baggage Systems,T2,Passport Control,2022-07-09,46,Under Warranty,Internal IT,No
+AST-00590,Firewall,Network,DT,Departure Gates,2022-01-20,52,Out of Warranty,Vendor A,Yes
+AST-00591,Baggage Belt Sensor,Baggage Systems,T2,Passport Control,2021-11-07,54,Out of Warranty,Vendor A,No
+AST-00592,Office Printer,Printer,AO,Server Room,2021-03-29,61,Out of Warranty,Internal IT,No
+AST-00593,Peripheral,Hardware,CG,Cargo Office,2024-08-08,21,Under Warranty,Vendor B,Yes
+AST-00594,Reporting System,Business Application,DT,Departure Gates,2022-06-27,46,Out of Warranty,Internal IT,No
+AST-00595,Check-in Kiosk,Self-Service Kiosk,CG,Cargo Office,2025-02-23,14,Under Warranty,Vendor B,No
+AST-00596,Storage Unit,Server / Database,T2,Departure Gates,2023-02-13,39,Out of Warranty,Vendor A,No
+AST-00597,Switch,Network,T2,Arrival Hall,2018-11-09,91,Out of Warranty,Vendor C,No
+AST-00598,Reporting System,Business Application,T2,Passport Control,2019-07-19,82,Out of Warranty,Vendor C,No
+AST-00599,Bag Tag Printer,Printer,CG,Warehouse,2022-12-21,40,Out of Warranty,OEM Support,No
+AST-00600,User Account,Access Management,T1,Security Checkpoint,2021-08-13,57,Out of Warranty,Vendor C,No
+AST-00601,Monitor,Hardware,AO,IT Office,2024-11-21,17,Under Warranty,Vendor A,No
+AST-00602,X-ray Workstation,Security Systems,CG,Warehouse,2019-04-06,86,Out of Warranty,Vendor B,No
+AST-00603,Kiosk Scanner,Self-Service Kiosk,AO,Operations Room,2019-01-09,88,Out of Warranty,Vendor A,No
+AST-00604,Kiosk Printer,Self-Service Kiosk,DT,Departure Gates,2023-03-16,38,Under Warranty,Vendor A,No
+AST-00605,Router,Network,T1,Check-in Hall,2024-08-14,20,Under Warranty,Internal IT,No
+AST-00606,Office Printer,Printer,AO,Server Room,2020-03-13,74,Out of Warranty,Vendor A,No
+AST-00607,Storage Unit,Server / Database,AO,Server Room,2024-03-19,25,Out of Warranty,OEM Support,No
+AST-00608,Storage Unit,Server / Database,CG,Warehouse,2025-06-14,10,Under Warranty,Vendor C,No
+AST-00609,Peripheral,Hardware,T1,Check-in Hall,2023-04-04,37,Out of Warranty,Vendor B,No
+AST-00610,Baggage Scanner,Baggage Systems,DT,Security Checkpoint,2019-09-05,81,Out of Warranty,Vendor C,No
+AST-00611,Check-in Kiosk,Self-Service Kiosk,T2,Baggage Claim,2022-09-06,44,Out of Warranty,OEM Support,No
+AST-00612,Monitor,Hardware,T1,Security Checkpoint,2019-09-05,81,Out of Warranty,Vendor A,No
+AST-00613,Media Player,Flight Information Display,T2,Departure Gates,2021-12-19,53,Out of Warranty,Vendor A,Yes
+AST-00614,Receipt Printer,POS / Payment,T1,Arrival Hall,2020-11-24,66,Out of Warranty,Vendor A,Yes
+AST-00615,Office Printer,Printer,DT,Check-in Hall,2024-07-21,21,Under Warranty,Vendor B,No
+AST-00616,Database Server,Server / Database,DT,Arrival Hall,2022-04-26,48,Out of Warranty,Vendor C,No
+AST-00617,Shared Mailbox,Email / Collaboration,T2,Baggage Claim,2024-03-17,25,Under Warranty,Vendor C,No
+AST-00618,Backup System,Server / Database,T2,Arrival Hall,2020-10-29,67,Out of Warranty,Vendor C,Yes
+AST-00619,Virtual Server,Server / Database,T1,Security Checkpoint,2018-04-30,97,Out of Warranty,Vendor A,No
+AST-00620,Virtual Server,Server / Database,CG,Ramp Access,2021-08-09,57,Out of Warranty,Vendor C,No
+AST-00621,Switch,Network,AO,Helpdesk Office,2021-04-20,61,Out of Warranty,Vendor A,Yes
+AST-00622,Kiosk Scanner,Self-Service Kiosk,T2,Baggage Claim,2018-12-07,90,Out of Warranty,Vendor B,Yes
+AST-00623,Firewall,Network,T1,Check-in Hall,2024-01-24,27,Under Warranty,Internal IT,Yes
+AST-00624,FIDS Controller,Flight Information Display,T1,Check-in Hall,2021-09-25,55,Out of Warranty,OEM Support,Yes
+AST-00625,FIDS Display,Flight Information Display,T2,Security Checkpoint,2018-04-03,98,Out of Warranty,Vendor A,No
+AST-00626,FIDS Controller,Flight Information Display,T2,Arrival Hall,2025-04-03,13,Under Warranty,Internal IT,Yes
+AST-00627,Bag Tag Printer,Printer,T1,Retail Area,2018-11-01,91,Out of Warranty,Vendor C,Yes
+AST-00628,FIDS Controller,Flight Information Display,T1,Retail Area,2020-06-06,71,Out of Warranty,Vendor A,No
+AST-00629,ERP Module,Business Application,AO,Helpdesk Office,2023-10-30,30,Under Warranty,OEM Support,No
+AST-00630,Payment Gateway,POS / Payment,DT,Check-in Hall,2022-08-05,45,Out of Warranty,OEM Support,Yes
+AST-00631,Kiosk Scanner,Self-Service Kiosk,T1,Arrival Hall,2021-10-13,55,Out of Warranty,Vendor A,Yes
+AST-00632,Network Cable,Network,T1,Security Checkpoint,2018-08-17,93,Out of Warranty,OEM Support,Yes
+AST-00633,Shared Mailbox,Email / Collaboration,AO,IT Office,2025-11-12,5,Under Warranty,OEM Support,No
+AST-00634,Email Account,Email / Collaboration,T2,Arrival Hall,2024-12-10,16,Under Warranty,Vendor C,No
+AST-00635,Virtual Server,Server / Database,T1,Passport Control,2019-10-09,79,Out of Warranty,Vendor A,No
+AST-00636,FIDS Controller,Flight Information Display,T2,Baggage Claim,2025-06-27,10,Under Warranty,Vendor B,Yes
+AST-00637,Collaboration App,Email / Collaboration,T2,Security Checkpoint,2019-01-07,89,Out of Warranty,Vendor C,No
+AST-00638,POS Terminal,POS / Payment,AO,Operations Room,2025-01-10,15,Under Warranty,Vendor B,No
+AST-00639,Workflow App,Business Application,T2,Security Checkpoint,2021-01-25,64,Out of Warranty,Internal IT,No
+AST-00640,Email Account,Email / Collaboration,AO,Operations Room,2024-12-04,17,Under Warranty,Internal IT,No
+AST-00641,Kiosk Scanner,Self-Service Kiosk,T2,Arrival Hall,2021-08-28,56,Out of Warranty,Vendor C,No
+AST-00642,Workflow App,Business Application,T1,Arrival Hall,2020-06-08,71,Out of Warranty,Vendor B,No
+AST-00643,Access Point,Network,AO,Server Room,2024-05-10,24,Under Warranty,Internal IT,No
+AST-00644,Firewall,Network,T1,Arrival Hall,2024-10-11,18,Under Warranty,Internal IT,No
+AST-00645,Kiosk Scanner,Self-Service Kiosk,AO,Server Room,2023-07-10,34,Under Warranty,Vendor A,No
+AST-00646,X-ray Workstation,Security Systems,AO,Helpdesk Office,2025-01-12,15,Under Warranty,Internal IT,Yes
+AST-00647,ERP Module,Business Application,DT,Arrival Hall,2021-10-21,55,Out of Warranty,Vendor A,No
+AST-00648,Sorter Controller,Baggage Systems,AO,IT Office,2022-11-13,42,Out of Warranty,OEM Support,No
+AST-00649,Reporting System,Business Application,T1,Check-in Hall,2022-09-18,44,Out of Warranty,OEM Support,No
+AST-00650,Receipt Printer,POS / Payment,T1,Passport Control,2018-08-07,94,Out of Warranty,OEM Support,Yes
+AST-00651,Reporting System,Business Application,T1,Baggage Claim,2023-04-10,37,Out of Warranty,Vendor C,No
+AST-00652,Media Player,Flight Information Display,DT,Arrival Hall,2022-07-10,46,Out of Warranty,Vendor B,No
+AST-00653,ERP Module,Business Application,T1,Retail Area,2022-12-24,40,Under Warranty,Vendor C,No
+AST-00654,Storage Unit,Server / Database,T1,Passport Control,2023-03-08,38,Out of Warranty,Vendor C,No
+AST-00655,X-ray Workstation,Security Systems,T1,Baggage Claim,2023-12-21,28,Under Warranty,Vendor A,No
+AST-00656,Scanner,Hardware,AO,Server Room,2018-05-12,97,Out of Warranty,Internal IT,No
+AST-00657,Storage Unit,Server / Database,AO,IT Office,2023-12-28,28,Out of Warranty,Internal IT,No
+AST-00658,Email Account,Email / Collaboration,T2,Arrival Hall,2024-01-21,27,Under Warranty,Vendor B,No
+AST-00659,Receipt Printer,POS / Payment,AO,Operations Room,2025-10-30,6,Under Warranty,Vendor B,No
+AST-00660,Baggage Scanner,Baggage Systems,AO,Server Room,2020-01-20,76,Out of Warranty,Internal IT,No
+AST-00661,X-ray Workstation,Security Systems,AO,Helpdesk Office,2021-04-08,61,Out of Warranty,Vendor B,No
+AST-00662,Check-in Kiosk,Self-Service Kiosk,AO,IT Office,2020-11-15,66,Out of Warranty,Internal IT,Yes
+AST-00663,Payment Gateway,POS / Payment,T2,Departure Gates,2023-12-15,28,Under Warranty,Vendor B,No
+AST-00664,Thin Client,Hardware,AO,Server Room,2019-12-11,77,Out of Warranty,OEM Support,No
+AST-00665,Baggage Belt Sensor,Baggage Systems,T1,Check-in Hall,2018-12-13,89,Out of Warranty,Internal IT,No
+AST-00666,Switch,Network,AO,Server Room,2024-03-11,26,Out of Warranty,OEM Support,No
+AST-00667,Boarding Pass Printer,Printer,T1,Retail Area,2019-11-17,78,Out of Warranty,Vendor B,No
+AST-00668,Access Card Reader,Security Systems,T1,Passport Control,2019-08-19,81,Out of Warranty,Internal IT,Yes
+AST-00669,Scanner,Hardware,DT,Baggage Claim,2018-11-13,90,Out of Warranty,Vendor C,Yes
+AST-00670,Kiosk Printer,Self-Service Kiosk,T2,Security Checkpoint,2020-12-11,65,Out of Warranty,OEM Support,Yes
+AST-00671,Email Account,Email / Collaboration,AO,Server Room,2021-08-15,57,Out of Warranty,Vendor A,No
+AST-00672,Network Cable,Network,T2,Security Checkpoint,2023-03-28,37,Out of Warranty,OEM Support,No
+AST-00673,Desktop PC,Hardware,AO,Server Room,2019-09-18,80,Out of Warranty,Vendor A,No
+AST-00674,Check-in Kiosk,Self-Service Kiosk,T1,Arrival Hall,2023-12-12,29,Under Warranty,Internal IT,No
+AST-00675,Payment Gateway,POS / Payment,T2,Security Checkpoint,2021-06-24,59,Out of Warranty,Vendor A,No
+AST-00676,Storage Unit,Server / Database,AO,IT Office,2023-06-20,34,Out of Warranty,Vendor A,No
+AST-00677,Baggage Scanner,Baggage Systems,DT,Check-in Hall,2023-06-19,34,Under Warranty,OEM Support,Yes
+AST-00678,X-ray Workstation,Security Systems,T2,Security Checkpoint,2023-08-20,32,Under Warranty,Internal IT,No
+AST-00679,Identity System,Access Management,T2,Retail Area,2022-01-19,52,Out of Warranty,Vendor A,Yes
+AST-00680,POS Terminal,POS / Payment,DT,Baggage Claim,2020-05-31,72,Out of Warranty,Internal IT,Yes
+AST-00681,Payment Gateway,POS / Payment,DT,Arrival Hall,2022-10-18,43,Out of Warranty,Internal IT,No
+AST-00682,Email Account,Email / Collaboration,DT,Check-in Hall,2025-02-13,14,Under Warranty,Vendor B,No
+AST-00683,Shared Mailbox,Email / Collaboration,T1,Arrival Hall,2020-09-10,68,Out of Warranty,Vendor B,No
+AST-00684,Workflow App,Business Application,T1,Baggage Claim,2025-02-16,14,Under Warranty,Vendor A,No
+AST-00685,X-ray Workstation,Security Systems,CG,Warehouse,2020-04-28,73,Out of Warranty,OEM Support,Yes
+AST-00686,Identity System,Access Management,T2,Departure Gates,2018-02-12,100,Out of Warranty,Vendor A,No
+AST-00687,Workflow App,Business Application,AO,IT Office,2018-04-29,97,Out of Warranty,Vendor B,Yes
+AST-00688,Workflow App,Business Application,CG,Cargo Office,2022-08-24,44,Under Warranty,Internal IT,No
+AST-00689,Check-in Kiosk,Self-Service Kiosk,T2,Check-in Hall,2018-09-29,92,Out of Warranty,Vendor C,No
+AST-00690,ERP Module,Business Application,T2,Passport Control,2023-08-12,33,Out of Warranty,Vendor B,Yes
+AST-00691,FIDS Controller,Flight Information Display,T1,Passport Control,2021-07-26,58,Out of Warranty,Internal IT,No
+AST-00692,Scanner,Hardware,DT,Departure Gates,2018-01-02,101,Out of Warranty,Vendor B,No
+AST-00693,Desktop PC,Hardware,T2,Check-in Hall,2022-10-07,43,Out of Warranty,Vendor C,No
+AST-00694,Shared Mailbox,Email / Collaboration,T2,Check-in Hall,2018-03-01,99,Out of Warranty,Internal IT,Yes
+AST-00695,Access Card Reader,Security Systems,AO,Helpdesk Office,2019-03-30,86,Out of Warranty,Vendor A,Yes
+AST-00696,POS Terminal,POS / Payment,T2,Check-in Hall,2025-10-02,7,Under Warranty,Vendor A,No
+AST-00697,Kiosk Printer,Self-Service Kiosk,CG,Ramp Access,2021-09-20,56,Out of Warranty,Vendor B,No
+AST-00698,Thin Client,Hardware,T2,Baggage Claim,2025-12-18,4,Under Warranty,Internal IT,No
+AST-00699,Peripheral,Hardware,DT,Baggage Claim,2020-06-05,71,Out of Warranty,Internal IT,No
+AST-00700,Check-in Kiosk,Self-Service Kiosk,DT,Check-in Hall,2018-08-04,94,Out of Warranty,Vendor A,No
+AST-00701,Check-in Kiosk,Self-Service Kiosk,T2,Passport Control,2021-03-23,62,Out of Warranty,Vendor C,No
+AST-00702,Backup System,Server / Database,AO,Server Room,2020-10-20,67,Out of Warranty,Internal IT,No
+AST-00703,Database Server,Server / Database,AO,Helpdesk Office,2018-05-01,97,Out of Warranty,Vendor C,No
+AST-00704,Router,Network,CG,Warehouse,2019-12-27,77,Out of Warranty,Vendor A,No
+AST-00705,CCTV Camera,Security Systems,DT,Arrival Hall,2024-01-31,27,Under Warranty,Vendor B,Yes
+AST-00706,FIDS Display,Flight Information Display,CG,Warehouse,2023-05-04,36,Out of Warranty,OEM Support,No
+AST-00707,User Account,Access Management,DT,Baggage Claim,2021-01-12,64,Out of Warranty,Vendor B,Yes
+AST-00708,POS Terminal,POS / Payment,T1,Retail Area,2018-06-11,96,Out of Warranty,Internal IT,Yes
+AST-00709,CCTV Camera,Security Systems,T2,Arrival Hall,2019-03-01,87,Out of Warranty,Vendor B,No
+AST-00710,CCTV Camera,Security Systems,T1,Baggage Claim,2025-12-15,4,Under Warranty,Vendor B,No
+AST-00711,Office Printer,Printer,CG,Cargo Office,2020-02-20,75,Out of Warranty,Internal IT,No
+AST-00712,Router,Network,T2,Arrival Hall,2020-06-25,71,Out of Warranty,Internal IT,Yes
+AST-00713,FIDS Controller,Flight Information Display,T1,Passport Control,2023-11-17,29,Under Warranty,Vendor B,No
+AST-00714,Access Point,Network,T2,Check-in Hall,2019-01-15,88,Out of Warranty,Internal IT,No
+AST-00715,Baggage Belt Sensor,Baggage Systems,T2,Arrival Hall,2023-05-02,36,Out of Warranty,OEM Support,No
+AST-00716,Baggage Scanner,Baggage Systems,T1,Arrival Hall,2024-07-01,22,Under Warranty,Vendor B,No
+AST-00717,Baggage Scanner,Baggage Systems,T2,Check-in Hall,2023-07-08,34,Under Warranty,Internal IT,No
+AST-00718,Email Account,Email / Collaboration,T1,Security Checkpoint,2018-10-24,91,Out of Warranty,Vendor A,No
+AST-00719,POS Terminal,POS / Payment,DT,Arrival Hall,2021-06-23,59,Out of Warranty,Vendor C,No
+AST-00720,Reporting System,Business Application,T2,Security Checkpoint,2019-09-23,80,Out of Warranty,Vendor B,No
+AST-00721,Network Cable,Network,AO,Server Room,2023-02-19,38,Out of Warranty,Vendor A,Yes
+AST-00722,Media Player,Flight Information Display,AO,Operations Room,2018-02-01,100,Out of Warranty,Vendor C,Yes
+AST-00723,Baggage Belt Sensor,Baggage Systems,T1,Departure Gates,2019-10-29,79,Out of Warranty,Vendor C,No
+AST-00724,Office Printer,Printer,DT,Security Checkpoint,2023-10-28,30,Under Warranty,Vendor A,No
+AST-00725,Identity System,Access Management,DT,Security Checkpoint,2020-12-21,65,Out of Warranty,Vendor C,Yes
+AST-00726,POS Terminal,POS / Payment,AO,Server Room,2020-09-29,68,Out of Warranty,Vendor C,Yes
+AST-00727,Virtual Server,Server / Database,DT,Security Checkpoint,2023-11-20,29,Under Warranty,Internal IT,No
+AST-00728,Firewall,Network,AO,IT Office,2022-04-20,49,Out of Warranty,Vendor A,No
+AST-00729,Database Server,Server / Database,T2,Passport Control,2023-07-10,34,Under Warranty,Vendor A,No
+AST-00730,Bag Tag Printer,Printer,AO,Server Room,2019-06-01,84,Out of Warranty,Vendor A,No
+AST-00731,POS Terminal,POS / Payment,AO,Operations Room,2025-04-28,12,Under Warranty,Internal IT,No
+AST-00732,Receipt Printer,POS / Payment,DT,Security Checkpoint,2024-04-27,24,Under Warranty,Vendor B,No
+AST-00733,Kiosk Printer,Self-Service Kiosk,T1,Retail Area,2021-11-28,53,Out of Warranty,Internal IT,Yes
+AST-00734,Receipt Printer,POS / Payment,T2,Departure Gates,2025-04-12,12,Under Warranty,Vendor B,Yes
+AST-00735,Storage Unit,Server / Database,AO,Helpdesk Office,2024-09-17,19,Under Warranty,Internal IT,No
+AST-00736,Identity System,Access Management,AO,Server Room,2022-05-09,48,Out of Warranty,Internal IT,No
+AST-00737,Payment Gateway,POS / Payment,T1,Check-in Hall,2024-12-27,16,Under Warranty,Vendor B,Yes
+AST-00738,CCTV Camera,Security Systems,T1,Departure Gates,2024-04-07,25,Under Warranty,Vendor B,No
+AST-00739,Baggage Belt Sensor,Baggage Systems,T1,Check-in Hall,2020-11-22,66,Out of Warranty,Vendor C,Yes
+AST-00740,Boarding Pass Printer,Printer,T2,Passport Control,2020-08-16,69,Out of Warranty,OEM Support,No
+AST-00741,Identity System,Access Management,T2,Departure Gates,2018-02-26,99,Out of Warranty,Vendor C,No
+AST-00742,Email Account,Email / Collaboration,T1,Departure Gates,2024-11-23,17,Under Warranty,Vendor B,Yes
+AST-00743,Peripheral,Hardware,T1,Arrival Hall,2023-02-15,39,Out of Warranty,Vendor A,No
+AST-00744,Office Printer,Printer,DT,Departure Gates,2025-01-13,15,Under Warranty,Internal IT,No
+AST-00745,Access Card Reader,Security Systems,T1,Departure Gates,2025-10-12,6,Under Warranty,Internal IT,No
+AST-00746,FIDS Display,Flight Information Display,T2,Arrival Hall,2019-08-24,81,Out of Warranty,Internal IT,Yes
+AST-00747,Email Account,Email / Collaboration,DT,Departure Gates,2018-10-23,91,Out of Warranty,Vendor B,No
+AST-00748,FIDS Controller,Flight Information Display,T2,Retail Area,2022-08-23,44,Under Warranty,Vendor B,No
+AST-00749,Boarding Pass Printer,Printer,T2,Retail Area,2021-08-18,57,Out of Warranty,Vendor C,No
+AST-00750,Access Card Reader,Security Systems,T2,Security Checkpoint,2020-10-29,67,Out of Warranty,Vendor B,No
+AST-00751,Backup System,Server / Database,CG,Warehouse,2021-02-15,63,Out of Warranty,Internal IT,No
+AST-00752,Receipt Printer,POS / Payment,T2,Departure Gates,2023-10-15,30,Under Warranty,Vendor A,No
+AST-00753,Collaboration App,Email / Collaboration,T2,Check-in Hall,2018-06-05,96,Out of Warranty,Vendor B,Yes
+AST-00754,Access Card Reader,Security Systems,T1,Retail Area,2020-01-18,76,Out of Warranty,Internal IT,No
+AST-00755,Backup System,Server / Database,T1,Passport Control,2018-08-24,93,Out of Warranty,Vendor B,Yes
+AST-00756,Scanner,Hardware,CG,Cargo Office,2025-09-22,7,Under Warranty,Internal IT,Yes
+AST-00757,Kiosk Printer,Self-Service Kiosk,T2,Baggage Claim,2018-12-24,89,Out of Warranty,Internal IT,No
+AST-00758,Desktop PC,Hardware,T1,Check-in Hall,2024-01-29,27,Under Warranty,OEM Support,Yes
+AST-00759,X-ray Workstation,Security Systems,T2,Security Checkpoint,2024-10-26,18,Under Warranty,Vendor C,No
+AST-00760,Database Server,Server / Database,DT,Baggage Claim,2025-11-11,5,Under Warranty,Vendor A,Yes
+AST-00761,POS Terminal,POS / Payment,T1,Baggage Claim,2019-09-21,80,Out of Warranty,Vendor A,No
+AST-00762,Backup System,Server / Database,T2,Baggage Claim,2023-03-30,37,Out of Warranty,Vendor B,No
+AST-00763,FIDS Display,Flight Information Display,AO,Helpdesk Office,2018-02-06,100,Out of Warranty,Vendor C,Yes
+AST-00764,Database Server,Server / Database,DT,Arrival Hall,2025-06-28,10,Under Warranty,Internal IT,Yes
+AST-00765,Payment Gateway,POS / Payment,T2,Security Checkpoint,2025-11-21,5,Under Warranty,Vendor A,Yes
+AST-00766,User Account,Access Management,T2,Retail Area,2024-12-21,16,Under Warranty,Internal IT,No
+AST-00767,Storage Unit,Server / Database,T1,Arrival Hall,2020-02-13,75,Out of Warranty,Vendor A,No
+AST-00768,Switch,Network,T2,Departure Gates,2023-02-01,39,Under Warranty,Internal IT,No
+AST-00769,Access Role,Access Management,DT,Check-in Hall,2020-08-09,69,Out of Warranty,Vendor B,No
+AST-00770,Scanner,Hardware,T1,Arrival Hall,2024-05-30,23,Under Warranty,Internal IT,No
+AST-00771,Collaboration App,Email / Collaboration,T1,Baggage Claim,2018-04-21,97,Out of Warranty,Vendor B,No
+AST-00772,Shared Mailbox,Email / Collaboration,T1,Baggage Claim,2023-10-30,30,Under Warranty,Vendor A,Yes
+AST-00773,Switch,Network,DT,Arrival Hall,2022-11-12,42,Under Warranty,Internal IT,No
+AST-00774,Airport App,Business Application,T2,Arrival Hall,2023-06-21,34,Under Warranty,Vendor A,No
+AST-00775,Identity System,Access Management,AO,IT Office,2023-03-12,38,Out of Warranty,Vendor A,No
+AST-00776,Boarding Pass Printer,Printer,DT,Check-in Hall,2018-11-07,91,Out of Warranty,OEM Support,No
+AST-00777,Reporting System,Business Application,AO,IT Office,2021-11-18,54,Out of Warranty,Vendor B,No
+AST-00778,Payment Gateway,POS / Payment,T2,Baggage Claim,2018-03-28,98,Out of Warranty,Vendor C,No
+AST-00779,Scanner,Hardware,T1,Passport Control,2022-11-22,41,Under Warranty,Vendor A,Yes
+AST-00780,Access Card Reader,Security Systems,T2,Baggage Claim,2023-04-25,36,Out of Warranty,Internal IT,No
+AST-00781,User Account,Access Management,AO,Helpdesk Office,2020-11-19,66,Out of Warranty,Internal IT,No
+AST-00782,Receipt Printer,POS / Payment,T1,Check-in Hall,2018-07-29,94,Out of Warranty,Vendor A,No
+AST-00783,Desktop PC,Hardware,T1,Retail Area,2021-08-23,57,Out of Warranty,Vendor A,No
+AST-00784,Storage Unit,Server / Database,T2,Baggage Claim,2023-08-21,32,Out of Warranty,Internal IT,No
+AST-00785,Thin Client,Hardware,T2,Arrival Hall,2021-07-28,57,Out of Warranty,Internal IT,No
+AST-00786,Collaboration App,Email / Collaboration,DT,Check-in Hall,2022-08-16,45,Out of Warranty,Vendor A,No
+AST-00787,X-ray Workstation,Security Systems,T1,Departure Gates,2024-05-09,24,Under Warranty,Vendor A,No
+AST-00788,Kiosk Printer,Self-Service Kiosk,T2,Security Checkpoint,2024-07-27,21,Under Warranty,OEM Support,Yes
+AST-00789,Baggage Belt Sensor,Baggage Systems,T1,Arrival Hall,2019-05-22,84,Out of Warranty,Internal IT,No
+AST-00790,Storage Unit,Server / Database,DT,Departure Gates,2023-03-13,38,Out of Warranty,Vendor B,No
+AST-00791,Access Card Reader,Security Systems,T2,Baggage Claim,2024-07-08,22,Under Warranty,Vendor A,No
+AST-00792,FIDS Controller,Flight Information Display,AO,Helpdesk Office,2023-11-15,29,Under Warranty,Vendor B,No
+AST-00793,Email Account,Email / Collaboration,T1,Departure Gates,2022-05-13,48,Out of Warranty,Internal IT,Yes
+AST-00794,Identity System,Access Management,AO,IT Office,2022-01-03,52,Out of Warranty,Vendor A,No
+AST-00795,Airport App,Business Application,T2,Baggage Claim,2018-10-28,91,Out of Warranty,Vendor B,No
+AST-00796,Shared Mailbox,Email / Collaboration,T1,Security Checkpoint,2018-04-10,98,Out of Warranty,Vendor C,No
+AST-00797,Payment Gateway,POS / Payment,DT,Baggage Claim,2023-08-25,32,Under Warranty,Internal IT,No
+AST-00798,X-ray Workstation,Security Systems,AO,Operations Room,2020-07-11,70,Out of Warranty,Internal IT,No
+AST-00799,Switch,Network,DT,Security Checkpoint,2022-11-28,41,Out of Warranty,Internal IT,Yes
+AST-00800,Collaboration App,Email / Collaboration,CG,Cargo Office,2018-09-27,92,Out of Warranty,Internal IT,No
+AST-00801,Access Card Reader,Security Systems,AO,Operations Room,2025-01-07,15,Under Warranty,OEM Support,No
+AST-00802,Database Server,Server / Database,AO,Server Room,2018-09-08,93,Out of Warranty,Internal IT,No
+AST-00803,Baggage Scanner,Baggage Systems,DT,Security Checkpoint,2022-09-15,44,Under Warranty,Internal IT,No
+AST-00804,Access Point,Network,DT,Departure Gates,2023-10-20,30,Under Warranty,OEM Support,No
+AST-00805,Reporting System,Business Application,AO,Server Room,2020-09-03,68,Out of Warranty,Vendor C,No
+AST-00806,Access Point,Network,T1,Security Checkpoint,2025-12-12,4,Under Warranty,Vendor C,No
+AST-00807,CCTV Camera,Security Systems,DT,Departure Gates,2021-08-25,57,Out of Warranty,Vendor A,No
+AST-00808,Baggage Scanner,Baggage Systems,T2,Security Checkpoint,2019-06-04,84,Out of Warranty,Vendor A,No
+AST-00809,Kiosk Scanner,Self-Service Kiosk,AO,Server Room,2019-05-06,85,Out of Warranty,Internal IT,No
+AST-00810,Payment Gateway,POS / Payment,CG,Ramp Access,2025-05-22,11,Under Warranty,Vendor A,Yes
+AST-00811,Access Point,Network,DT,Check-in Hall,2022-10-11,43,Out of Warranty,Vendor B,No
+AST-00812,Desktop PC,Hardware,T1,Retail Area,2022-07-20,46,Under Warranty,Internal IT,No
+AST-00813,Payment Gateway,POS / Payment,T2,Retail Area,2020-05-21,72,Out of Warranty,Vendor C,No
+AST-00814,X-ray Workstation,Security Systems,T1,Passport Control,2021-08-05,57,Out of Warranty,Vendor A,No
+AST-00815,Payment Gateway,POS / Payment,T1,Retail Area,2022-05-30,47,Out of Warranty,Internal IT,No
+AST-00816,Receipt Printer,POS / Payment,DT,Departure Gates,2024-12-01,17,Under Warranty,OEM Support,No
+AST-00817,Collaboration App,Email / Collaboration,T1,Check-in Hall,2018-02-04,100,Out of Warranty,Vendor A,No
+AST-00818,Payment Gateway,POS / Payment,T2,Departure Gates,2019-03-25,86,Out of Warranty,Vendor A,No
+AST-00819,Email Account,Email / Collaboration,CG,Cargo Office,2019-09-25,80,Out of Warranty,OEM Support,No
+AST-00820,Baggage Belt Sensor,Baggage Systems,T2,Departure Gates,2023-07-12,34,Under Warranty,OEM Support,No
+AST-00821,Baggage Scanner,Baggage Systems,T1,Security Checkpoint,2021-02-18,63,Out of Warranty,OEM Support,No
+AST-00822,X-ray Workstation,Security Systems,DT,Check-in Hall,2025-09-18,7,Under Warranty,OEM Support,Yes
+AST-00823,Access Card Reader,Security Systems,AO,Operations Room,2024-08-22,20,Under Warranty,Vendor B,No
+AST-00824,Storage Unit,Server / Database,T2,Retail Area,2023-02-09,39,Out of Warranty,OEM Support,Yes
+AST-00825,Access Card Reader,Security Systems,AO,Server Room,2025-04-04,13,Under Warranty,OEM Support,No
+AST-00826,X-ray Workstation,Security Systems,DT,Check-in Hall,2018-11-14,90,Out of Warranty,Vendor B,No
+AST-00827,Access Card Reader,Security Systems,T1,Arrival Hall,2018-01-23,100,Out of Warranty,OEM Support,No
+AST-00828,Thin Client,Hardware,T2,Arrival Hall,2021-01-27,64,Out of Warranty,Vendor A,Yes
+AST-00829,Boarding Pass Printer,Printer,T2,Passport Control,2019-11-17,78,Out of Warranty,Vendor A,No
+AST-00830,Access Role,Access Management,T1,Retail Area,2018-12-04,90,Out of Warranty,Vendor B,No
+AST-00831,Receipt Printer,POS / Payment,T1,Arrival Hall,2020-11-14,66,Out of Warranty,Internal IT,Yes
+AST-00832,Kiosk Printer,Self-Service Kiosk,DT,Baggage Claim,2018-01-04,101,Out of Warranty,Vendor A,No
+AST-00833,Sorter Controller,Baggage Systems,DT,Check-in Hall,2022-07-11,46,Out of Warranty,Vendor C,Yes
+AST-00834,Email Account,Email / Collaboration,DT,Baggage Claim,2024-05-28,23,Under Warranty,Vendor C,No
+AST-00835,Check-in Kiosk,Self-Service Kiosk,T1,Retail Area,2021-05-14,60,Out of Warranty,Vendor A,No
+AST-00836,Monitor,Hardware,T2,Retail Area,2023-04-02,37,Out of Warranty,Vendor C,Yes
+AST-00837,Receipt Printer,POS / Payment,AO,Helpdesk Office,2022-01-04,52,Out of Warranty,OEM Support,No
+AST-00838,Database Server,Server / Database,T2,Check-in Hall,2024-10-22,18,Under Warranty,Vendor A,No
+AST-00839,Airport App,Business Application,AO,Server Room,2024-08-19,20,Under Warranty,Vendor C,No
+AST-00840,Sorter Controller,Baggage Systems,AO,Operations Room,2019-03-05,87,Out of Warranty,Vendor A,No
+AST-00841,CCTV Camera,Security Systems,T1,Arrival Hall,2025-06-05,11,Under Warranty,Vendor C,No
+AST-00842,Access Role,Access Management,DT,Baggage Claim,2025-08-29,8,Under Warranty,Vendor C,Yes
+AST-00843,Receipt Printer,POS / Payment,AO,Server Room,2023-06-05,35,Under Warranty,OEM Support,No
+AST-00844,Collaboration App,Email / Collaboration,DT,Security Checkpoint,2022-12-30,40,Out of Warranty,Internal IT,No
+AST-00845,Access Card Reader,Security Systems,T1,Departure Gates,2024-04-09,25,Under Warranty,Vendor C,No
+AST-00846,Shared Mailbox,Email / Collaboration,T2,Retail Area,2019-08-24,81,Out of Warranty,Vendor B,No
+AST-00847,Bag Tag Printer,Printer,DT,Arrival Hall,2023-04-23,36,Out of Warranty,Vendor A,No
+AST-00848,Database Server,Server / Database,CG,Warehouse,2025-01-07,15,Under Warranty,Vendor B,No
+AST-00849,Boarding Pass Printer,Printer,DT,Departure Gates,2023-07-23,33,Under Warranty,Vendor B,No
+AST-00850,Reporting System,Business Application,T1,Arrival Hall,2023-10-03,31,Out of Warranty,Vendor B,No
+AST-00851,Baggage Scanner,Baggage Systems,AO,Operations Room,2021-07-13,58,Out of Warranty,Vendor A,No
+AST-00852,Access Role,Access Management,T1,Passport Control,2020-10-06,67,Out of Warranty,Vendor B,Yes
+AST-00853,Switch,Network,T2,Security Checkpoint,2018-09-29,92,Out of Warranty,Vendor C,No
+AST-00854,Access Card Reader,Security Systems,DT,Departure Gates,2025-09-14,7,Under Warranty,Vendor A,No
+AST-00855,Kiosk Printer,Self-Service Kiosk,AO,IT Office,2025-04-14,12,Under Warranty,Vendor A,No
+AST-00856,Kiosk Printer,Self-Service Kiosk,AO,Operations Room,2022-02-24,50,Out of Warranty,Internal IT,No
+AST-00857,Access Card Reader,Security Systems,T2,Baggage Claim,2021-05-21,60,Out of Warranty,Vendor C,No
+AST-00858,Payment Gateway,POS / Payment,DT,Baggage Claim,2022-09-15,44,Out of Warranty,Vendor C,Yes
+AST-00859,Baggage Belt Sensor,Baggage Systems,AO,Operations Room,2019-01-29,88,Out of Warranty,Vendor B,Yes
+AST-00860,Baggage Belt Sensor,Baggage Systems,T2,Baggage Claim,2018-04-22,97,Out of Warranty,Internal IT,Yes
+AST-00861,Sorter Controller,Baggage Systems,T1,Baggage Claim,2019-08-15,81,Out of Warranty,Vendor C,No
+AST-00862,Collaboration App,Email / Collaboration,DT,Arrival Hall,2022-01-30,51,Out of Warranty,Vendor A,No
+AST-00863,FIDS Controller,Flight Information Display,T2,Security Checkpoint,2018-11-10,90,Out of Warranty,Vendor A,No
+AST-00864,Workflow App,Business Application,T1,Departure Gates,2018-10-06,92,Out of Warranty,OEM Support,No
+AST-00865,Payment Gateway,POS / Payment,DT,Baggage Claim,2020-08-05,69,Out of Warranty,Vendor B,Yes
+AST-00866,Identity System,Access Management,CG,Cargo Office,2018-06-05,96,Out of Warranty,Vendor C,No
+AST-00867,Payment Gateway,POS / Payment,T2,Passport Control,2022-04-17,49,Out of Warranty,Vendor A,No
+AST-00868,Workflow App,Business Application,DT,Departure Gates,2021-04-19,61,Out of Warranty,Vendor B,No
+AST-00869,FIDS Display,Flight Information Display,T1,Departure Gates,2022-03-04,50,Out of Warranty,Vendor B,Yes
+AST-00870,Monitor,Hardware,T2,Passport Control,2025-04-20,12,Under Warranty,Vendor A,Yes
+AST-00871,Identity System,Access Management,AO,Helpdesk Office,2018-07-19,94,Out of Warranty,Vendor B,Yes
+AST-00872,Reporting System,Business Application,CG,Cargo Office,2024-03-22,25,Out of Warranty,Internal IT,No
+AST-00873,Payment Gateway,POS / Payment,T2,Security Checkpoint,2022-04-16,49,Out of Warranty,Internal IT,No
+AST-00874,Airport App,Business Application,T2,Arrival Hall,2020-07-02,70,Out of Warranty,Internal IT,Yes
+AST-00875,Boarding Pass Printer,Printer,T2,Passport Control,2025-09-23,7,Under Warranty,Vendor C,No
+AST-00876,Airport App,Business Application,AO,Server Room,2025-12-22,4,Under Warranty,Vendor A,No
+AST-00877,Access Card Reader,Security Systems,AO,Operations Room,2019-07-23,82,Out of Warranty,Vendor A,No
+AST-00878,Office Printer,Printer,T2,Arrival Hall,2018-02-19,99,Out of Warranty,Internal IT,Yes
+AST-00879,Database Server,Server / Database,AO,Server Room,2025-07-11,9,Under Warranty,Internal IT,No
+AST-00880,Collaboration App,Email / Collaboration,AO,IT Office,2025-01-01,16,Under Warranty,Vendor C,No
+AST-00881,Office Printer,Printer,T2,Security Checkpoint,2024-11-20,17,Under Warranty,Internal IT,No
+AST-00882,Check-in Kiosk,Self-Service Kiosk,DT,Check-in Hall,2022-04-17,49,Out of Warranty,Vendor B,No
+AST-00883,Sorter Controller,Baggage Systems,DT,Arrival Hall,2018-07-22,94,Out of Warranty,Vendor A,No
+AST-00884,Boarding Pass Printer,Printer,T2,Check-in Hall,2023-10-08,31,Out of Warranty,Vendor A,No
+AST-00885,Baggage Scanner,Baggage Systems,T2,Departure Gates,2024-08-22,20,Under Warranty,Vendor A,No
+AST-00886,Thin Client,Hardware,T2,Baggage Claim,2022-08-19,45,Out of Warranty,Internal IT,No
+AST-00887,Firewall,Network,T1,Baggage Claim,2021-07-26,58,Out of Warranty,Internal IT,Yes
+AST-00888,Email Account,Email / Collaboration,T2,Arrival Hall,2018-03-17,98,Out of Warranty,Vendor B,No
+AST-00889,FIDS Controller,Flight Information Display,DT,Check-in Hall,2022-02-21,51,Out of Warranty,Internal IT,Yes
+AST-00890,Switch,Network,AO,Server Room,2020-10-26,67,Out of Warranty,Vendor A,No
+AST-00891,Baggage Scanner,Baggage Systems,T1,Check-in Hall,2023-12-24,28,Under Warranty,Vendor A,No
+AST-00892,POS Terminal,POS / Payment,T1,Passport Control,2019-03-26,86,Out of Warranty,Vendor C,Yes
+AST-00893,ERP Module,Business Application,T2,Arrival Hall,2018-03-17,98,Out of Warranty,OEM Support,Yes
+AST-00894,Access Card Reader,Security Systems,CG,Cargo Office,2022-11-24,41,Under Warranty,Vendor C,Yes
+AST-00895,Sorter Controller,Baggage Systems,T1,Security Checkpoint,2023-08-17,32,Under Warranty,Vendor C,No
+AST-00896,Office Printer,Printer,CG,Ramp Access,2018-08-31,93,Out of Warranty,Vendor A,Yes
+AST-00897,Network Cable,Network,T2,Check-in Hall,2024-09-21,19,Under Warranty,OEM Support,Yes
+AST-00898,Media Player,Flight Information Display,T1,Passport Control,2025-01-28,15,Under Warranty,Vendor C,No
+AST-00899,Reporting System,Business Application,AO,Helpdesk Office,2022-08-07,45,Out of Warranty,Internal IT,No
+AST-00900,Media Player,Flight Information Display,T1,Passport Control,2020-08-13,69,Out of Warranty,Vendor A,No
+AST-00901,Office Printer,Printer,AO,IT Office,2020-04-04,73,Out of Warranty,Internal IT,No
+AST-00902,Monitor,Hardware,AO,Helpdesk Office,2023-08-14,33,Under Warranty,OEM Support,Yes
+AST-00903,Payment Gateway,POS / Payment,T1,Arrival Hall,2018-12-17,89,Out of Warranty,Vendor B,Yes
+AST-00904,Kiosk Printer,Self-Service Kiosk,T2,Retail Area,2020-11-06,66,Out of Warranty,Vendor C,No
+AST-00905,Virtual Server,Server / Database,DT,Check-in Hall,2022-06-06,47,Out of Warranty,Vendor A,No
+AST-00906,Media Player,Flight Information Display,DT,Baggage Claim,2022-01-20,52,Out of Warranty,Vendor A,No
+AST-00907,Access Point,Network,T1,Passport Control,2019-11-01,79,Out of Warranty,Vendor B,Yes
+AST-00908,Peripheral,Hardware,T2,Security Checkpoint,2022-02-17,51,Out of Warranty,Vendor A,Yes
+AST-00909,Email Account,Email / Collaboration,T1,Departure Gates,2022-03-04,50,Out of Warranty,Vendor A,No
+AST-00910,Desktop PC,Hardware,T1,Passport Control,2018-04-03,98,Out of Warranty,Vendor B,No
+AST-00911,Payment Gateway,POS / Payment,CG,Cargo Office,2023-01-22,39,Out of Warranty,Vendor A,No
+AST-00912,Baggage Scanner,Baggage Systems,DT,Departure Gates,2024-06-27,22,Under Warranty,Vendor C,No
+AST-00913,User Account,Access Management,T2,Departure Gates,2024-12-02,17,Under Warranty,Vendor B,No
+AST-00914,Airport App,Business Application,T1,Retail Area,2018-06-18,95,Out of Warranty,Vendor A,No
+AST-00915,Access Role,Access Management,T1,Arrival Hall,2018-02-03,100,Out of Warranty,Internal IT,No
+AST-00916,Firewall,Network,DT,Security Checkpoint,2025-07-05,10,Under Warranty,Internal IT,No
+AST-00917,Kiosk Scanner,Self-Service Kiosk,AO,IT Office,2021-12-21,53,Out of Warranty,Vendor B,No
+AST-00918,User Account,Access Management,T1,Passport Control,2024-12-21,16,Under Warranty,Vendor B,No
+AST-00919,Baggage Scanner,Baggage Systems,CG,Ramp Access,2018-12-08,90,Out of Warranty,OEM Support,Yes
+AST-00920,ERP Module,Business Application,T1,Passport Control,2022-03-21,50,Out of Warranty,Internal IT,No
+AST-00921,X-ray Workstation,Security Systems,T2,Check-in Hall,2020-01-20,76,Out of Warranty,Vendor A,No
+AST-00922,Firewall,Network,CG,Warehouse,2022-03-01,50,Out of Warranty,Internal IT,No
+AST-00923,X-ray Workstation,Security Systems,T2,Arrival Hall,2024-01-31,27,Under Warranty,Vendor A,Yes
+AST-00924,Access Point,Network,T2,Passport Control,2023-05-20,35,Under Warranty,Vendor A,No
+AST-00925,FIDS Controller,Flight Information Display,DT,Check-in Hall,2023-02-16,39,Out of Warranty,Vendor C,No
+AST-00926,Kiosk Scanner,Self-Service Kiosk,DT,Baggage Claim,2021-07-08,58,Out of Warranty,Vendor A,Yes
+AST-00927,Receipt Printer,POS / Payment,DT,Departure Gates,2020-04-29,73,Out of Warranty,Internal IT,No
+AST-00928,Collaboration App,Email / Collaboration,DT,Baggage Claim,2018-08-04,94,Out of Warranty,Internal IT,No
+AST-00929,Workflow App,Business Application,T1,Passport Control,2022-09-15,44,Out of Warranty,Vendor C,No
+AST-00930,Router,Network,T2,Check-in Hall,2025-08-24,8,Under Warranty,Vendor B,Yes
+AST-00931,Office Printer,Printer,T1,Check-in Hall,2022-11-04,42,Out of Warranty,Vendor A,No
+AST-00932,Payment Gateway,POS / Payment,T1,Baggage Claim,2020-09-04,68,Out of Warranty,Vendor A,Yes
+AST-00933,Baggage Belt Sensor,Baggage Systems,T2,Passport Control,2025-07-14,9,Under Warranty,Internal IT,No
+AST-00934,Access Role,Access Management,T2,Check-in Hall,2024-07-23,21,Under Warranty,Internal IT,No
+AST-00935,Shared Mailbox,Email / Collaboration,T1,Retail Area,2021-10-08,55,Out of Warranty,Vendor C,No
+AST-00936,Sorter Controller,Baggage Systems,T1,Check-in Hall,2021-01-07,64,Out of Warranty,Vendor B,No
+AST-00937,Workflow App,Business Application,T1,Security Checkpoint,2020-04-01,74,Out of Warranty,Vendor A,No
+AST-00938,Peripheral,Hardware,DT,Check-in Hall,2020-01-31,76,Out of Warranty,Internal IT,No
+AST-00939,Baggage Belt Sensor,Baggage Systems,CG,Warehouse,2019-08-04,82,Out of Warranty,Internal IT,No
+AST-00940,User Account,Access Management,T2,Departure Gates,2019-11-28,78,Out of Warranty,Internal IT,No
+AST-00941,Payment Gateway,POS / Payment,T2,Check-in Hall,2024-02-01,27,Under Warranty,Vendor A,No
+AST-00942,Monitor,Hardware,CG,Cargo Office,2022-03-01,50,Out of Warranty,Vendor A,No
+AST-00943,Baggage Scanner,Baggage Systems,AO,IT Office,2023-08-29,32,Under Warranty,Vendor A,No
+AST-00944,Kiosk Printer,Self-Service Kiosk,AO,Operations Room,2025-06-09,10,Under Warranty,Vendor C,Yes
+AST-00945,Scanner,Hardware,AO,Helpdesk Office,2023-01-28,39,Out of Warranty,OEM Support,Yes
+AST-00946,Receipt Printer,POS / Payment,T2,Arrival Hall,2024-03-08,26,Under Warranty,Vendor A,Yes
+AST-00947,Kiosk Scanner,Self-Service Kiosk,T1,Passport Control,2020-10-18,67,Out of Warranty,Vendor A,No
+AST-00948,CCTV Camera,Security Systems,T2,Check-in Hall,2018-09-09,93,Out of Warranty,Vendor B,No
+AST-00949,Thin Client,Hardware,AO,Server Room,2022-12-09,41,Under Warranty,Vendor A,No
+AST-00950,Office Printer,Printer,T1,Passport Control,2019-07-13,82,Out of Warranty,Vendor B,No
+AST-00951,ERP Module,Business Application,AO,Helpdesk Office,2021-05-05,60,Out of Warranty,Internal IT,No
+AST-00952,FIDS Controller,Flight Information Display,T1,Retail Area,2023-06-25,34,Under Warranty,Vendor A,Yes
+AST-00953,Reporting System,Business Application,T1,Baggage Claim,2023-11-27,29,Under Warranty,OEM Support,No
+AST-00954,Airport App,Business Application,AO,IT Office,2023-10-28,30,Under Warranty,Internal IT,No
+AST-00955,Kiosk Printer,Self-Service Kiosk,CG,Cargo Office,2020-05-22,72,Out of Warranty,Vendor A,No
+AST-00956,Kiosk Printer,Self-Service Kiosk,AO,Server Room,2019-12-21,77,Out of Warranty,Vendor C,No
+AST-00957,Kiosk Scanner,Self-Service Kiosk,T2,Security Checkpoint,2024-03-14,25,Under Warranty,Vendor B,No
+AST-00958,Receipt Printer,POS / Payment,CG,Warehouse,2022-06-23,46,Out of Warranty,Internal IT,Yes
+AST-00959,Sorter Controller,Baggage Systems,T2,Departure Gates,2024-08-05,21,Under Warranty,Internal IT,No
+AST-00960,User Account,Access Management,T1,Departure Gates,2022-01-15,52,Out of Warranty,Internal IT,No
+AST-00961,Access Card Reader,Security Systems,AO,Operations Room,2018-01-24,100,Out of Warranty,OEM Support,No
+AST-00962,Payment Gateway,POS / Payment,T2,Retail Area,2024-09-01,20,Under Warranty,Vendor A,No
+AST-00963,Thin Client,Hardware,T1,Security Checkpoint,2021-11-01,54,Out of Warranty,Vendor C,No
+AST-00964,Airport App,Business Application,DT,Security Checkpoint,2022-07-28,45,Out of Warranty,Vendor A,Yes
+AST-00965,Payment Gateway,POS / Payment,CG,Ramp Access,2024-09-11,19,Under Warranty,Vendor C,No
+AST-00966,Email Account,Email / Collaboration,T2,Security Checkpoint,2019-08-19,81,Out of Warranty,Internal IT,No
+AST-00967,Media Player,Flight Information Display,T1,Security Checkpoint,2020-05-01,73,Out of Warranty,Internal IT,Yes
+AST-00968,FIDS Controller,Flight Information Display,T1,Retail Area,2018-08-03,94,Out of Warranty,Vendor C,No
+AST-00969,Airport App,Business Application,T2,Retail Area,2018-03-27,98,Out of Warranty,Vendor C,Yes
+AST-00970,Virtual Server,Server / Database,AO,Operations Room,2022-09-20,43,Out of Warranty,Vendor A,Yes
+AST-00971,Payment Gateway,POS / Payment,T1,Baggage Claim,2020-10-16,67,Out of Warranty,Vendor B,No
+AST-00972,Check-in Kiosk,Self-Service Kiosk,T2,Security Checkpoint,2020-09-03,68,Out of Warranty,Vendor A,No
+AST-00973,POS Terminal,POS / Payment,T1,Arrival Hall,2018-10-21,91,Out of Warranty,Internal IT,No
+AST-00974,X-ray Workstation,Security Systems,DT,Departure Gates,2024-11-07,18,Under Warranty,Vendor A,No
+AST-00975,POS Terminal,POS / Payment,CG,Cargo Office,2024-11-19,17,Under Warranty,Vendor C,No
+AST-00976,Shared Mailbox,Email / Collaboration,AO,Server Room,2023-03-07,38,Out of Warranty,Vendor A,No
+AST-00977,POS Terminal,POS / Payment,AO,Server Room,2022-04-15,49,Out of Warranty,Internal IT,No
+AST-00978,Receipt Printer,POS / Payment,AO,Operations Room,2019-10-28,79,Out of Warranty,OEM Support,No
+AST-00979,Kiosk Printer,Self-Service Kiosk,CG,Ramp Access,2025-03-10,13,Under Warranty,Vendor A,No
+AST-00980,Sorter Controller,Baggage Systems,T2,Baggage Claim,2021-06-29,58,Out of Warranty,Vendor A,No
+AST-00981,Firewall,Network,T1,Security Checkpoint,2024-07-18,21,Under Warranty,Vendor B,No
+AST-00982,Payment Gateway,POS / Payment,T2,Arrival Hall,2021-08-07,57,Out of Warranty,Internal IT,No
+AST-00983,FIDS Controller,Flight Information Display,T2,Baggage Claim,2018-02-18,99,Out of Warranty,Vendor B,Yes
+AST-00984,CCTV Camera,Security Systems,T2,Arrival Hall,2022-09-03,44,Under Warranty,Vendor C,No
+AST-00985,Airport App,Business Application,AO,IT Office,2024-09-12,19,Under Warranty,Vendor A,Yes
+AST-00986,Kiosk Scanner,Self-Service Kiosk,T1,Retail Area,2022-07-09,46,Out of Warranty,Vendor B,No
+AST-00987,Collaboration App,Email / Collaboration,DT,Security Checkpoint,2018-06-17,95,Out of Warranty,Internal IT,No
+AST-00988,Shared Mailbox,Email / Collaboration,AO,Server Room,2025-06-02,11,Under Warranty,Internal IT,Yes
+AST-00989,Bag Tag Printer,Printer,AO,Server Room,2023-07-07,34,Under Warranty,OEM Support,No
+AST-00990,POS Terminal,POS / Payment,T2,Passport Control,2023-04-22,36,Under Warranty,Vendor A,Yes
+AST-00991,Media Player,Flight Information Display,T1,Passport Control,2019-01-09,88,Out of Warranty,Vendor B,No
+AST-00992,Payment Gateway,POS / Payment,T2,Arrival Hall,2025-10-04,6,Under Warranty,Internal IT,No
+AST-00993,User Account,Access Management,T2,Check-in Hall,2022-01-30,51,Out of Warranty,Internal IT,No
+AST-00994,ERP Module,Business Application,T1,Retail Area,2024-07-17,21,Under Warranty,Internal IT,No
+AST-00995,Airport App,Business Application,T2,Departure Gates,2018-09-24,92,Out of Warranty,Vendor A,No
+AST-00996,Switch,Network,AO,Server Room,2018-02-22,99,Out of Warranty,Vendor C,No
+AST-00997,Access Card Reader,Security Systems,T2,Check-in Hall,2018-03-30,98,Out of Warranty,Internal IT,No
+AST-00998,CCTV Camera,Security Systems,AO,IT Office,2023-02-02,39,Out of Warranty,OEM Support,No
+AST-00999,User Account,Access Management,AO,IT Office,2020-01-10,76,Out of Warranty,Vendor A,No
+AST-01000,Shared Mailbox,Email / Collaboration,T2,Security Checkpoint,2020-06-28,71,Out of Warranty,Vendor C,Yes
+AST-01001,POS Terminal,POS / Payment,CG,Ramp Access,2022-04-06,49,Out of Warranty,Vendor C,Yes
+AST-01002,Baggage Belt Sensor,Baggage Systems,DT,Check-in Hall,2025-10-12,6,Under Warranty,Internal IT,No
+AST-01003,Reporting System,Business Application,T2,Security Checkpoint,2021-01-02,64,Out of Warranty,Internal IT,No
+AST-01004,Receipt Printer,POS / Payment,AO,Server Room,2018-10-05,92,Out of Warranty,Vendor A,No
+AST-01005,FIDS Controller,Flight Information Display,DT,Departure Gates,2021-03-29,61,Out of Warranty,Internal IT,Yes
+AST-01006,Office Printer,Printer,DT,Security Checkpoint,2022-04-22,49,Out of Warranty,Vendor A,No
+AST-01007,Payment Gateway,POS / Payment,AO,Helpdesk Office,2020-10-17,67,Out of Warranty,Vendor B,Yes
+AST-01008,ERP Module,Business Application,T2,Retail Area,2018-11-21,90,Out of Warranty,Vendor C,No
+AST-01009,Boarding Pass Printer,Printer,T1,Arrival Hall,2022-09-20,43,Out of Warranty,Vendor A,No
+AST-01010,Access Role,Access Management,T1,Departure Gates,2025-04-27,12,Under Warranty,Vendor C,No
+AST-01011,FIDS Display,Flight Information Display,DT,Baggage Claim,2018-07-23,94,Out of Warranty,Vendor A,No
+AST-01012,Access Card Reader,Security Systems,T1,Arrival Hall,2022-09-10,44,Out of Warranty,Internal IT,No
+AST-01013,Virtual Server,Server / Database,T2,Security Checkpoint,2022-02-26,50,Out of Warranty,Vendor B,No
+AST-01014,Kiosk Printer,Self-Service Kiosk,AO,Operations Room,2018-05-12,97,Out of Warranty,Vendor B,Yes
+AST-01015,Monitor,Hardware,DT,Security Checkpoint,2024-11-11,17,Under Warranty,Vendor C,No
+AST-01016,Virtual Server,Server / Database,DT,Arrival Hall,2019-02-24,87,Out of Warranty,Internal IT,No
+AST-01017,CCTV Camera,Security Systems,AO,IT Office,2024-06-04,23,Under Warranty,Vendor A,Yes
+AST-01018,X-ray Workstation,Security Systems,AO,Helpdesk Office,2019-03-26,86,Out of Warranty,OEM Support,No
+AST-01019,X-ray Workstation,Security Systems,T2,Baggage Claim,2024-05-26,23,Under Warranty,Internal IT,No
+AST-01020,Scanner,Hardware,T2,Check-in Hall,2025-08-18,8,Under Warranty,Vendor C,No
+AST-01021,ERP Module,Business Application,T2,Departure Gates,2019-12-29,77,Out of Warranty,Vendor A,No
+AST-01022,POS Terminal,POS / Payment,T2,Security Checkpoint,2024-09-26,19,Under Warranty,OEM Support,No
+AST-01023,POS Terminal,POS / Payment,T2,Passport Control,2021-09-20,56,Out of Warranty,Vendor A,No
+AST-01024,Kiosk Scanner,Self-Service Kiosk,T1,Baggage Claim,2025-09-24,7,Under Warranty,OEM Support,No
+AST-01025,Firewall,Network,T2,Baggage Claim,2025-02-15,14,Under Warranty,Internal IT,No
+AST-01026,Sorter Controller,Baggage Systems,DT,Baggage Claim,2023-02-28,38,Under Warranty,Vendor B,Yes
+AST-01027,Database Server,Server / Database,T2,Baggage Claim,2023-04-27,36,Out of Warranty,Internal IT,No
+AST-01028,Airport App,Business Application,T1,Baggage Claim,2023-11-06,30,Under Warranty,Internal IT,No
+AST-01029,Storage Unit,Server / Database,DT,Departure Gates,2024-12-12,16,Under Warranty,Internal IT,No
+AST-01030,Email Account,Email / Collaboration,AO,Helpdesk Office,2018-10-02,92,Out of Warranty,Internal IT,Yes
+AST-01031,Media Player,Flight Information Display,DT,Baggage Claim,2022-05-03,48,Out of Warranty,Vendor A,No
+AST-01032,Payment Gateway,POS / Payment,T2,Arrival Hall,2024-03-22,25,Under Warranty,Internal IT,No
+AST-01033,Identity System,Access Management,DT,Baggage Claim,2022-04-01,49,Out of Warranty,Vendor C,No
+AST-01034,Payment Gateway,POS / Payment,AO,Operations Room,2020-10-25,67,Out of Warranty,Vendor C,No
+AST-01035,Boarding Pass Printer,Printer,T2,Retail Area,2025-04-27,12,Under Warranty,Vendor A,Yes
+AST-01036,Sorter Controller,Baggage Systems,T2,Baggage Claim,2022-12-01,41,Out of Warranty,Internal IT,No
+AST-01037,Router,Network,DT,Baggage Claim,2022-07-19,46,Out of Warranty,Internal IT,No
+AST-01038,Airport App,Business Application,T1,Baggage Claim,2025-07-05,10,Under Warranty,OEM Support,No
+AST-01039,User Account,Access Management,T1,Passport Control,2025-06-12,10,Under Warranty,Internal IT,Yes
+AST-01040,Receipt Printer,POS / Payment,DT,Arrival Hall,2024-05-28,23,Under Warranty,Vendor C,No
+AST-01041,Access Point,Network,T2,Baggage Claim,2018-10-22,91,Out of Warranty,Internal IT,Yes
+AST-01042,Peripheral,Hardware,T1,Arrival Hall,2023-04-25,36,Out of Warranty,Vendor C,No
+AST-01043,Peripheral,Hardware,T1,Retail Area,2024-11-02,18,Under Warranty,Vendor A,No
+AST-01044,Payment Gateway,POS / Payment,AO,IT Office,2024-01-22,27,Out of Warranty,Vendor B,Yes
+AST-01045,Check-in Kiosk,Self-Service Kiosk,T2,Check-in Hall,2018-02-19,99,Out of Warranty,Internal IT,No
+AST-01046,Bag Tag Printer,Printer,T2,Passport Control,2025-10-01,7,Under Warranty,Internal IT,Yes
+AST-01047,Payment Gateway,POS / Payment,T1,Passport Control,2018-04-19,97,Out of Warranty,Vendor A,No
+AST-01048,Baggage Belt Sensor,Baggage Systems,T1,Departure Gates,2021-03-31,61,Out of Warranty,OEM Support,Yes
+AST-01049,Receipt Printer,POS / Payment,DT,Arrival Hall,2023-08-31,32,Under Warranty,Vendor B,No
+AST-01050,Receipt Printer,POS / Payment,AO,IT Office,2020-02-03,75,Out of Warranty,Internal IT,No
+AST-01051,Check-in Kiosk,Self-Service Kiosk,DT,Arrival Hall,2023-09-17,31,Under Warranty,Vendor B,No
+AST-01052,Collaboration App,Email / Collaboration,T1,Baggage Claim,2020-10-30,66,Out of Warranty,Internal IT,No
+AST-01053,Check-in Kiosk,Self-Service Kiosk,DT,Baggage Claim,2024-10-18,18,Under Warranty,Vendor A,Yes
+AST-01054,X-ray Workstation,Security Systems,T2,Check-in Hall,2018-08-02,94,Out of Warranty,Vendor A,No
+AST-01055,Kiosk Printer,Self-Service Kiosk,T1,Security Checkpoint,2022-12-24,40,Out of Warranty,Vendor A,No
+AST-01056,Baggage Belt Sensor,Baggage Systems,AO,Server Room,2023-12-26,28,Out of Warranty,Internal IT,Yes
+AST-01057,FIDS Display,Flight Information Display,DT,Baggage Claim,2018-04-25,97,Out of Warranty,Vendor C,No
+AST-01058,ERP Module,Business Application,T2,Passport Control,2023-09-09,32,Under Warranty,OEM Support,Yes
+AST-01059,FIDS Display,Flight Information Display,T2,Security Checkpoint,2022-10-04,43,Under Warranty,Vendor C,No
+AST-01060,User Account,Access Management,AO,Server Room,2018-11-28,90,Out of Warranty,Vendor B,No
+AST-01061,Access Card Reader,Security Systems,T1,Passport Control,2020-05-23,72,Out of Warranty,Internal IT,Yes
+AST-01062,X-ray Workstation,Security Systems,AO,Server Room,2020-04-29,73,Out of Warranty,Vendor B,No
+AST-01063,Payment Gateway,POS / Payment,T2,Baggage Claim,2021-02-06,63,Out of Warranty,Vendor B,Yes
+AST-01064,Email Account,Email / Collaboration,T2,Security Checkpoint,2019-03-15,86,Out of Warranty,Vendor A,Yes
+AST-01065,Firewall,Network,T1,Retail Area,2022-07-31,45,Under Warranty,Vendor B,No
+AST-01066,FIDS Display,Flight Information Display,T1,Retail Area,2025-03-28,13,Under Warranty,Vendor A,Yes
+AST-01067,Reporting System,Business Application,AO,Operations Room,2021-12-29,52,Out of Warranty,Vendor B,Yes
+AST-01068,CCTV Camera,Security Systems,AO,Operations Room,2025-06-09,10,Under Warranty,Vendor A,No
+AST-01069,Access Role,Access Management,T2,Retail Area,2021-05-09,60,Out of Warranty,Vendor C,No
+AST-01070,Bag Tag Printer,Printer,DT,Security Checkpoint,2024-11-16,17,Under Warranty,Internal IT,No
+AST-01071,Shared Mailbox,Email / Collaboration,AO,Operations Room,2019-07-24,82,Out of Warranty,OEM Support,No
+AST-01072,FIDS Controller,Flight Information Display,AO,Helpdesk Office,2025-04-09,12,Under Warranty,OEM Support,No
+AST-01073,Email Account,Email / Collaboration,AO,Operations Room,2022-06-10,47,Out of Warranty,Vendor A,No
+AST-01074,Kiosk Scanner,Self-Service Kiosk,AO,Operations Room,2021-11-01,54,Out of Warranty,Vendor C,Yes
+AST-01075,Virtual Server,Server / Database,T1,Retail Area,2019-06-27,83,Out of Warranty,Vendor A,No
+AST-01076,Boarding Pass Printer,Printer,T2,Check-in Hall,2021-09-30,55,Out of Warranty,Vendor C,Yes
+AST-01077,ERP Module,Business Application,T1,Retail Area,2021-06-25,59,Out of Warranty,Internal IT,No
+AST-01078,Check-in Kiosk,Self-Service Kiosk,T1,Baggage Claim,2025-07-26,9,Under Warranty,Vendor A,Yes
+AST-01079,Identity System,Access Management,CG,Ramp Access,2023-09-02,32,Under Warranty,Vendor C,Yes
+AST-01080,Workflow App,Business Application,AO,Helpdesk Office,2025-01-27,15,Under Warranty,Internal IT,No
+AST-01081,ERP Module,Business Application,T1,Security Checkpoint,2020-06-24,71,Out of Warranty,Internal IT,No
+AST-01082,Receipt Printer,POS / Payment,DT,Arrival Hall,2018-03-18,98,Out of Warranty,Vendor B,No
+AST-01083,Workflow App,Business Application,T2,Passport Control,2023-06-02,35,Under Warranty,Vendor A,No
+AST-01084,Access Card Reader,Security Systems,T1,Departure Gates,2025-07-10,9,Under Warranty,Internal IT,No
+AST-01085,FIDS Controller,Flight Information Display,AO,Server Room,2018-04-09,98,Out of Warranty,Vendor C,No
+AST-01086,Boarding Pass Printer,Printer,AO,Operations Room,2023-07-29,33,Under Warranty,Internal IT,No
+AST-01087,Sorter Controller,Baggage Systems,T2,Arrival Hall,2023-07-15,34,Under Warranty,Vendor B,Yes
+AST-01088,Access Role,Access Management,T1,Check-in Hall,2019-08-08,81,Out of Warranty,Vendor B,No
+AST-01089,Access Card Reader,Security Systems,CG,Cargo Office,2025-07-02,10,Under Warranty,Vendor B,No
+AST-01090,Thin Client,Hardware,T1,Arrival Hall,2021-10-10,55,Out of Warranty,Internal IT,Yes
+AST-01091,Access Role,Access Management,T1,Arrival Hall,2018-11-14,90,Out of Warranty,Internal IT,No
+AST-01092,Kiosk Printer,Self-Service Kiosk,CG,Warehouse,2021-07-12,58,Out of Warranty,Vendor A,Yes
+AST-01093,X-ray Workstation,Security Systems,T1,Security Checkpoint,2019-09-17,80,Out of Warranty,Internal IT,No
+AST-01094,FIDS Display,Flight Information Display,T1,Check-in Hall,2019-10-21,79,Out of Warranty,Internal IT,Yes
+AST-01095,Baggage Scanner,Baggage Systems,T1,Departure Gates,2022-08-05,45,Out of Warranty,Vendor B,No
+AST-01096,Receipt Printer,POS / Payment,DT,Arrival Hall,2023-02-05,39,Out of Warranty,Internal IT,No
+AST-01097,Monitor,Hardware,T2,Arrival Hall,2025-09-14,7,Under Warranty,Internal IT,Yes
+AST-01098,Collaboration App,Email / Collaboration,DT,Arrival Hall,2025-08-31,8,Under Warranty,Vendor A,No
+AST-01099,User Account,Access Management,DT,Departure Gates,2018-08-08,94,Out of Warranty,Vendor A,No
+AST-01100,Shared Mailbox,Email / Collaboration,CG,Cargo Office,2025-12-10,4,Under Warranty,Vendor A,No
+AST-01101,Peripheral,Hardware,T1,Passport Control,2018-04-13,98,Out of Warranty,Vendor B,No
+AST-01102,Check-in Kiosk,Self-Service Kiosk,CG,Cargo Office,2021-02-18,63,Out of Warranty,Vendor A,No
+AST-01103,Payment Gateway,POS / Payment,T2,Departure Gates,2020-01-05,76,Out of Warranty,Vendor A,Yes
+AST-01104,Firewall,Network,AO,Helpdesk Office,2025-02-12,14,Under Warranty,Vendor A,No
+AST-01105,Monitor,Hardware,AO,Operations Room,2020-06-10,71,Out of Warranty,Vendor B,No
+AST-01106,Collaboration App,Email / Collaboration,AO,IT Office,2021-01-18,64,Out of Warranty,Vendor C,Yes
+AST-01107,Reporting System,Business Application,T2,Passport Control,2024-08-22,20,Under Warranty,Vendor A,No
+AST-01108,Thin Client,Hardware,AO,Helpdesk Office,2018-08-23,93,Out of Warranty,Vendor A,Yes
+AST-01109,Monitor,Hardware,DT,Baggage Claim,2019-07-05,83,Out of Warranty,Vendor A,No
+AST-01110,Reporting System,Business Application,T2,Passport Control,2018-06-02,96,Out of Warranty,Internal IT,No
+AST-01111,Boarding Pass Printer,Printer,T2,Baggage Claim,2020-07-21,70,Out of Warranty,Vendor B,No
+AST-01112,Baggage Belt Sensor,Baggage Systems,T2,Baggage Claim,2018-01-02,101,Out of Warranty,Vendor B,No
+AST-01113,Backup System,Server / Database,T1,Passport Control,2025-06-06,10,Under Warranty,OEM Support,Yes
+AST-01114,Payment Gateway,POS / Payment,AO,Server Room,2025-07-28,9,Under Warranty,Vendor C,No
+AST-01115,Peripheral,Hardware,DT,Security Checkpoint,2020-05-06,72,Out of Warranty,Vendor A,No
+AST-01116,Reporting System,Business Application,CG,Warehouse,2019-09-01,81,Out of Warranty,Internal IT,No
+AST-01117,Access Role,Access Management,T1,Passport Control,2019-08-21,81,Out of Warranty,Internal IT,No
+AST-01118,Airport App,Business Application,T1,Passport Control,2020-03-26,74,Out of Warranty,Internal IT,No
+AST-01119,Kiosk Scanner,Self-Service Kiosk,T2,Passport Control,2021-02-13,63,Out of Warranty,Internal IT,No
+AST-01120,User Account,Access Management,AO,Operations Room,2018-07-31,94,Out of Warranty,Vendor B,Yes
+AST-01121,Switch,Network,CG,Cargo Office,2024-02-18,26,Under Warranty,Internal IT,No
+AST-01122,Shared Mailbox,Email / Collaboration,T2,Passport Control,2019-01-27,88,Out of Warranty,Internal IT,Yes
+AST-01123,Baggage Belt Sensor,Baggage Systems,DT,Baggage Claim,2018-06-20,95,Out of Warranty,Vendor A,No
+AST-01124,Boarding Pass Printer,Printer,DT,Baggage Claim,2025-09-21,7,Under Warranty,Vendor C,Yes
+AST-01125,Baggage Belt Sensor,Baggage Systems,T1,Retail Area,2021-01-25,64,Out of Warranty,Internal IT,Yes
+AST-01126,Kiosk Scanner,Self-Service Kiosk,T2,Passport Control,2023-12-26,28,Under Warranty,OEM Support,Yes
+AST-01127,Airport App,Business Application,T2,Check-in Hall,2019-03-01,87,Out of Warranty,OEM Support,No
+AST-01128,FIDS Display,Flight Information Display,AO,Operations Room,2021-05-06,60,Out of Warranty,OEM Support,Yes
+AST-01129,Media Player,Flight Information Display,DT,Arrival Hall,2024-10-18,18,Under Warranty,Vendor B,No
+AST-01130,Reporting System,Business Application,T2,Arrival Hall,2019-06-05,84,Out of Warranty,Internal IT,No
+AST-01131,Baggage Scanner,Baggage Systems,AO,Helpdesk Office,2021-12-19,53,Out of Warranty,Vendor B,No
+AST-01132,Collaboration App,Email / Collaboration,AO,Helpdesk Office,2023-07-18,33,Under Warranty,Vendor A,Yes
+AST-01133,Access Role,Access Management,AO,Server Room,2020-05-12,72,Out of Warranty,Vendor C,Yes
+AST-01134,Shared Mailbox,Email / Collaboration,DT,Check-in Hall,2024-09-14,19,Under Warranty,Vendor A,No
+AST-01135,Storage Unit,Server / Database,T2,Security Checkpoint,2020-08-18,69,Out of Warranty,Vendor C,No
+AST-01136,Reporting System,Business Application,DT,Arrival Hall,2023-03-22,37,Out of Warranty,Vendor B,No
+AST-01137,Shared Mailbox,Email / Collaboration,T2,Retail Area,2023-09-21,31,Under Warranty,Vendor B,No
+AST-01138,ERP Module,Business Application,T2,Retail Area,2019-08-26,81,Out of Warranty,Internal IT,Yes
+AST-01139,Reporting System,Business Application,AO,Helpdesk Office,2021-10-08,55,Out of Warranty,Vendor C,Yes
+AST-01140,Switch,Network,T2,Baggage Claim,2024-12-24,16,Under Warranty,Internal IT,No
+AST-01141,Baggage Scanner,Baggage Systems,T1,Check-in Hall,2025-05-19,11,Under Warranty,Internal IT,No
+AST-01142,Peripheral,Hardware,T2,Security Checkpoint,2020-11-07,66,Out of Warranty,Vendor B,No
+AST-01143,Identity System,Access Management,AO,IT Office,2025-06-18,10,Under Warranty,Vendor C,No
+AST-01144,Office Printer,Printer,T2,Departure Gates,2023-06-02,35,Under Warranty,Vendor B,Yes
+AST-01145,Media Player,Flight Information Display,DT,Departure Gates,2022-12-24,40,Out of Warranty,Vendor C,No
+AST-01146,FIDS Display,Flight Information Display,T2,Departure Gates,2021-05-21,60,Out of Warranty,Vendor B,Yes
+AST-01147,Access Role,Access Management,CG,Ramp Access,2024-05-04,24,Under Warranty,OEM Support,No
+AST-01148,ERP Module,Business Application,DT,Baggage Claim,2018-11-30,90,Out of Warranty,Vendor A,Yes
+AST-01149,Boarding Pass Printer,Printer,T1,Retail Area,2024-09-04,20,Under Warranty,Vendor B,Yes
+AST-01150,Switch,Network,T2,Arrival Hall,2023-03-21,37,Out of Warranty,Internal IT,Yes
+AST-01151,Bag Tag Printer,Printer,T1,Passport Control,2018-12-31,89,Out of Warranty,Internal IT,Yes
+AST-01152,POS Terminal,POS / Payment,T2,Retail Area,2024-05-21,23,Under Warranty,Vendor B,No
+AST-01153,Access Point,Network,T2,Retail Area,2021-07-20,58,Out of Warranty,Vendor C,No
+AST-01154,Monitor,Hardware,T1,Check-in Hall,2018-09-15,92,Out of Warranty,Internal IT,Yes
+AST-01155,Email Account,Email / Collaboration,DT,Security Checkpoint,2019-07-23,82,Out of Warranty,Internal IT,No
+AST-01156,Baggage Belt Sensor,Baggage Systems,T2,Departure Gates,2020-11-10,66,Out of Warranty,OEM Support,No
+AST-01157,Switch,Network,T1,Retail Area,2018-01-03,101,Out of Warranty,Vendor C,No
+AST-01158,Shared Mailbox,Email / Collaboration,T2,Retail Area,2025-04-23,12,Under Warranty,Vendor C,Yes
+AST-01159,Email Account,Email / Collaboration,AO,IT Office,2021-10-21,55,Out of Warranty,Internal IT,No
+AST-01160,User Account,Access Management,T1,Retail Area,2022-09-14,44,Out of Warranty,Internal IT,No
+AST-01161,Media Player,Flight Information Display,CG,Warehouse,2018-01-30,100,Out of Warranty,OEM Support,Yes
+AST-01162,Email Account,Email / Collaboration,AO,Helpdesk Office,2022-10-03,43,Under Warranty,Vendor A,Yes
+AST-01163,Virtual Server,Server / Database,DT,Check-in Hall,2023-02-09,39,Out of Warranty,Vendor B,No
+AST-01164,Access Point,Network,T2,Arrival Hall,2019-10-08,79,Out of Warranty,Vendor C,No
+AST-01165,Kiosk Scanner,Self-Service Kiosk,T2,Departure Gates,2020-11-12,66,Out of Warranty,Vendor C,No
+AST-01166,X-ray Workstation,Security Systems,T1,Baggage Claim,2021-08-22,57,Out of Warranty,Vendor C,Yes
+AST-01167,Email Account,Email / Collaboration,T1,Passport Control,2023-11-29,29,Under Warranty,Vendor B,Yes
+AST-01168,Baggage Scanner,Baggage Systems,T2,Passport Control,2019-06-10,83,Out of Warranty,Vendor B,No
+AST-01169,Email Account,Email / Collaboration,DT,Security Checkpoint,2021-09-16,56,Out of Warranty,Vendor A,No
+AST-01170,Network Cable,Network,AO,Operations Room,2019-05-28,84,Out of Warranty,Vendor C,No
+AST-01171,Router,Network,T2,Departure Gates,2018-07-22,94,Out of Warranty,OEM Support,No
+AST-01172,ERP Module,Business Application,CG,Ramp Access,2022-04-28,48,Out of Warranty,Internal IT,Yes
+AST-01173,User Account,Access Management,T2,Passport Control,2025-07-19,9,Under Warranty,Vendor B,Yes
+AST-01174,Payment Gateway,POS / Payment,DT,Departure Gates,2020-03-26,74,Out of Warranty,Vendor B,Yes
+AST-01175,Payment Gateway,POS / Payment,T2,Baggage Claim,2022-08-28,44,Out of Warranty,OEM Support,No
+AST-01176,Office Printer,Printer,T2,Arrival Hall,2025-10-07,6,Under Warranty,Vendor A,No
+AST-01177,Access Role,Access Management,T2,Passport Control,2024-04-25,24,Out of Warranty,Vendor A,Yes
+AST-01178,Firewall,Network,T2,Check-in Hall,2023-02-01,39,Out of Warranty,OEM Support,No
+AST-01179,FIDS Display,Flight Information Display,T1,Passport Control,2021-08-08,57,Out of Warranty,Vendor C,No
+AST-01180,Access Role,Access Management,CG,Warehouse,2021-07-16,58,Out of Warranty,Vendor B,No
+AST-01181,Backup System,Server / Database,T2,Retail Area,2025-04-25,12,Under Warranty,Internal IT,Yes
+AST-01182,Identity System,Access Management,T2,Baggage Claim,2019-04-30,85,Out of Warranty,OEM Support,No
+AST-01183,CCTV Camera,Security Systems,T1,Security Checkpoint,2025-01-11,15,Under Warranty,Vendor B,Yes
+AST-01184,Airport App,Business Application,T1,Departure Gates,2021-03-25,62,Out of Warranty,Vendor A,No
+AST-01185,Router,Network,T2,Security Checkpoint,2023-10-19,30,Under Warranty,Vendor B,Yes
+AST-01186,User Account,Access Management,T2,Passport Control,2022-11-13,42,Out of Warranty,OEM Support,Yes
+AST-01187,Payment Gateway,POS / Payment,DT,Check-in Hall,2024-03-03,26,Under Warranty,OEM Support,No
+AST-01188,Network Cable,Network,DT,Baggage Claim,2023-05-19,35,Under Warranty,Vendor C,No
+AST-01189,Receipt Printer,POS / Payment,T2,Passport Control,2025-06-27,10,Under Warranty,Vendor C,No
+AST-01190,Database Server,Server / Database,T1,Security Checkpoint,2023-10-07,31,Under Warranty,Internal IT,No
+AST-01191,Airport App,Business Application,AO,Server Room,2023-05-11,36,Out of Warranty,Vendor A,No
+AST-01192,Access Point,Network,DT,Arrival Hall,2023-05-04,36,Out of Warranty,Internal IT,No
+AST-01193,POS Terminal,POS / Payment,DT,Departure Gates,2025-11-11,5,Under Warranty,OEM Support,No
+AST-01194,Bag Tag Printer,Printer,AO,Helpdesk Office,2022-01-15,52,Out of Warranty,Internal IT,Yes
+AST-01195,Switch,Network,T2,Check-in Hall,2021-09-15,56,Out of Warranty,Internal IT,Yes
+AST-01196,Monitor,Hardware,AO,Server Room,2025-05-10,11,Under Warranty,Internal IT,No
+AST-01197,Workflow App,Business Application,DT,Arrival Hall,2020-02-03,75,Out of Warranty,Vendor B,No
+AST-01198,Storage Unit,Server / Database,T1,Arrival Hall,2025-07-17,9,Under Warranty,Internal IT,Yes
+AST-01199,Identity System,Access Management,T1,Departure Gates,2023-08-05,33,Under Warranty,Vendor B,No
+AST-01200,Kiosk Printer,Self-Service Kiosk,T2,Arrival Hall,2024-06-09,23,Under Warranty,Internal IT,No
+AST-01201,POS Terminal,POS / Payment,T2,Security Checkpoint,2024-06-17,22,Under Warranty,Vendor A,Yes
+AST-01202,Kiosk Scanner,Self-Service Kiosk,CG,Ramp Access,2020-06-22,71,Out of Warranty,Vendor A,No
+AST-01203,Identity System,Access Management,DT,Check-in Hall,2021-12-13,53,Out of Warranty,OEM Support,Yes
+AST-01204,CCTV Camera,Security Systems,T2,Security Checkpoint,2020-07-04,70,Out of Warranty,Internal IT,No
+AST-01205,Boarding Pass Printer,Printer,AO,Helpdesk Office,2025-09-21,7,Under Warranty,Internal IT,Yes
+AST-01206,Virtual Server,Server / Database,T2,Arrival Hall,2022-03-09,50,Out of Warranty,Vendor B,No
+AST-01207,Access Card Reader,Security Systems,T1,Baggage Claim,2024-07-25,21,Under Warranty,Vendor A,No
+AST-01208,Boarding Pass Printer,Printer,AO,IT Office,2022-10-09,43,Out of Warranty,Vendor A,Yes
+AST-01209,Identity System,Access Management,AO,Helpdesk Office,2018-01-14,100,Out of Warranty,Vendor B,No
+AST-01210,Receipt Printer,POS / Payment,T1,Passport Control,2021-11-18,54,Out of Warranty,Vendor C,No
+AST-01211,User Account,Access Management,DT,Check-in Hall,2019-12-27,77,Out of Warranty,Vendor C,No
+AST-01212,Access Point,Network,T2,Passport Control,2018-11-09,91,Out of Warranty,Vendor C,No
+AST-01213,POS Terminal,POS / Payment,T1,Security Checkpoint,2025-06-20,10,Under Warranty,Vendor A,No
+AST-01214,FIDS Display,Flight Information Display,DT,Security Checkpoint,2024-09-29,19,Under Warranty,Internal IT,No
+AST-01215,Kiosk Scanner,Self-Service Kiosk,CG,Ramp Access,2021-08-17,57,Out of Warranty,Internal IT,Yes
+AST-01216,Access Point,Network,T1,Security Checkpoint,2018-01-01,101,Out of Warranty,Vendor B,No
+AST-01217,Workflow App,Business Application,T1,Departure Gates,2024-08-15,20,Under Warranty,Vendor A,No
+AST-01218,CCTV Camera,Security Systems,T1,Check-in Hall,2020-05-30,72,Out of Warranty,Vendor A,No
+AST-01219,User Account,Access Management,T2,Arrival Hall,2022-12-31,40,Out of Warranty,Vendor B,No
+AST-01220,Receipt Printer,POS / Payment,CG,Ramp Access,2018-01-08,101,Out of Warranty,Vendor C,No
+AST-01221,Kiosk Scanner,Self-Service Kiosk,DT,Departure Gates,2019-01-05,89,Out of Warranty,Vendor A,Yes
+AST-01222,Peripheral,Hardware,T1,Baggage Claim,2022-11-27,41,Out of Warranty,Vendor B,No
+AST-01223,Identity System,Access Management,DT,Check-in Hall,2019-05-12,84,Out of Warranty,Internal IT,Yes
+AST-01224,POS Terminal,POS / Payment,T2,Security Checkpoint,2021-10-25,54,Out of Warranty,Vendor A,No
+AST-01225,Reporting System,Business Application,AO,IT Office,2020-01-24,76,Out of Warranty,OEM Support,Yes
+AST-01226,Kiosk Printer,Self-Service Kiosk,AO,Operations Room,2018-04-11,98,Out of Warranty,OEM Support,Yes
+AST-01227,Reporting System,Business Application,T2,Arrival Hall,2023-02-11,39,Under Warranty,Vendor B,Yes
+AST-01228,Monitor,Hardware,T1,Baggage Claim,2022-06-24,46,Out of Warranty,OEM Support,No
+AST-01229,Shared Mailbox,Email / Collaboration,DT,Check-in Hall,2024-06-25,22,Under Warranty,Vendor B,Yes
+AST-01230,Access Card Reader,Security Systems,T2,Security Checkpoint,2022-06-21,47,Out of Warranty,Vendor C,No
+AST-01231,Access Point,Network,T1,Check-in Hall,2025-08-29,8,Under Warranty,Vendor A,No
+AST-01232,Router,Network,T2,Security Checkpoint,2025-11-26,5,Under Warranty,Vendor A,No
+AST-01233,Receipt Printer,POS / Payment,T2,Security Checkpoint,2023-08-14,33,Out of Warranty,Vendor A,No
+AST-01234,Database Server,Server / Database,DT,Check-in Hall,2020-06-24,71,Out of Warranty,Internal IT,Yes
+AST-01235,Boarding Pass Printer,Printer,T2,Retail Area,2022-06-24,46,Out of Warranty,Vendor B,No
+AST-01236,Receipt Printer,POS / Payment,T2,Arrival Hall,2024-11-24,17,Under Warranty,Vendor C,No
+AST-01237,Receipt Printer,POS / Payment,AO,Operations Room,2019-12-06,77,Out of Warranty,Internal IT,Yes
+AST-01238,Firewall,Network,AO,Helpdesk Office,2018-05-05,97,Out of Warranty,OEM Support,No
+AST-01239,Desktop PC,Hardware,T2,Security Checkpoint,2021-06-12,59,Out of Warranty,OEM Support,No
+AST-01240,Payment Gateway,POS / Payment,T1,Arrival Hall,2021-07-16,58,Out of Warranty,OEM Support,No
+AST-01241,Storage Unit,Server / Database,AO,Operations Room,2021-10-14,55,Out of Warranty,Internal IT,Yes
+AST-01242,Airport App,Business Application,T1,Departure Gates,2023-11-07,30,Under Warranty,OEM Support,Yes
+AST-01243,Thin Client,Hardware,AO,IT Office,2025-12-06,4,Under Warranty,Vendor B,No
+AST-01244,Media Player,Flight Information Display,DT,Baggage Claim,2020-12-12,65,Out of Warranty,Vendor A,Yes
+AST-01245,Check-in Kiosk,Self-Service Kiosk,DT,Arrival Hall,2024-10-14,18,Under Warranty,Vendor B,Yes
+AST-01246,Peripheral,Hardware,T2,Arrival Hall,2025-07-29,9,Under Warranty,Vendor B,Yes
+AST-01247,FIDS Display,Flight Information Display,T1,Baggage Claim,2023-09-29,31,Under Warranty,Vendor B,No
+AST-01248,Identity System,Access Management,T1,Baggage Claim,2018-02-08,100,Out of Warranty,OEM Support,No
+AST-01249,X-ray Workstation,Security Systems,T1,Check-in Hall,2018-04-08,98,Out of Warranty,Vendor A,No
+AST-01250,Thin Client,Hardware,T2,Arrival Hall,2025-03-24,13,Under Warranty,Internal IT,No
+AST-01251,Baggage Belt Sensor,Baggage Systems,AO,Operations Room,2019-12-11,77,Out of Warranty,Vendor B,No
+AST-01252,Baggage Belt Sensor,Baggage Systems,T2,Arrival Hall,2022-06-21,47,Out of Warranty,Internal IT,No
+AST-01253,Media Player,Flight Information Display,T1,Retail Area,2022-09-30,43,Under Warranty,Vendor B,No
+AST-01254,Boarding Pass Printer,Printer,T1,Security Checkpoint,2021-08-29,56,Out of Warranty,Internal IT,No
+AST-01255,Network Cable,Network,T2,Passport Control,2022-01-08,52,Out of Warranty,OEM Support,Yes
+AST-01256,Receipt Printer,POS / Payment,T2,Baggage Claim,2019-06-17,83,Out of Warranty,Vendor C,No
+AST-01257,Virtual Server,Server / Database,T1,Passport Control,2019-09-02,81,Out of Warranty,Vendor C,No
+AST-01258,Check-in Kiosk,Self-Service Kiosk,DT,Arrival Hall,2025-10-11,6,Under Warranty,Internal IT,Yes
+AST-01259,Backup System,Server / Database,T1,Passport Control,2020-05-03,72,Out of Warranty,Internal IT,Yes
+AST-01260,Database Server,Server / Database,T2,Security Checkpoint,2021-02-27,62,Out of Warranty,Vendor A,Yes
+AST-01261,Access Point,Network,CG,Warehouse,2025-07-19,9,Under Warranty,Internal IT,No
+AST-01262,Sorter Controller,Baggage Systems,AO,Helpdesk Office,2021-09-16,56,Out of Warranty,Vendor B,No
+AST-01263,Thin Client,Hardware,DT,Arrival Hall,2023-01-13,40,Under Warranty,Internal IT,No
+AST-01264,Collaboration App,Email / Collaboration,T1,Baggage Claim,2024-08-14,20,Under Warranty,Internal IT,No
+AST-01265,Shared Mailbox,Email / Collaboration,T1,Security Checkpoint,2024-06-27,22,Under Warranty,Vendor A,No
+AST-01266,Bag Tag Printer,Printer,T1,Retail Area,2022-05-27,47,Under Warranty,Internal IT,No
+AST-01267,Reporting System,Business Application,T2,Retail Area,2019-09-12,80,Out of Warranty,Vendor B,No
+AST-01268,Shared Mailbox,Email / Collaboration,AO,Server Room,2025-06-16,10,Under Warranty,Vendor C,No
+AST-01269,Monitor,Hardware,T2,Check-in Hall,2025-06-10,10,Under Warranty,Vendor C,No
+AST-01270,Media Player,Flight Information Display,T2,Passport Control,2019-05-14,84,Out of Warranty,Internal IT,No
+AST-01271,Check-in Kiosk,Self-Service Kiosk,DT,Arrival Hall,2025-10-19,6,Under Warranty,Vendor C,No
+AST-01272,Access Card Reader,Security Systems,T2,Check-in Hall,2018-12-14,89,Out of Warranty,Vendor B,No
+AST-01273,Shared Mailbox,Email / Collaboration,AO,Operations Room,2021-04-01,61,Out of Warranty,Internal IT,No
+AST-01274,X-ray Workstation,Security Systems,T2,Departure Gates,2019-07-09,82,Out of Warranty,Vendor C,No
+AST-01275,Airport App,Business Application,DT,Baggage Claim,2021-08-22,57,Out of Warranty,Internal IT,No
+AST-01276,Kiosk Printer,Self-Service Kiosk,T2,Check-in Hall,2023-05-17,36,Under Warranty,Vendor A,No
+AST-01277,Airport App,Business Application,DT,Departure Gates,2024-06-12,22,Under Warranty,Internal IT,No
+AST-01278,Firewall,Network,DT,Departure Gates,2020-09-09,68,Out of Warranty,Vendor A,Yes
+AST-01279,Workflow App,Business Application,T2,Passport Control,2023-04-01,37,Out of Warranty,Vendor A,No
+AST-01280,Access Point,Network,T1,Arrival Hall,2023-08-10,33,Under Warranty,Vendor A,No
+AST-01281,Baggage Scanner,Baggage Systems,DT,Departure Gates,2023-06-13,35,Under Warranty,Internal IT,No
+AST-01282,Virtual Server,Server / Database,T1,Passport Control,2024-03-27,25,Out of Warranty,Internal IT,No
+AST-01283,Firewall,Network,T1,Passport Control,2023-05-25,35,Under Warranty,Vendor C,No
+AST-01284,Network Cable,Network,CG,Warehouse,2024-05-19,23,Under Warranty,Vendor C,Yes
+AST-01285,Database Server,Server / Database,DT,Departure Gates,2022-12-29,40,Out of Warranty,Internal IT,No
+AST-01286,Email Account,Email / Collaboration,T2,Departure Gates,2023-02-24,38,Under Warranty,Internal IT,No
+AST-01287,Thin Client,Hardware,T2,Passport Control,2018-04-07,98,Out of Warranty,Internal IT,No
+AST-01288,Email Account,Email / Collaboration,AO,Helpdesk Office,2019-08-18,81,Out of Warranty,Internal IT,No
+AST-01289,Storage Unit,Server / Database,DT,Departure Gates,2019-07-19,82,Out of Warranty,Vendor C,No
+AST-01290,Thin Client,Hardware,T2,Departure Gates,2019-09-12,80,Out of Warranty,Vendor A,Yes
+AST-01291,FIDS Display,Flight Information Display,T2,Retail Area,2018-11-27,90,Out of Warranty,Internal IT,No
+AST-01292,Receipt Printer,POS / Payment,CG,Ramp Access,2020-05-02,73,Out of Warranty,Internal IT,No
+AST-01293,Receipt Printer,POS / Payment,T2,Passport Control,2018-07-27,94,Out of Warranty,OEM Support,No
+AST-01294,Kiosk Scanner,Self-Service Kiosk,T2,Check-in Hall,2020-08-08,69,Out of Warranty,Internal IT,No
+AST-01295,X-ray Workstation,Security Systems,T1,Check-in Hall,2019-06-28,83,Out of Warranty,Internal IT,Yes
+AST-01296,Receipt Printer,POS / Payment,T1,Check-in Hall,2024-04-04,25,Under Warranty,Vendor A,No
+AST-01297,FIDS Controller,Flight Information Display,T1,Baggage Claim,2018-10-22,91,Out of Warranty,Vendor A,Yes
+AST-01298,Access Point,Network,AO,Operations Room,2024-07-06,22,Under Warranty,Vendor A,No
+AST-01299,Reporting System,Business Application,T1,Passport Control,2021-04-19,61,Out of Warranty,Vendor B,No
+AST-01300,Office Printer,Printer,DT,Departure Gates,2020-11-11,66,Out of Warranty,Vendor B,Yes
+AST-01301,Collaboration App,Email / Collaboration,DT,Security Checkpoint,2019-02-23,87,Out of Warranty,Vendor B,Yes
+AST-01302,Check-in Kiosk,Self-Service Kiosk,T1,Check-in Hall,2022-05-10,48,Out of Warranty,Vendor A,No
+AST-01303,Boarding Pass Printer,Printer,AO,Operations Room,2023-06-18,34,Out of Warranty,Vendor B,Yes
+AST-01304,Database Server,Server / Database,CG,Cargo Office,2025-08-14,8,Under Warranty,Vendor A,Yes
+AST-01305,Backup System,Server / Database,CG,Warehouse,2020-01-17,76,Out of Warranty,Vendor B,No
+AST-01306,Router,Network,T2,Check-in Hall,2025-07-08,9,Under Warranty,Internal IT,No
+AST-01307,Shared Mailbox,Email / Collaboration,DT,Departure Gates,2022-03-04,50,Out of Warranty,Vendor B,No
+AST-01308,Collaboration App,Email / Collaboration,DT,Baggage Claim,2025-03-12,13,Under Warranty,Vendor B,No
+AST-01309,Access Card Reader,Security Systems,T1,Retail Area,2025-01-16,15,Under Warranty,OEM Support,No
+AST-01310,Backup System,Server / Database,AO,IT Office,2023-11-13,30,Under Warranty,Vendor A,No
+AST-01311,Kiosk Printer,Self-Service Kiosk,T1,Departure Gates,2024-06-22,22,Under Warranty,Vendor B,No
+AST-01312,Sorter Controller,Baggage Systems,T2,Baggage Claim,2024-09-23,19,Under Warranty,Vendor C,No
+AST-01313,Shared Mailbox,Email / Collaboration,T2,Departure Gates,2021-05-13,60,Out of Warranty,Vendor C,No
+AST-01314,Kiosk Scanner,Self-Service Kiosk,T2,Retail Area,2024-07-13,21,Under Warranty,Vendor A,No
+AST-01315,POS Terminal,POS / Payment,AO,Helpdesk Office,2019-09-24,80,Out of Warranty,Internal IT,No
+AST-01316,Payment Gateway,POS / Payment,T2,Security Checkpoint,2022-03-24,49,Out of Warranty,OEM Support,No
+AST-01317,Sorter Controller,Baggage Systems,T2,Baggage Claim,2020-01-14,76,Out of Warranty,Vendor B,No
+AST-01318,Scanner,Hardware,DT,Baggage Claim,2019-04-10,85,Out of Warranty,Vendor C,No
+AST-01319,Monitor,Hardware,CG,Warehouse,2022-12-21,40,Out of Warranty,Vendor A,No
+AST-01320,Reporting System,Business Application,DT,Security Checkpoint,2018-06-18,95,Out of Warranty,Internal IT,No
+AST-01321,Access Role,Access Management,DT,Security Checkpoint,2018-11-02,91,Out of Warranty,Vendor B,Yes
+AST-01322,Identity System,Access Management,AO,Operations Room,2018-05-02,97,Out of Warranty,Vendor B,No
+AST-01323,Check-in Kiosk,Self-Service Kiosk,T1,Departure Gates,2024-01-08,28,Out of Warranty,OEM Support,Yes
+AST-01324,FIDS Display,Flight Information Display,T2,Security Checkpoint,2023-09-18,31,Under Warranty,OEM Support,No
+AST-01325,Kiosk Scanner,Self-Service Kiosk,T1,Baggage Claim,2022-05-03,48,Out of Warranty,Vendor B,Yes
+AST-01326,Access Card Reader,Security Systems,DT,Check-in Hall,2018-02-23,99,Out of Warranty,Vendor B,No
+AST-01327,User Account,Access Management,DT,Baggage Claim,2025-07-26,9,Under Warranty,Vendor C,No
+AST-01328,Access Card Reader,Security Systems,AO,Server Room,2023-02-28,38,Under Warranty,Internal IT,No
+AST-01329,Boarding Pass Printer,Printer,DT,Baggage Claim,2022-09-30,43,Under Warranty,Vendor B,No
+AST-01330,Access Card Reader,Security Systems,CG,Warehouse,2018-04-17,97,Out of Warranty,Internal IT,Yes
+AST-01331,POS Terminal,POS / Payment,AO,Helpdesk Office,2020-11-15,66,Out of Warranty,Vendor C,No
+AST-01332,Backup System,Server / Database,AO,Server Room,2021-04-24,61,Out of Warranty,OEM Support,No
+AST-01333,Network Cable,Network,DT,Arrival Hall,2020-06-26,71,Out of Warranty,Vendor A,No
+AST-01334,Payment Gateway,POS / Payment,DT,Check-in Hall,2020-05-12,72,Out of Warranty,Vendor A,Yes
+AST-01335,X-ray Workstation,Security Systems,T2,Security Checkpoint,2019-03-02,87,Out of Warranty,Internal IT,No
+AST-01336,Media Player,Flight Information Display,T1,Baggage Claim,2025-05-13,11,Under Warranty,Vendor A,Yes
+AST-01337,Kiosk Scanner,Self-Service Kiosk,DT,Check-in Hall,2019-03-20,86,Out of Warranty,OEM Support,No
+AST-01338,Shared Mailbox,Email / Collaboration,T2,Check-in Hall,2024-06-02,23,Under Warranty,Vendor C,No
+AST-01339,Sorter Controller,Baggage Systems,DT,Security Checkpoint,2025-03-27,13,Under Warranty,Internal IT,No
+AST-01340,Access Card Reader,Security Systems,T1,Departure Gates,2022-10-14,43,Out of Warranty,Internal IT,Yes
+AST-01341,Email Account,Email / Collaboration,DT,Arrival Hall,2021-07-31,57,Out of Warranty,Vendor A,No
+AST-01342,Peripheral,Hardware,T2,Arrival Hall,2021-12-18,53,Out of Warranty,Vendor B,Yes
+AST-01343,Kiosk Scanner,Self-Service Kiosk,T2,Arrival Hall,2025-12-20,4,Under Warranty,Vendor A,Yes
+AST-01344,Shared Mailbox,Email / Collaboration,DT,Departure Gates,2023-01-03,40,Out of Warranty,Vendor A,No
+AST-01345,Scanner,Hardware,T1,Baggage Claim,2022-03-12,50,Out of Warranty,Vendor B,Yes
+AST-01346,Kiosk Scanner,Self-Service Kiosk,T1,Check-in Hall,2021-07-30,57,Out of Warranty,Vendor C,Yes
+AST-01347,Media Player,Flight Information Display,AO,Helpdesk Office,2023-10-20,30,Under Warranty,Vendor A,No
+AST-01348,Router,Network,T1,Security Checkpoint,2018-04-01,98,Out of Warranty,Internal IT,Yes
+AST-01349,Email Account,Email / Collaboration,T1,Check-in Hall,2022-09-17,44,Out of Warranty,Vendor C,No
+AST-01350,ERP Module,Business Application,T2,Passport Control,2021-03-27,62,Out of Warranty,Vendor B,No
+AST-01351,Baggage Scanner,Baggage Systems,T2,Passport Control,2019-11-27,78,Out of Warranty,Vendor A,No
+AST-01352,Email Account,Email / Collaboration,AO,IT Office,2024-08-14,20,Under Warranty,Vendor C,No
+AST-01353,Desktop PC,Hardware,T2,Baggage Claim,2025-12-12,4,Under Warranty,Vendor C,Yes
+AST-01354,Payment Gateway,POS / Payment,T2,Baggage Claim,2024-07-27,21,Under Warranty,Vendor B,No
+AST-01355,Access Role,Access Management,T2,Retail Area,2021-06-08,59,Out of Warranty,Vendor C,No
+AST-01356,Receipt Printer,POS / Payment,DT,Baggage Claim,2018-08-24,93,Out of Warranty,Internal IT,No
+AST-01357,Boarding Pass Printer,Printer,T1,Departure Gates,2022-12-06,41,Out of Warranty,Vendor C,No
+AST-01358,Workflow App,Business Application,AO,Helpdesk Office,2021-04-10,61,Out of Warranty,Vendor C,No
+AST-01359,Thin Client,Hardware,DT,Check-in Hall,2018-01-14,100,Out of Warranty,Vendor C,No
+AST-01360,Payment Gateway,POS / Payment,T2,Security Checkpoint,2025-09-22,7,Under Warranty,Vendor C,No
+AST-01361,CCTV Camera,Security Systems,T2,Retail Area,2023-09-03,32,Out of Warranty,Vendor A,No
+AST-01362,POS Terminal,POS / Payment,T1,Security Checkpoint,2023-09-11,32,Out of Warranty,Vendor B,No
+AST-01363,POS Terminal,POS / Payment,AO,Helpdesk Office,2019-09-30,80,Out of Warranty,Vendor A,Yes
+AST-01364,Collaboration App,Email / Collaboration,DT,Check-in Hall,2021-08-08,57,Out of Warranty,Vendor B,Yes
+AST-01365,Shared Mailbox,Email / Collaboration,T2,Arrival Hall,2023-09-06,32,Out of Warranty,Internal IT,Yes
+AST-01366,POS Terminal,POS / Payment,AO,Operations Room,2023-03-19,37,Out of Warranty,Vendor A,Yes
+AST-01367,Kiosk Scanner,Self-Service Kiosk,DT,Baggage Claim,2021-04-05,61,Out of Warranty,Internal IT,No
+AST-01368,Receipt Printer,POS / Payment,DT,Baggage Claim,2023-12-03,29,Under Warranty,Vendor A,No
+AST-01369,Router,Network,DT,Security Checkpoint,2018-06-12,96,Out of Warranty,Vendor A,No
+AST-01370,Monitor,Hardware,T1,Departure Gates,2019-10-31,79,Out of Warranty,Vendor A,No
+AST-01371,Payment Gateway,POS / Payment,T1,Departure Gates,2018-08-30,93,Out of Warranty,Vendor C,No
+AST-01372,User Account,Access Management,T2,Passport Control,2019-07-21,82,Out of Warranty,Vendor B,No
+AST-01373,Database Server,Server / Database,T1,Retail Area,2019-07-08,82,Out of Warranty,Vendor A,No
+AST-01374,Office Printer,Printer,T1,Retail Area,2025-08-12,8,Under Warranty,Internal IT,No
+AST-01375,Monitor,Hardware,T1,Retail Area,2020-02-25,75,Out of Warranty,Vendor C,No
+AST-01376,Baggage Scanner,Baggage Systems,AO,IT Office,2022-10-29,42,Under Warranty,Vendor B,Yes
+AST-01377,Virtual Server,Server / Database,AO,Server Room,2018-04-07,98,Out of Warranty,Internal IT,No
+AST-01378,Access Card Reader,Security Systems,DT,Security Checkpoint,2022-11-27,41,Out of Warranty,Vendor A,No
+AST-01379,Database Server,Server / Database,T2,Departure Gates,2019-05-10,84,Out of Warranty,Vendor A,Yes
+AST-01380,Virtual Server,Server / Database,T1,Passport Control,2022-02-04,51,Out of Warranty,Vendor A,Yes
+AST-01381,ERP Module,Business Application,T1,Baggage Claim,2025-10-31,6,Under Warranty,Vendor B,No
+AST-01382,FIDS Controller,Flight Information Display,T2,Passport Control,2018-06-23,95,Out of Warranty,OEM Support,No
+AST-01383,FIDS Controller,Flight Information Display,DT,Arrival Hall,2021-09-07,56,Out of Warranty,Vendor C,No
+AST-01384,CCTV Camera,Security Systems,T1,Baggage Claim,2020-01-01,77,Out of Warranty,Vendor B,No
+AST-01385,Email Account,Email / Collaboration,T1,Arrival Hall,2024-04-01,25,Out of Warranty,Vendor B,Yes
+AST-01386,Collaboration App,Email / Collaboration,T1,Security Checkpoint,2024-10-03,19,Under Warranty,Vendor A,Yes
+AST-01387,Access Role,Access Management,DT,Arrival Hall,2024-07-05,22,Under Warranty,Vendor A,Yes
+AST-01388,Virtual Server,Server / Database,T2,Check-in Hall,2020-11-07,66,Out of Warranty,Vendor A,No
+AST-01389,ERP Module,Business Application,T2,Check-in Hall,2022-04-22,49,Out of Warranty,Vendor C,No
+AST-01390,Access Point,Network,AO,Operations Room,2019-12-15,77,Out of Warranty,Vendor C,No
+AST-01391,Email Account,Email / Collaboration,T2,Passport Control,2018-05-30,96,Out of Warranty,Internal IT,No
+AST-01392,Monitor,Hardware,DT,Check-in Hall,2023-09-27,31,Out of Warranty,Vendor A,No
+AST-01393,Media Player,Flight Information Display,T2,Baggage Claim,2018-09-15,92,Out of Warranty,Vendor B,Yes
+AST-01394,Thin Client,Hardware,T2,Retail Area,2019-01-17,88,Out of Warranty,Vendor A,Yes
+AST-01395,Access Point,Network,DT,Baggage Claim,2018-02-24,99,Out of Warranty,Internal IT,No
+AST-01396,Payment Gateway,POS / Payment,AO,Server Room,2023-08-12,33,Under Warranty,Vendor B,No
+AST-01397,Email Account,Email / Collaboration,T2,Baggage Claim,2021-06-28,58,Out of Warranty,Internal IT,Yes
+AST-01398,Identity System,Access Management,DT,Baggage Claim,2021-11-12,54,Out of Warranty,Internal IT,Yes
+AST-01399,Baggage Belt Sensor,Baggage Systems,T1,Departure Gates,2023-05-16,36,Out of Warranty,Vendor A,No
+AST-01400,FIDS Controller,Flight Information Display,AO,Operations Room,2020-03-25,74,Out of Warranty,OEM Support,Yes
+AST-01401,Media Player,Flight Information Display,AO,Helpdesk Office,2018-05-13,97,Out of Warranty,Vendor C,No
+AST-01402,Shared Mailbox,Email / Collaboration,T2,Baggage Claim,2024-01-15,27,Under Warranty,Vendor C,No
+AST-01403,Check-in Kiosk,Self-Service Kiosk,CG,Ramp Access,2019-11-09,78,Out of Warranty,Vendor A,No
+AST-01404,Check-in Kiosk,Self-Service Kiosk,T2,Arrival Hall,2024-01-02,28,Under Warranty,Internal IT,No
+AST-01405,Access Card Reader,Security Systems,AO,Operations Room,2020-02-21,75,Out of Warranty,OEM Support,No
+AST-01406,Receipt Printer,POS / Payment,DT,Security Checkpoint,2019-05-07,85,Out of Warranty,Vendor C,No
+AST-01407,FIDS Display,Flight Information Display,T1,Departure Gates,2024-06-22,22,Under Warranty,Vendor A,No
+AST-01408,Storage Unit,Server / Database,AO,Server Room,2020-03-09,74,Out of Warranty,Internal IT,No
+AST-01409,Storage Unit,Server / Database,T2,Departure Gates,2025-01-16,15,Under Warranty,Vendor B,No
+AST-01410,Access Role,Access Management,T1,Security Checkpoint,2020-04-21,73,Out of Warranty,Internal IT,No
+AST-01411,Router,Network,T2,Baggage Claim,2022-06-25,46,Out of Warranty,Internal IT,Yes
+AST-01412,Boarding Pass Printer,Printer,CG,Ramp Access,2021-08-25,57,Out of Warranty,Vendor C,No
+AST-01413,Backup System,Server / Database,T1,Security Checkpoint,2018-08-27,93,Out of Warranty,Vendor A,No
+AST-01414,Receipt Printer,POS / Payment,T2,Baggage Claim,2020-06-09,71,Out of Warranty,Internal IT,No
+AST-01415,Sorter Controller,Baggage Systems,T2,Security Checkpoint,2018-12-24,89,Out of Warranty,Vendor B,No
+AST-01416,Scanner,Hardware,AO,Operations Room,2018-07-28,94,Out of Warranty,Internal IT,No
+AST-01417,Kiosk Scanner,Self-Service Kiosk,AO,Helpdesk Office,2019-06-25,83,Out of Warranty,Vendor A,Yes
+AST-01418,FIDS Display,Flight Information Display,AO,IT Office,2021-12-11,53,Out of Warranty,Vendor A,No
+AST-01419,Reporting System,Business Application,T2,Baggage Claim,2019-03-16,86,Out of Warranty,Vendor B,No
+AST-01420,Desktop PC,Hardware,T1,Retail Area,2020-05-29,72,Out of Warranty,Internal IT,No
+AST-01421,Switch,Network,AO,Helpdesk Office,2018-07-02,95,Out of Warranty,Internal IT,Yes
+AST-01422,Access Point,Network,AO,Operations Room,2023-08-28,32,Under Warranty,Vendor B,No
+AST-01423,Database Server,Server / Database,T1,Departure Gates,2023-09-05,32,Under Warranty,Vendor B,Yes
+AST-01424,Email Account,Email / Collaboration,AO,Helpdesk Office,2023-08-10,33,Out of Warranty,Vendor B,No
+AST-01425,Baggage Belt Sensor,Baggage Systems,T2,Passport Control,2024-08-09,21,Under Warranty,Vendor C,No
+AST-01426,Baggage Belt Sensor,Baggage Systems,T1,Departure Gates,2022-06-04,47,Out of Warranty,Vendor A,No
+AST-01427,Thin Client,Hardware,DT,Departure Gates,2022-06-22,46,Under Warranty,Internal IT,No
+AST-01428,Baggage Scanner,Baggage Systems,CG,Cargo Office,2025-04-26,12,Under Warranty,Vendor B,No
+AST-01429,Email Account,Email / Collaboration,T1,Departure Gates,2019-05-29,84,Out of Warranty,Vendor B,No
+AST-01430,Boarding Pass Printer,Printer,AO,Helpdesk Office,2021-05-21,60,Out of Warranty,Vendor A,Yes
+AST-01431,Monitor,Hardware,T2,Security Checkpoint,2019-08-02,82,Out of Warranty,Internal IT,No
+AST-01432,ERP Module,Business Application,CG,Ramp Access,2020-07-31,70,Out of Warranty,Vendor A,No
+AST-01433,Kiosk Printer,Self-Service Kiosk,T2,Departure Gates,2019-10-03,80,Out of Warranty,Vendor A,No
+AST-01434,Access Role,Access Management,T2,Retail Area,2021-03-05,62,Out of Warranty,OEM Support,Yes
+AST-01435,ERP Module,Business Application,T2,Security Checkpoint,2024-01-22,27,Out of Warranty,Internal IT,Yes
+AST-01436,User Account,Access Management,DT,Arrival Hall,2024-04-29,24,Under Warranty,Vendor B,No
+AST-01437,Baggage Scanner,Baggage Systems,T1,Security Checkpoint,2022-11-10,42,Out of Warranty,Vendor A,No
+AST-01438,POS Terminal,POS / Payment,T2,Check-in Hall,2023-01-24,39,Out of Warranty,Internal IT,No
+AST-01439,Access Card Reader,Security Systems,T2,Check-in Hall,2022-05-01,48,Out of Warranty,Vendor C,No
+AST-01440,Switch,Network,CG,Warehouse,2023-06-10,35,Out of Warranty,Vendor C,No
+AST-01441,Sorter Controller,Baggage Systems,T2,Security Checkpoint,2023-04-26,36,Out of Warranty,Internal IT,No
+AST-01442,Baggage Belt Sensor,Baggage Systems,T2,Security Checkpoint,2022-05-08,48,Out of Warranty,Vendor A,No
+AST-01443,Workflow App,Business Application,T2,Baggage Claim,2020-11-07,66,Out of Warranty,Internal IT,No
+AST-01444,Network Cable,Network,T1,Arrival Hall,2025-12-08,4,Under Warranty,OEM Support,Yes
+AST-01445,FIDS Display,Flight Information Display,T1,Departure Gates,2020-09-16,68,Out of Warranty,Vendor A,Yes
+AST-01446,Payment Gateway,POS / Payment,AO,Helpdesk Office,2021-01-29,63,Out of Warranty,Vendor C,Yes
+AST-01447,Backup System,Server / Database,AO,Helpdesk Office,2023-01-13,40,Under Warranty,Vendor B,No
+AST-01448,Switch,Network,T1,Security Checkpoint,2020-12-07,65,Out of Warranty,Vendor C,Yes
+AST-01449,Baggage Belt Sensor,Baggage Systems,T1,Security Checkpoint,2025-03-08,13,Under Warranty,Vendor A,No
+AST-01450,Boarding Pass Printer,Printer,DT,Check-in Hall,2020-08-19,69,Out of Warranty,Internal IT,No
+AST-01451,Switch,Network,T2,Departure Gates,2024-07-08,22,Under Warranty,Vendor B,Yes
+AST-01452,Receipt Printer,POS / Payment,T2,Arrival Hall,2024-09-29,19,Under Warranty,Vendor A,No
+AST-01453,Monitor,Hardware,AO,IT Office,2025-04-11,12,Under Warranty,Vendor C,Yes
+AST-01454,Access Card Reader,Security Systems,DT,Check-in Hall,2021-12-27,52,Out of Warranty,Vendor A,No
+AST-01455,Receipt Printer,POS / Payment,T1,Baggage Claim,2023-09-02,32,Out of Warranty,Internal IT,No
+AST-01456,Payment Gateway,POS / Payment,T1,Passport Control,2024-02-12,26,Out of Warranty,Vendor A,No
+AST-01457,Kiosk Scanner,Self-Service Kiosk,T2,Security Checkpoint,2018-05-21,96,Out of Warranty,Internal IT,No
+AST-01458,Airport App,Business Application,T1,Arrival Hall,2021-11-21,54,Out of Warranty,OEM Support,Yes
+AST-01459,Baggage Belt Sensor,Baggage Systems,T2,Check-in Hall,2019-07-10,82,Out of Warranty,Internal IT,No
+AST-01460,Access Role,Access Management,AO,Operations Room,2024-10-19,18,Under Warranty,OEM Support,No
+AST-01461,Workflow App,Business Application,T2,Security Checkpoint,2019-09-24,80,Out of Warranty,Vendor A,Yes
+AST-01462,Monitor,Hardware,AO,IT Office,2023-11-25,29,Under Warranty,Internal IT,No
+AST-01463,Bag Tag Printer,Printer,DT,Baggage Claim,2018-05-14,96,Out of Warranty,Internal IT,No
+AST-01464,Shared Mailbox,Email / Collaboration,AO,Operations Room,2023-04-28,36,Under Warranty,Internal IT,No
+AST-01465,Collaboration App,Email / Collaboration,T2,Security Checkpoint,2018-04-29,97,Out of Warranty,Internal IT,No
+AST-01466,Sorter Controller,Baggage Systems,T1,Check-in Hall,2020-07-12,70,Out of Warranty,Vendor C,No
+AST-01467,Access Role,Access Management,T1,Arrival Hall,2020-01-08,76,Out of Warranty,Vendor B,Yes
+AST-01468,Check-in Kiosk,Self-Service Kiosk,AO,IT Office,2024-09-07,20,Under Warranty,Vendor C,No
+AST-01469,Sorter Controller,Baggage Systems,AO,IT Office,2025-08-14,8,Under Warranty,Vendor A,Yes
+AST-01470,Kiosk Printer,Self-Service Kiosk,T2,Arrival Hall,2025-09-26,7,Under Warranty,Vendor C,No
+AST-01471,Scanner,Hardware,DT,Departure Gates,2018-08-03,94,Out of Warranty,Vendor C,Yes
+AST-01472,ERP Module,Business Application,AO,IT Office,2024-02-21,26,Out of Warranty,Internal IT,No
+AST-01473,Switch,Network,DT,Departure Gates,2021-02-26,63,Out of Warranty,Vendor C,No
+AST-01474,User Account,Access Management,AO,Operations Room,2023-11-16,29,Under Warranty,Vendor B,No
+AST-01475,Network Cable,Network,AO,IT Office,2019-04-26,85,Out of Warranty,Vendor B,Yes
+AST-01476,Baggage Belt Sensor,Baggage Systems,T2,Baggage Claim,2019-04-26,85,Out of Warranty,OEM Support,Yes
+AST-01477,Router,Network,AO,Server Room,2024-03-30,25,Out of Warranty,Internal IT,No
+AST-01478,Collaboration App,Email / Collaboration,T1,Passport Control,2025-07-24,9,Under Warranty,Vendor A,No
+AST-01479,ERP Module,Business Application,T2,Departure Gates,2020-01-27,76,Out of Warranty,Vendor A,No
+AST-01480,Monitor,Hardware,AO,Operations Room,2022-06-21,47,Out of Warranty,Vendor C,No
+AST-01481,Access Role,Access Management,DT,Arrival Hall,2020-03-20,74,Out of Warranty,Vendor A,Yes
+AST-01482,FIDS Controller,Flight Information Display,T2,Security Checkpoint,2020-01-19,76,Out of Warranty,Internal IT,No
+AST-01483,User Account,Access Management,T1,Passport Control,2024-10-25,18,Under Warranty,Internal IT,No
+AST-01484,FIDS Controller,Flight Information Display,DT,Arrival Hall,2018-08-16,93,Out of Warranty,Vendor A,No
+AST-01485,Boarding Pass Printer,Printer,AO,Server Room,2020-01-26,76,Out of Warranty,Vendor C,No
+AST-01486,Switch,Network,T2,Security Checkpoint,2020-02-15,75,Out of Warranty,Vendor A,Yes
+AST-01487,Virtual Server,Server / Database,T1,Departure Gates,2020-09-28,68,Out of Warranty,Internal IT,No
+AST-01488,Database Server,Server / Database,T1,Arrival Hall,2023-09-24,31,Out of Warranty,OEM Support,No
+AST-01489,Airport App,Business Application,T2,Departure Gates,2025-06-20,10,Under Warranty,OEM Support,No
+AST-01490,Sorter Controller,Baggage Systems,DT,Baggage Claim,2024-11-19,17,Under Warranty,Vendor C,No
+AST-01491,Virtual Server,Server / Database,T2,Passport Control,2020-03-12,74,Out of Warranty,Internal IT,No
+AST-01492,Kiosk Printer,Self-Service Kiosk,T2,Departure Gates,2025-03-07,14,Under Warranty,OEM Support,No
+AST-01493,Storage Unit,Server / Database,T2,Retail Area,2022-08-10,45,Out of Warranty,Vendor B,No
+AST-01494,Baggage Belt Sensor,Baggage Systems,AO,Operations Room,2022-04-25,48,Out of Warranty,Internal IT,Yes
+AST-01495,CCTV Camera,Security Systems,T2,Departure Gates,2019-07-08,82,Out of Warranty,Internal IT,No
+AST-01496,Access Card Reader,Security Systems,T1,Arrival Hall,2025-11-30,5,Under Warranty,Vendor B,No
+AST-01497,Virtual Server,Server / Database,AO,IT Office,2022-12-11,41,Out of Warranty,Vendor C,Yes
+AST-01498,Identity System,Access Management,T1,Check-in Hall,2024-08-07,21,Under Warranty,Vendor B,No
+AST-01499,Storage Unit,Server / Database,DT,Security Checkpoint,2023-08-27,32,Under Warranty,Vendor B,No
+AST-01500,Backup System,Server / Database,T2,Baggage Claim,2024-02-07,27,Under Warranty,Vendor C,No
+AST-01501,FIDS Controller,Flight Information Display,T2,Security Checkpoint,2023-02-22,38,Out of Warranty,Internal IT,No
+AST-01502,Collaboration App,Email / Collaboration,T1,Security Checkpoint,2025-05-22,11,Under Warranty,OEM Support,No
+AST-01503,Media Player,Flight Information Display,AO,Helpdesk Office,2019-07-23,82,Out of Warranty,Vendor A,Yes
+AST-01504,Baggage Scanner,Baggage Systems,T1,Baggage Claim,2021-04-28,60,Out of Warranty,Internal IT,Yes
+AST-01505,POS Terminal,POS / Payment,T2,Arrival Hall,2020-07-14,70,Out of Warranty,Vendor A,No
+AST-01506,Thin Client,Hardware,T1,Check-in Hall,2022-09-30,43,Out of Warranty,Internal IT,No
+AST-01507,Shared Mailbox,Email / Collaboration,AO,Helpdesk Office,2020-07-10,70,Out of Warranty,Vendor C,No
+AST-01508,Access Role,Access Management,T2,Check-in Hall,2023-12-28,28,Under Warranty,Internal IT,No
+AST-01509,Email Account,Email / Collaboration,T1,Departure Gates,2022-07-05,46,Out of Warranty,Vendor A,No
+AST-01510,FIDS Display,Flight Information Display,T2,Security Checkpoint,2018-09-09,93,Out of Warranty,Internal IT,Yes
+AST-01511,POS Terminal,POS / Payment,DT,Baggage Claim,2020-03-27,74,Out of Warranty,Internal IT,No
+AST-01512,Kiosk Scanner,Self-Service Kiosk,DT,Departure Gates,2019-11-11,78,Out of Warranty,Vendor A,No
+AST-01513,X-ray Workstation,Security Systems,DT,Check-in Hall,2025-06-07,10,Under Warranty,Internal IT,No
+AST-01514,Media Player,Flight Information Display,T1,Arrival Hall,2024-03-20,25,Under Warranty,Vendor C,No
+AST-01515,Baggage Belt Sensor,Baggage Systems,AO,Helpdesk Office,2018-12-08,90,Out of Warranty,Vendor B,Yes
+AST-01516,Bag Tag Printer,Printer,T1,Check-in Hall,2025-11-26,5,Under Warranty,Vendor C,Yes
+AST-01517,Airport App,Business Application,T1,Passport Control,2023-02-10,39,Out of Warranty,Vendor A,No
+AST-01518,FIDS Controller,Flight Information Display,T2,Passport Control,2021-10-03,55,Out of Warranty,Internal IT,Yes
+AST-01519,Baggage Scanner,Baggage Systems,DT,Baggage Claim,2022-07-30,45,Out of Warranty,Internal IT,Yes
+AST-01520,Access Card Reader,Security Systems,T1,Departure Gates,2021-02-14,63,Out of Warranty,OEM Support,No
+AST-01521,Kiosk Printer,Self-Service Kiosk,AO,IT Office,2019-10-13,79,Out of Warranty,Vendor A,No
+AST-01522,Storage Unit,Server / Database,AO,IT Office,2024-06-18,22,Under Warranty,Internal IT,Yes
+AST-01523,Email Account,Email / Collaboration,CG,Ramp Access,2025-08-15,8,Under Warranty,Internal IT,No
+AST-01524,Workflow App,Business Application,DT,Baggage Claim,2019-05-21,84,Out of Warranty,Vendor B,No
+AST-01525,Backup System,Server / Database,T2,Retail Area,2023-08-02,33,Under Warranty,OEM Support,No
+AST-01526,Backup System,Server / Database,DT,Security Checkpoint,2021-08-22,57,Out of Warranty,Internal IT,No
+AST-01527,ERP Module,Business Application,AO,Operations Room,2021-09-25,55,Out of Warranty,OEM Support,No
+AST-01528,Workflow App,Business Application,T1,Retail Area,2025-07-16,9,Under Warranty,OEM Support,Yes
+AST-01529,POS Terminal,POS / Payment,AO,Helpdesk Office,2023-07-13,34,Out of Warranty,Vendor C,Yes
+AST-01530,Storage Unit,Server / Database,AO,Helpdesk Office,2023-05-23,35,Under Warranty,Vendor A,No
+AST-01531,Shared Mailbox,Email / Collaboration,DT,Security Checkpoint,2021-06-04,59,Out of Warranty,Vendor C,No
+AST-01532,FIDS Display,Flight Information Display,T1,Passport Control,2022-03-13,50,Out of Warranty,Internal IT,No
+AST-01533,Backup System,Server / Database,T1,Baggage Claim,2018-02-03,100,Out of Warranty,Internal IT,No
+AST-01534,Collaboration App,Email / Collaboration,T2,Retail Area,2022-04-20,49,Out of Warranty,Vendor C,Yes
+AST-01535,User Account,Access Management,T1,Retail Area,2020-11-28,66,Out of Warranty,Vendor A,No
+AST-01536,Kiosk Scanner,Self-Service Kiosk,DT,Check-in Hall,2020-08-15,69,Out of Warranty,Vendor A,Yes
+AST-01537,Airport App,Business Application,DT,Baggage Claim,2024-03-17,25,Under Warranty,Vendor A,Yes
+AST-01538,Kiosk Scanner,Self-Service Kiosk,T1,Baggage Claim,2020-10-03,67,Out of Warranty,Internal IT,Yes
+AST-01539,Access Card Reader,Security Systems,T2,Security Checkpoint,2024-08-02,21,Under Warranty,Internal IT,Yes
+AST-01540,Monitor,Hardware,T1,Departure Gates,2022-11-02,42,Out of Warranty,Vendor A,No
+AST-01541,Airport App,Business Application,T1,Passport Control,2024-07-23,21,Under Warranty,Vendor A,No
+AST-01542,Shared Mailbox,Email / Collaboration,AO,Helpdesk Office,2025-05-12,11,Under Warranty,Vendor C,Yes
+AST-01543,Firewall,Network,DT,Departure Gates,2019-01-26,88,Out of Warranty,Internal IT,No
+AST-01544,Desktop PC,Hardware,CG,Warehouse,2020-03-08,74,Out of Warranty,OEM Support,Yes
+AST-01545,Access Role,Access Management,CG,Ramp Access,2020-09-11,68,Out of Warranty,Vendor A,Yes
+AST-01546,FIDS Controller,Flight Information Display,T2,Security Checkpoint,2023-05-31,35,Under Warranty,OEM Support,No
+AST-01547,Scanner,Hardware,AO,Helpdesk Office,2020-09-02,68,Out of Warranty,Vendor B,No
+AST-01548,Virtual Server,Server / Database,AO,Server Room,2021-11-23,54,Out of Warranty,Vendor C,Yes
+AST-01549,Reporting System,Business Application,T2,Departure Gates,2023-05-13,36,Out of Warranty,Vendor C,Yes
+AST-01550,Database Server,Server / Database,T2,Passport Control,2024-08-05,21,Under Warranty,Vendor A,No
+AST-01551,Switch,Network,T2,Departure Gates,2018-01-26,100,Out of Warranty,Vendor A,Yes
+AST-01552,POS Terminal,POS / Payment,T1,Check-in Hall,2025-11-11,5,Under Warranty,Vendor B,No
+AST-01553,Payment Gateway,POS / Payment,DT,Security Checkpoint,2025-05-26,11,Under Warranty,OEM Support,Yes
+AST-01554,Baggage Belt Sensor,Baggage Systems,AO,Helpdesk Office,2023-09-28,31,Out of Warranty,Internal IT,No
+AST-01555,POS Terminal,POS / Payment,AO,IT Office,2019-03-22,86,Out of Warranty,Vendor B,Yes
+AST-01556,Receipt Printer,POS / Payment,CG,Warehouse,2022-03-01,50,Out of Warranty,Vendor B,No
+AST-01557,Collaboration App,Email / Collaboration,T2,Baggage Claim,2018-11-26,90,Out of Warranty,Vendor A,No
+AST-01558,Monitor,Hardware,T1,Retail Area,2020-05-14,72,Out of Warranty,OEM Support,No
+AST-01559,Workflow App,Business Application,AO,Helpdesk Office,2021-08-06,57,Out of Warranty,Vendor C,No
+AST-01560,CCTV Camera,Security Systems,T2,Baggage Claim,2024-12-20,16,Under Warranty,Internal IT,Yes
+AST-01561,Peripheral,Hardware,T2,Security Checkpoint,2018-07-25,94,Out of Warranty,Vendor A,No
+AST-01562,Baggage Scanner,Baggage Systems,T1,Check-in Hall,2023-03-17,38,Out of Warranty,Vendor B,Yes
+AST-01563,Payment Gateway,POS / Payment,CG,Cargo Office,2018-11-05,91,Out of Warranty,Vendor C,No
+AST-01564,Baggage Scanner,Baggage Systems,T2,Baggage Claim,2020-11-27,66,Out of Warranty,Vendor C,No
+AST-01565,Email Account,Email / Collaboration,DT,Check-in Hall,2021-07-06,58,Out of Warranty,OEM Support,No
+AST-01566,Check-in Kiosk,Self-Service Kiosk,T2,Retail Area,2025-01-23,15,Under Warranty,Vendor B,Yes
+AST-01567,Check-in Kiosk,Self-Service Kiosk,AO,IT Office,2020-01-24,76,Out of Warranty,Vendor B,No
+AST-01568,Switch,Network,T1,Check-in Hall,2024-04-16,24,Out of Warranty,Internal IT,Yes
+AST-01569,Scanner,Hardware,T2,Passport Control,2018-07-04,95,Out of Warranty,Vendor B,No
+AST-01570,Workflow App,Business Application,T2,Baggage Claim,2022-02-02,51,Out of Warranty,Vendor A,No
+AST-01571,Access Card Reader,Security Systems,T1,Passport Control,2019-09-01,81,Out of Warranty,Vendor A,No
+AST-01572,Router,Network,T1,Retail Area,2020-08-05,69,Out of Warranty,Internal IT,No
+AST-01573,Baggage Scanner,Baggage Systems,AO,Helpdesk Office,2025-05-07,11,Under Warranty,Vendor A,No
+AST-01574,Sorter Controller,Baggage Systems,AO,Helpdesk Office,2018-05-25,96,Out of Warranty,Vendor B,No
+AST-01575,Access Point,Network,CG,Warehouse,2021-01-18,64,Out of Warranty,Internal IT,Yes
+AST-01576,ERP Module,Business Application,DT,Arrival Hall,2019-09-22,80,Out of Warranty,Vendor B,Yes
+AST-01577,Desktop PC,Hardware,AO,Operations Room,2025-10-30,6,Under Warranty,Vendor A,Yes
+AST-01578,Storage Unit,Server / Database,T1,Departure Gates,2024-01-09,28,Under Warranty,Vendor A,No
+AST-01579,Access Role,Access Management,T2,Security Checkpoint,2019-05-29,84,Out of Warranty,Internal IT,No
+AST-01580,Desktop PC,Hardware,T1,Arrival Hall,2023-11-04,30,Under Warranty,Vendor A,Yes
+AST-01581,Baggage Belt Sensor,Baggage Systems,T1,Arrival Hall,2025-09-26,7,Under Warranty,Vendor A,No
+AST-01582,Access Card Reader,Security Systems,T2,Security Checkpoint,2024-03-04,26,Under Warranty,Vendor B,No
+AST-01583,Kiosk Printer,Self-Service Kiosk,AO,IT Office,2022-10-29,42,Under Warranty,Internal IT,No
+AST-01584,Backup System,Server / Database,T2,Security Checkpoint,2024-06-22,22,Under Warranty,Vendor C,No
+AST-01585,X-ray Workstation,Security Systems,AO,Server Room,2019-12-18,77,Out of Warranty,Vendor A,No
+AST-01586,Access Role,Access Management,T1,Retail Area,2023-05-20,35,Out of Warranty,Vendor B,No
+AST-01587,Scanner,Hardware,T2,Departure Gates,2020-03-20,74,Out of Warranty,Vendor C,Yes
+AST-01588,CCTV Camera,Security Systems,T1,Check-in Hall,2022-03-19,50,Out of Warranty,Internal IT,No
+AST-01589,Backup System,Server / Database,T2,Security Checkpoint,2025-11-02,6,Under Warranty,OEM Support,No
+AST-01590,X-ray Workstation,Security Systems,T2,Security Checkpoint,2019-03-14,86,Out of Warranty,Internal IT,No
+AST-01591,ERP Module,Business Application,AO,Helpdesk Office,2020-04-05,73,Out of Warranty,Vendor A,No
+AST-01592,User Account,Access Management,DT,Baggage Claim,2020-06-16,71,Out of Warranty,Internal IT,No
+AST-01593,Thin Client,Hardware,DT,Departure Gates,2020-02-17,75,Out of Warranty,Vendor A,Yes
+AST-01594,Payment Gateway,POS / Payment,T1,Departure Gates,2025-09-03,8,Under Warranty,OEM Support,No
+AST-01595,CCTV Camera,Security Systems,T1,Passport Control,2020-07-13,70,Out of Warranty,Vendor A,No
+AST-01596,Sorter Controller,Baggage Systems,AO,Operations Room,2025-01-03,16,Under Warranty,Vendor A,No
+AST-01597,ERP Module,Business Application,T1,Passport Control,2025-03-04,14,Under Warranty,Vendor B,No
+AST-01598,ERP Module,Business Application,T2,Departure Gates,2024-12-04,17,Under Warranty,Vendor B,No
+AST-01599,Collaboration App,Email / Collaboration,T2,Retail Area,2023-10-22,30,Under Warranty,OEM Support,No
+AST-01600,Bag Tag Printer,Printer,AO,IT Office,2022-05-23,47,Out of Warranty,OEM Support,No
+AST-01601,Access Card Reader,Security Systems,T1,Departure Gates,2025-06-07,10,Under Warranty,Vendor A,No
+AST-01602,Peripheral,Hardware,T1,Baggage Claim,2019-05-04,85,Out of Warranty,Vendor C,No
+AST-01603,Storage Unit,Server / Database,DT,Baggage Claim,2023-07-04,34,Out of Warranty,Vendor B,No
+AST-01604,Identity System,Access Management,AO,Server Room,2019-03-13,86,Out of Warranty,Vendor A,No
+AST-01605,FIDS Controller,Flight Information Display,AO,Helpdesk Office,2022-08-07,45,Out of Warranty,Vendor B,No
+AST-01606,Bag Tag Printer,Printer,T1,Passport Control,2022-02-14,51,Out of Warranty,Vendor A,No
+AST-01607,Storage Unit,Server / Database,T2,Security Checkpoint,2019-07-23,82,Out of Warranty,Internal IT,No
+AST-01608,Sorter Controller,Baggage Systems,T1,Check-in Hall,2020-09-22,68,Out of Warranty,Internal IT,Yes
+AST-01609,Desktop PC,Hardware,T2,Check-in Hall,2025-08-15,8,Under Warranty,Vendor A,Yes
+AST-01610,Check-in Kiosk,Self-Service Kiosk,T2,Check-in Hall,2018-02-24,99,Out of Warranty,Vendor C,No
+AST-01611,Storage Unit,Server / Database,AO,Server Room,2021-08-03,57,Out of Warranty,Vendor B,No
+AST-01612,Database Server,Server / Database,DT,Arrival Hall,2019-08-14,81,Out of Warranty,Internal IT,No
+AST-01613,Shared Mailbox,Email / Collaboration,AO,Operations Room,2023-06-28,34,Under Warranty,OEM Support,Yes
+AST-01614,Check-in Kiosk,Self-Service Kiosk,T1,Retail Area,2025-09-24,7,Under Warranty,Internal IT,Yes
+AST-01615,Airport App,Business Application,CG,Cargo Office,2018-11-16,90,Out of Warranty,OEM Support,No
+AST-01616,Peripheral,Hardware,T2,Baggage Claim,2021-10-25,54,Out of Warranty,Internal IT,No
+AST-01617,Backup System,Server / Database,AO,Helpdesk Office,2019-08-21,81,Out of Warranty,Vendor A,No
+AST-01618,Access Role,Access Management,DT,Arrival Hall,2023-02-09,39,Out of Warranty,Vendor A,Yes
+AST-01619,User Account,Access Management,AO,Operations Room,2023-06-26,34,Under Warranty,Internal IT,Yes
+AST-01620,Monitor,Hardware,DT,Departure Gates,2020-07-23,70,Out of Warranty,Vendor B,No
+AST-01621,Email Account,Email / Collaboration,T1,Retail Area,2022-08-08,45,Out of Warranty,Internal IT,No
+AST-01622,Media Player,Flight Information Display,T2,Check-in Hall,2018-08-25,93,Out of Warranty,Internal IT,Yes
+AST-01623,POS Terminal,POS / Payment,T1,Security Checkpoint,2018-04-29,97,Out of Warranty,Internal IT,Yes
+AST-01624,Shared Mailbox,Email / Collaboration,T2,Departure Gates,2024-05-18,23,Under Warranty,Vendor C,Yes
+AST-01625,Receipt Printer,POS / Payment,T1,Baggage Claim,2021-08-20,57,Out of Warranty,OEM Support,No
+AST-01626,Switch,Network,T2,Security Checkpoint,2022-08-24,44,Out of Warranty,Vendor A,Yes
+AST-01627,Receipt Printer,POS / Payment,AO,Helpdesk Office,2022-09-10,44,Under Warranty,Vendor B,No
+AST-01628,Email Account,Email / Collaboration,T2,Security Checkpoint,2022-02-17,51,Out of Warranty,Vendor C,Yes
+AST-01629,Collaboration App,Email / Collaboration,T1,Arrival Hall,2018-10-26,91,Out of Warranty,OEM Support,No
+AST-01630,Backup System,Server / Database,T1,Arrival Hall,2020-07-16,70,Out of Warranty,Vendor C,No
+AST-01631,Payment Gateway,POS / Payment,DT,Arrival Hall,2021-12-06,53,Out of Warranty,Internal IT,No
+AST-01632,FIDS Controller,Flight Information Display,T1,Security Checkpoint,2018-10-13,91,Out of Warranty,Vendor C,No
+AST-01633,Switch,Network,AO,IT Office,2020-10-06,67,Out of Warranty,Vendor C,Yes
+AST-01634,Switch,Network,T2,Baggage Claim,2025-08-11,8,Under Warranty,Vendor A,Yes
+AST-01635,Firewall,Network,CG,Warehouse,2024-10-16,18,Under Warranty,Internal IT,Yes
+AST-01636,Database Server,Server / Database,DT,Departure Gates,2021-11-06,54,Out of Warranty,Vendor A,Yes
+AST-01637,Storage Unit,Server / Database,DT,Departure Gates,2024-08-08,21,Under Warranty,OEM Support,No
+AST-01638,Thin Client,Hardware,DT,Departure Gates,2019-08-04,82,Out of Warranty,Vendor A,No
+AST-01639,Baggage Belt Sensor,Baggage Systems,AO,Server Room,2020-08-15,69,Out of Warranty,Vendor A,No
+AST-01640,X-ray Workstation,Security Systems,T2,Security Checkpoint,2019-12-03,78,Out of Warranty,Vendor B,No
+AST-01641,Baggage Scanner,Baggage Systems,DT,Check-in Hall,2023-08-28,32,Out of Warranty,Vendor B,No
+AST-01642,Airport App,Business Application,T2,Security Checkpoint,2023-01-09,40,Out of Warranty,Vendor A,No
+AST-01643,Media Player,Flight Information Display,T1,Passport Control,2018-03-20,98,Out of Warranty,Internal IT,No
+AST-01644,Kiosk Printer,Self-Service Kiosk,T1,Retail Area,2024-11-26,17,Under Warranty,OEM Support,Yes
+AST-01645,X-ray Workstation,Security Systems,T2,Arrival Hall,2022-06-20,47,Out of Warranty,OEM Support,No
+AST-01646,Identity System,Access Management,CG,Warehouse,2024-06-05,23,Under Warranty,Vendor C,No
+AST-01647,Database Server,Server / Database,T2,Baggage Claim,2021-12-19,53,Out of Warranty,Vendor B,No
+AST-01648,Monitor,Hardware,T2,Security Checkpoint,2024-11-01,18,Under Warranty,Internal IT,No
+AST-01649,CCTV Camera,Security Systems,AO,Operations Room,2025-02-20,14,Under Warranty,Vendor A,No
+AST-01650,FIDS Display,Flight Information Display,CG,Cargo Office,2023-09-25,31,Out of Warranty,Vendor C,No
+AST-01651,Access Card Reader,Security Systems,AO,Helpdesk Office,2021-03-18,62,Out of Warranty,OEM Support,No
+AST-01652,Backup System,Server / Database,T1,Retail Area,2022-01-02,52,Out of Warranty,Vendor B,No
+AST-01653,Firewall,Network,DT,Security Checkpoint,2020-06-04,71,Out of Warranty,Vendor A,No
+AST-01654,Payment Gateway,POS / Payment,AO,Operations Room,2023-10-11,31,Under Warranty,Vendor A,No
+AST-01655,Kiosk Printer,Self-Service Kiosk,T2,Retail Area,2022-09-16,44,Out of Warranty,Internal IT,Yes
+AST-01656,Database Server,Server / Database,T2,Check-in Hall,2020-08-09,69,Out of Warranty,Vendor A,No
+AST-01657,Desktop PC,Hardware,T2,Passport Control,2022-06-14,47,Out of Warranty,Internal IT,Yes
+AST-01658,Baggage Belt Sensor,Baggage Systems,T1,Security Checkpoint,2024-11-30,17,Under Warranty,OEM Support,No
+AST-01659,Bag Tag Printer,Printer,AO,Server Room,2020-07-03,70,Out of Warranty,Vendor B,No
+AST-01660,Baggage Belt Sensor,Baggage Systems,DT,Baggage Claim,2019-04-18,85,Out of Warranty,Internal IT,No
+AST-01661,POS Terminal,POS / Payment,T2,Arrival Hall,2018-04-25,97,Out of Warranty,Vendor C,No
+AST-01662,Baggage Belt Sensor,Baggage Systems,CG,Ramp Access,2019-03-04,87,Out of Warranty,Vendor C,Yes
+AST-01663,Media Player,Flight Information Display,DT,Security Checkpoint,2019-12-16,77,Out of Warranty,Vendor B,No
+AST-01664,FIDS Display,Flight Information Display,T1,Check-in Hall,2022-08-26,44,Out of Warranty,Vendor C,No
+AST-01665,Payment Gateway,POS / Payment,DT,Arrival Hall,2022-10-03,43,Out of Warranty,Vendor A,No
+AST-01666,Virtual Server,Server / Database,T2,Departure Gates,2023-07-25,33,Out of Warranty,Vendor A,No
+AST-01667,Access Card Reader,Security Systems,AO,Operations Room,2023-11-09,30,Under Warranty,Vendor C,No
+AST-01668,Network Cable,Network,T2,Retail Area,2021-11-22,54,Out of Warranty,Internal IT,No
+AST-01669,Payment Gateway,POS / Payment,DT,Check-in Hall,2021-07-08,58,Out of Warranty,Vendor B,Yes
+AST-01670,Identity System,Access Management,AO,IT Office,2018-11-29,90,Out of Warranty,Internal IT,Yes
+AST-01671,Network Cable,Network,T2,Security Checkpoint,2021-03-18,62,Out of Warranty,Vendor C,No
+AST-01672,FIDS Display,Flight Information Display,AO,Server Room,2021-11-23,54,Out of Warranty,Internal IT,No
+AST-01673,POS Terminal,POS / Payment,CG,Ramp Access,2023-09-11,32,Under Warranty,OEM Support,No
+AST-01674,Media Player,Flight Information Display,AO,Helpdesk Office,2018-07-18,94,Out of Warranty,Internal IT,No
+AST-01675,Media Player,Flight Information Display,T1,Arrival Hall,2022-07-13,46,Out of Warranty,Vendor B,No
+AST-01676,FIDS Display,Flight Information Display,DT,Security Checkpoint,2022-06-19,47,Out of Warranty,Vendor A,No
+AST-01677,Workflow App,Business Application,DT,Check-in Hall,2022-02-09,51,Out of Warranty,Internal IT,No
+AST-01678,Email Account,Email / Collaboration,T2,Security Checkpoint,2023-04-20,36,Out of Warranty,Vendor A,No
+AST-01679,Peripheral,Hardware,T2,Baggage Claim,2021-10-25,54,Out of Warranty,Vendor C,No
+AST-01680,Virtual Server,Server / Database,T1,Baggage Claim,2018-06-22,95,Out of Warranty,Internal IT,No
+AST-01681,POS Terminal,POS / Payment,T2,Retail Area,2018-12-01,90,Out of Warranty,Internal IT,No
+AST-01682,Access Role,Access Management,T2,Passport Control,2018-03-23,98,Out of Warranty,Vendor A,Yes
+AST-01683,Kiosk Printer,Self-Service Kiosk,T2,Arrival Hall,2023-03-19,37,Out of Warranty,OEM Support,No
+AST-01684,Reporting System,Business Application,T2,Departure Gates,2021-03-26,62,Out of Warranty,Vendor B,No
+AST-01685,Access Card Reader,Security Systems,T2,Retail Area,2019-12-18,77,Out of Warranty,OEM Support,No
+AST-01686,FIDS Controller,Flight Information Display,AO,Helpdesk Office,2024-08-06,21,Under Warranty,Vendor B,No
+AST-01687,Check-in Kiosk,Self-Service Kiosk,AO,Operations Room,2018-11-10,90,Out of Warranty,Vendor B,No
+AST-01688,Database Server,Server / Database,DT,Check-in Hall,2025-08-16,8,Under Warranty,Vendor C,No
+AST-01689,Baggage Scanner,Baggage Systems,T1,Passport Control,2021-03-05,62,Out of Warranty,Vendor A,No
+AST-01690,Baggage Scanner,Baggage Systems,T1,Security Checkpoint,2021-12-07,53,Out of Warranty,Vendor A,No
+AST-01691,Kiosk Printer,Self-Service Kiosk,T2,Check-in Hall,2021-01-25,64,Out of Warranty,Vendor A,No
+AST-01692,Baggage Belt Sensor,Baggage Systems,AO,IT Office,2018-09-05,93,Out of Warranty,Vendor B,No
+AST-01693,FIDS Controller,Flight Information Display,DT,Security Checkpoint,2025-06-16,10,Under Warranty,Internal IT,No
+AST-01694,Sorter Controller,Baggage Systems,T1,Arrival Hall,2018-04-21,97,Out of Warranty,Vendor B,Yes
+AST-01695,Baggage Belt Sensor,Baggage Systems,T2,Security Checkpoint,2022-03-14,50,Out of Warranty,Vendor B,Yes
+AST-01696,Sorter Controller,Baggage Systems,DT,Security Checkpoint,2020-06-12,71,Out of Warranty,Vendor A,No
+AST-01697,Baggage Belt Sensor,Baggage Systems,CG,Ramp Access,2021-11-16,54,Out of Warranty,Vendor A,No
+AST-01698,Access Point,Network,T2,Arrival Hall,2023-01-28,39,Under Warranty,Vendor B,Yes
+AST-01699,Office Printer,Printer,T2,Security Checkpoint,2025-06-30,10,Under Warranty,Vendor C,No
+AST-01700,Backup System,Server / Database,AO,IT Office,2020-03-07,74,Out of Warranty,Internal IT,No
+AST-01701,Backup System,Server / Database,DT,Arrival Hall,2022-11-08,42,Out of Warranty,Vendor C,Yes
+AST-01702,Shared Mailbox,Email / Collaboration,AO,IT Office,2018-05-07,97,Out of Warranty,Internal IT,No
+AST-01703,Office Printer,Printer,T1,Retail Area,2024-06-24,22,Under Warranty,Vendor C,No
+AST-01704,Receipt Printer,POS / Payment,DT,Check-in Hall,2021-04-07,61,Out of Warranty,Internal IT,No
+AST-01705,Payment Gateway,POS / Payment,T1,Departure Gates,2019-08-09,81,Out of Warranty,Vendor B,Yes
+AST-01706,Baggage Scanner,Baggage Systems,T2,Security Checkpoint,2021-10-20,55,Out of Warranty,Vendor C,No
+AST-01707,Virtual Server,Server / Database,DT,Security Checkpoint,2020-07-20,70,Out of Warranty,Internal IT,No
+AST-01708,FIDS Display,Flight Information Display,T1,Baggage Claim,2025-03-12,13,Under Warranty,Vendor B,Yes
+AST-01709,Peripheral,Hardware,T1,Retail Area,2022-05-14,48,Out of Warranty,Internal IT,Yes
+AST-01710,Airport App,Business Application,DT,Security Checkpoint,2024-03-17,25,Under Warranty,Internal IT,Yes
+AST-01711,Receipt Printer,POS / Payment,DT,Departure Gates,2018-09-22,92,Out of Warranty,Vendor A,No
+AST-01712,Check-in Kiosk,Self-Service Kiosk,AO,IT Office,2022-08-28,44,Out of Warranty,Vendor A,Yes
+AST-01713,Thin Client,Hardware,T1,Departure Gates,2021-03-31,61,Out of Warranty,Vendor A,No
+AST-01714,Email Account,Email / Collaboration,DT,Security Checkpoint,2018-11-28,90,Out of Warranty,Vendor C,No
+AST-01715,Firewall,Network,T1,Check-in Hall,2024-04-13,24,Under Warranty,Vendor B,No
+AST-01716,Email Account,Email / Collaboration,DT,Security Checkpoint,2020-11-13,66,Out of Warranty,Internal IT,Yes
+AST-01717,Backup System,Server / Database,T2,Arrival Hall,2020-11-05,66,Out of Warranty,Vendor A,No
+AST-01718,FIDS Display,Flight Information Display,T2,Arrival Hall,2019-02-18,87,Out of Warranty,OEM Support,No
+AST-01719,Access Card Reader,Security Systems,AO,Server Room,2019-08-22,81,Out of Warranty,Vendor C,No
+AST-01720,User Account,Access Management,T2,Departure Gates,2021-10-02,55,Out of Warranty,Vendor A,No
+AST-01721,Boarding Pass Printer,Printer,T2,Departure Gates,2020-06-20,71,Out of Warranty,OEM Support,Yes
+AST-01722,Boarding Pass Printer,Printer,T1,Baggage Claim,2021-04-08,61,Out of Warranty,Vendor A,No
+AST-01723,Access Role,Access Management,T2,Departure Gates,2020-09-19,68,Out of Warranty,OEM Support,No
+AST-01724,Backup System,Server / Database,T1,Check-in Hall,2023-08-05,33,Under Warranty,OEM Support,No
+AST-01725,Media Player,Flight Information Display,T2,Arrival Hall,2023-10-13,31,Under Warranty,Vendor A,Yes
+AST-01726,Kiosk Scanner,Self-Service Kiosk,T1,Security Checkpoint,2025-08-28,8,Under Warranty,Internal IT,Yes
+AST-01727,Baggage Scanner,Baggage Systems,DT,Departure Gates,2025-01-24,15,Under Warranty,Vendor A,No
+AST-01728,Monitor,Hardware,T1,Check-in Hall,2024-04-27,24,Under Warranty,Vendor B,No
+AST-01729,Check-in Kiosk,Self-Service Kiosk,T2,Security Checkpoint,2024-09-10,19,Under Warranty,Vendor C,No
+AST-01730,Kiosk Scanner,Self-Service Kiosk,T2,Passport Control,2023-08-13,33,Out of Warranty,Internal IT,Yes
+AST-01731,User Account,Access Management,T2,Baggage Claim,2022-01-09,52,Out of Warranty,Internal IT,No
+AST-01732,Airport App,Business Application,T1,Baggage Claim,2021-09-19,56,Out of Warranty,Internal IT,Yes
+AST-01733,Identity System,Access Management,DT,Check-in Hall,2025-10-04,6,Under Warranty,Internal IT,No
+AST-01734,Desktop PC,Hardware,T1,Check-in Hall,2025-01-12,15,Under Warranty,Vendor B,No
+AST-01735,Storage Unit,Server / Database,T2,Baggage Claim,2025-08-27,8,Under Warranty,Vendor C,No
+AST-01736,Virtual Server,Server / Database,T1,Security Checkpoint,2018-10-08,92,Out of Warranty,OEM Support,Yes
+AST-01737,Identity System,Access Management,T1,Baggage Claim,2019-04-09,85,Out of Warranty,Internal IT,No
+AST-01738,X-ray Workstation,Security Systems,T1,Passport Control,2023-06-23,34,Under Warranty,Vendor C,No
+AST-01739,User Account,Access Management,DT,Baggage Claim,2020-03-22,74,Out of Warranty,Vendor C,Yes
+AST-01740,CCTV Camera,Security Systems,DT,Check-in Hall,2021-01-31,63,Out of Warranty,Vendor C,Yes
+AST-01741,Receipt Printer,POS / Payment,T2,Security Checkpoint,2022-06-23,46,Out of Warranty,Vendor C,No
+AST-01742,CCTV Camera,Security Systems,T2,Passport Control,2024-12-04,17,Under Warranty,Vendor C,No
+AST-01743,Kiosk Scanner,Self-Service Kiosk,T2,Arrival Hall,2020-09-01,68,Out of Warranty,Vendor A,Yes
+AST-01744,FIDS Controller,Flight Information Display,T2,Passport Control,2024-10-21,18,Under Warranty,Vendor C,No
+AST-01745,Access Card Reader,Security Systems,T2,Arrival Hall,2020-03-04,74,Out of Warranty,Vendor C,No
+AST-01746,Thin Client,Hardware,T1,Retail Area,2020-12-07,65,Out of Warranty,Vendor B,Yes
+AST-01747,Access Role,Access Management,AO,IT Office,2018-03-05,99,Out of Warranty,Internal IT,No
+AST-01748,Email Account,Email / Collaboration,AO,Helpdesk Office,2019-07-25,82,Out of Warranty,Vendor B,No
+AST-01749,Shared Mailbox,Email / Collaboration,CG,Warehouse,2024-04-10,25,Under Warranty,Vendor A,No
+AST-01750,Database Server,Server / Database,AO,Server Room,2023-02-14,39,Under Warranty,Vendor B,Yes
+AST-01751,Baggage Belt Sensor,Baggage Systems,DT,Check-in Hall,2021-02-05,63,Out of Warranty,Internal IT,No
+AST-01752,FIDS Display,Flight Information Display,CG,Warehouse,2021-03-13,62,Out of Warranty,Vendor B,Yes
+AST-01753,FIDS Controller,Flight Information Display,AO,IT Office,2023-01-21,39,Out of Warranty,Vendor A,No
+AST-01754,Access Card Reader,Security Systems,T2,Arrival Hall,2025-03-20,13,Under Warranty,Internal IT,No
+AST-01755,Sorter Controller,Baggage Systems,T1,Security Checkpoint,2025-07-09,9,Under Warranty,OEM Support,No
+AST-01756,Media Player,Flight Information Display,T2,Arrival Hall,2025-05-10,11,Under Warranty,Vendor C,No
+AST-01757,Firewall,Network,T1,Arrival Hall,2019-08-29,81,Out of Warranty,Internal IT,No
+AST-01758,Access Point,Network,T2,Passport Control,2021-10-29,54,Out of Warranty,Vendor C,No
+AST-01759,Access Card Reader,Security Systems,T2,Passport Control,2023-03-23,37,Out of Warranty,Vendor C,Yes
+AST-01760,Scanner,Hardware,AO,IT Office,2021-11-26,53,Out of Warranty,Vendor A,No
+AST-01761,Baggage Scanner,Baggage Systems,DT,Security Checkpoint,2021-09-01,56,Out of Warranty,OEM Support,No
+AST-01762,Reporting System,Business Application,DT,Security Checkpoint,2021-06-18,59,Out of Warranty,OEM Support,No
+AST-01763,Virtual Server,Server / Database,T1,Baggage Claim,2020-07-11,70,Out of Warranty,Internal IT,No
+AST-01764,Shared Mailbox,Email / Collaboration,DT,Baggage Claim,2020-02-17,75,Out of Warranty,Vendor B,No
+AST-01765,CCTV Camera,Security Systems,T1,Departure Gates,2019-09-21,80,Out of Warranty,Vendor A,Yes
+AST-01766,Sorter Controller,Baggage Systems,T2,Passport Control,2024-05-04,24,Under Warranty,Vendor B,No
+AST-01767,Office Printer,Printer,T2,Security Checkpoint,2023-02-08,39,Out of Warranty,OEM Support,No
+AST-01768,Peripheral,Hardware,CG,Cargo Office,2025-05-09,11,Under Warranty,Internal IT,No
+AST-01769,Storage Unit,Server / Database,T1,Passport Control,2025-12-19,4,Under Warranty,Internal IT,Yes
+AST-01770,Database Server,Server / Database,T1,Security Checkpoint,2019-06-18,83,Out of Warranty,Vendor A,Yes
+AST-01771,Workflow App,Business Application,DT,Baggage Claim,2020-01-15,76,Out of Warranty,Vendor A,No
+AST-01772,Collaboration App,Email / Collaboration,T2,Baggage Claim,2019-09-30,80,Out of Warranty,Vendor B,No
+AST-01773,Identity System,Access Management,T1,Passport Control,2021-10-20,55,Out of Warranty,Internal IT,Yes
+AST-01774,Scanner,Hardware,DT,Departure Gates,2020-02-11,75,Out of Warranty,Vendor A,Yes
+AST-01775,Check-in Kiosk,Self-Service Kiosk,T2,Arrival Hall,2025-08-28,8,Under Warranty,Internal IT,No
+AST-01776,Network Cable,Network,AO,Server Room,2024-01-13,27,Under Warranty,Vendor A,No
+AST-01777,Workflow App,Business Application,AO,Helpdesk Office,2020-07-18,70,Out of Warranty,Vendor C,No
+AST-01778,Kiosk Scanner,Self-Service Kiosk,T2,Check-in Hall,2024-04-26,24,Under Warranty,Vendor C,No
+AST-01779,Kiosk Printer,Self-Service Kiosk,T1,Retail Area,2023-07-12,34,Under Warranty,Internal IT,No
+AST-01780,Boarding Pass Printer,Printer,DT,Departure Gates,2020-03-20,74,Out of Warranty,Internal IT,Yes
+AST-01781,Email Account,Email / Collaboration,T2,Baggage Claim,2018-07-30,94,Out of Warranty,Internal IT,No
+AST-01782,Kiosk Printer,Self-Service Kiosk,T1,Arrival Hall,2020-03-03,75,Out of Warranty,Vendor B,No
+AST-01783,Check-in Kiosk,Self-Service Kiosk,T1,Baggage Claim,2020-01-21,76,Out of Warranty,Vendor C,No
+AST-01784,X-ray Workstation,Security Systems,T2,Passport Control,2025-02-23,14,Under Warranty,Internal IT,No
+AST-01785,Access Card Reader,Security Systems,AO,Server Room,2022-03-08,50,Out of Warranty,Vendor B,No
+AST-01786,Scanner,Hardware,CG,Ramp Access,2020-02-03,75,Out of Warranty,Vendor A,No
+AST-01787,Database Server,Server / Database,T2,Security Checkpoint,2018-09-05,93,Out of Warranty,Vendor B,No
+AST-01788,Media Player,Flight Information Display,T2,Check-in Hall,2020-03-11,74,Out of Warranty,Vendor A,No
+AST-01789,Media Player,Flight Information Display,DT,Arrival Hall,2020-05-05,72,Out of Warranty,Vendor C,No
+AST-01790,Virtual Server,Server / Database,DT,Departure Gates,2025-05-04,12,Under Warranty,Vendor A,No
+AST-01791,Check-in Kiosk,Self-Service Kiosk,T2,Departure Gates,2022-05-30,47,Out of Warranty,Vendor C,No
+AST-01792,Thin Client,Hardware,T1,Departure Gates,2021-04-09,61,Out of Warranty,Internal IT,No
+AST-01793,Baggage Belt Sensor,Baggage Systems,DT,Departure Gates,2018-07-21,94,Out of Warranty,Vendor A,No
+AST-01794,Database Server,Server / Database,T1,Retail Area,2023-01-25,39,Out of Warranty,Vendor A,No
+AST-01795,Virtual Server,Server / Database,T2,Security Checkpoint,2022-06-05,47,Out of Warranty,Vendor B,No
+AST-01796,Receipt Printer,POS / Payment,DT,Security Checkpoint,2021-02-01,63,Out of Warranty,Vendor A,No
+AST-01797,Payment Gateway,POS / Payment,AO,IT Office,2018-03-17,98,Out of Warranty,OEM Support,No
+AST-01798,User Account,Access Management,DT,Security Checkpoint,2019-08-22,81,Out of Warranty,Internal IT,No
+AST-01799,Baggage Scanner,Baggage Systems,T1,Retail Area,2019-09-18,80,Out of Warranty,Vendor C,Yes
+AST-01800,Baggage Scanner,Baggage Systems,T2,Retail Area,2020-07-08,70,Out of Warranty,Internal IT,Yes

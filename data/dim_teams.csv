@@ -1,0 +1,8 @@
+﻿team_id,assigned_team,team_type
+TM01,IT Service Desk,Support
+TM02,IT Infrastructure,Infrastructure
+TM03,Network Operations,Infrastructure
+TM04,Business Applications,Applications
+TM05,Cybersecurity,Security
+TM06,Vendor Support,External
+TM07,Airport Systems,Applications

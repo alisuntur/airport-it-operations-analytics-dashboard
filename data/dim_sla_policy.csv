@@ -1,0 +1,5 @@
+﻿priority,sla_target_hours,first_response_target_minutes
+Low,24,240
+Medium,8,120
+High,4,60
+Critical,2,30

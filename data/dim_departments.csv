@@ -1,0 +1,13 @@
+﻿department_id,department,business_criticality
+D01,Airport Operations,Critical
+D02,Check-in Services,Critical
+D03,Security,Critical
+D04,Commercial & Retail,High
+D05,Parking Operations,Medium
+D06,Finance,Medium
+D07,Human Resources,Low
+D08,Technical Services,High
+D09,Lost & Found,Medium
+D10,VIP / CIP Services,High
+D11,Cargo Operations,High
+D12,Ground Handling Coordination,Critical

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest-tmp/
+pytest-cache-files-*/
+.streamlit/
+.venv/
+venv/
+.env
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+cv_project_text.txt
+linkedin_post.txt

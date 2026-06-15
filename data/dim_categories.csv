@@ -1,0 +1,61 @@
+﻿category_id,category,subcategory
+C01,Network,Wi-Fi issue
+C01,Network,LAN connection
+C01,Network,Network latency
+C01,Network,Switch port failure
+C01,Network,VPN access
+C02,Hardware,PC failure
+C02,Hardware,Monitor issue
+C02,Hardware,Scanner issue
+C02,Hardware,Keyboard/mouse
+C02,Hardware,Thin client failure
+C03,Printer,Boarding pass printer
+C03,Printer,Bag tag printer
+C03,Printer,Office printer
+C03,Printer,Paper jam
+C03,Printer,Toner issue
+C04,Access Management,Password reset
+C04,Access Management,Account lock
+C04,Access Management,Role permission
+C04,Access Management,New user request
+C04,Access Management,Shared folder access
+C05,Business Application,Application error
+C05,Business Application,Report delay
+C05,Business Application,Workflow issue
+C05,Business Application,Data mismatch
+C05,Business Application,License issue
+C06,POS / Payment,POS offline
+C06,POS / Payment,Receipt printer
+C06,POS / Payment,Payment timeout
+C06,POS / Payment,Transaction error
+C06,POS / Payment,Networked POS issue
+C07,Flight Information Display,Display offline
+C07,Flight Information Display,Incorrect flight info
+C07,Flight Information Display,Screen failure
+C07,Flight Information Display,Sync issue
+C07,Flight Information Display,Content update issue
+C08,Baggage Systems,Baggage belt sensor
+C08,Baggage Systems,Bag tag scan issue
+C08,Baggage Systems,Baggage screen issue
+C08,Baggage Systems,Sorter delay
+C08,Baggage Systems,Device offline
+C09,Security Systems,CCTV camera offline
+C09,Security Systems,Access card reader
+C09,Security Systems,X-ray workstation
+C09,Security Systems,Alarm panel
+C09,Security Systems,Badge system
+C10,Server / Database,Database timeout
+C10,Server / Database,Service unavailable
+C10,Server / Database,Backup warning
+C10,Server / Database,CPU/memory high
+C10,Server / Database,Storage warning
+C11,Email / Collaboration,Email access
+C11,Email / Collaboration,Calendar issue
+C11,Email / Collaboration,Shared mailbox
+C11,Email / Collaboration,Teams/meeting issue
+C11,Email / Collaboration,Attachment problem
+C12,Self-Service Kiosk,Kiosk offline
+C12,Self-Service Kiosk,Touchscreen issue
+C12,Self-Service Kiosk,Printer issue
+C12,Self-Service Kiosk,Scanner issue
+C12,Self-Service Kiosk,Application freeze
