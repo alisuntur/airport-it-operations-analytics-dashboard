@@ -3,6 +3,29 @@
 Python, Pandas, Streamlit ve Plotly kullanılarak hazırlanmış bir havalimanı IT
 operasyonları veri analizi projesidir.
 
+## Dashboard Görselleri
+
+### IT Operations Overview
+
+Yıllık ticket eğilimi, ticket durumları, temel KPI'lar ve kritik olayların genel
+görünümü.
+
+![IT Operations Overview](screenshots/operations-overview.png)
+
+### SLA & Service
+
+SLA gecikmeleri, departman bazlı çözüm süreleri, ilk yanıt performansı ve kök
+neden analizi.
+
+![SLA and Service Analysis](screenshots/sla-service-analysis.png)
+
+### Assets & Operational Impact
+
+Terminal iş yükü, varlık analizi, vendor sonuçları ve operasyonel etki
+göstergeleri.
+
+![Assets and Operational Impact](screenshots/assets-operational-impact.png)
+
 ## Proje Hakkında
 
 Bu projeyi lisans eğitimimin mezuniyet aşamasında, veri analizi alanında
@@ -211,6 +234,10 @@ portföy projesidir.
 |   |-- dim_sla_policy.csv
 |   |-- dim_teams.csv
 |   `-- dim_terminals.csv
+|-- screenshots/
+|   |-- operations-overview.png
+|   |-- sla-service-analysis.png
+|   `-- assets-operational-impact.png
 |-- requirements.txt
 `-- README.md
 ```
