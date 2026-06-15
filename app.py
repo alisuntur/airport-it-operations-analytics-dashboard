@@ -32,6 +32,8 @@ inject_styles()
 
 @st.cache_data(show_spinner=False)
 def get_ticket_data():
+    # Streamlit her filtre değişiminde dosyayı baştan çalıştırdığı için
+    # CSV'yi tekrar tekrar okumamak adına veriyi cache içinde tutuyorum.
     return load_data(DATA_PATH)
 
 
@@ -45,6 +47,8 @@ except DataValidationError as exc:
     st.stop()
 
 selected_filters = render_sidebar_filters(tickets)
+# Filtreyi sayfa seçilmeden önce uyguladığım için üç sayfa da aynı veri
+# kümesini kullanıyor ve sayfa geçişlerinde sonuçlar tutarlı kalıyor.
 filtered_tickets = apply_filters(tickets, selected_filters)
 
 pages = [

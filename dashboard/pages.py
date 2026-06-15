@@ -126,6 +126,8 @@ def render_sla_analysis(frame: pd.DataFrame) -> None:
     )
     render_insight(_service_insight(frame))
 
+    # Filtre sonucu ilgili veri kalmadığında Plotly'ye boş tablo göndermek
+    # yerine kullanıcıya açıklayıcı bir boş durum gösteriyorum.
     breached_exists = frame["sla_status"].eq("Breached").any()
     resolved_exists = (
         frame["status"].eq("Closed") & frame["resolution_hours"].notna()
@@ -346,6 +348,8 @@ def _impact_insight(frame: pd.DataFrame) -> str:
             "There are no resolved tickets in the selected records. / "
             "Seçilen kayıtlarda çözülmüş ticket bulunmuyor."
         )
+    # Bu değerler yalnız ilişkiyi özetler; tek başına neden-sonuç anlamına
+    # gelmediği için README'de de korelasyon olarak yorumlanıyor.
     passenger_corr = closed["passenger_volume_day"].corr(
         closed["resolution_hours"]
     )

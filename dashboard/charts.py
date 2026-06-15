@@ -39,6 +39,8 @@ TEAM_COLORS = [NAVY, CYAN, ORANGE, GREEN, GOLD, VIOLET, CORAL]
 def _style_figure(
     figure: go.Figure, *, height: int = 360, show_legend: bool = False
 ) -> go.Figure:
+    # Bütün grafiklerde aynı görünümü kullanmak için ortak ayarları tek
+    # fonksiyonda topladım.
     figure.update_layout(
         height=height,
         margin=dict(l=16, r=16, t=16, b=16),
@@ -78,6 +80,8 @@ def _style_figure(
 
 
 def monthly_ticket_trend(frame: pd.DataFrame) -> go.Figure:
+    # Grafik aylık ticket sayısını gösterirken tooltip içinde çözüm süresi ve
+    # SLA gecikmesi de görülebilsin diye üç metriği birlikte hazırlıyorum.
     monthly = (
         frame.groupby(["month", "month_name", "season"], as_index=False)
         .agg(
@@ -174,6 +178,8 @@ def status_distribution(frame: pd.DataFrame) -> go.Figure:
 
 
 def sla_breaches_by_category(frame: pd.DataFrame) -> go.Figure:
+    # Açık ticketların SLA sonucu henüz belli olmadığı için bu grafikte yalnız
+    # sonuçlanmış ticketları kullanıyorum.
     closed = frame.loc[frame["sla_status"].isin(["Met", "Breached"])]
     summary = (
         closed.groupby("category", as_index=False)
@@ -346,6 +352,8 @@ def escalation_by_level(frame: pd.DataFrame) -> go.Figure:
 
 
 def terminal_workload_matrix(frame: pd.DataFrame) -> go.Figure:
+    # Satırlarda terminalleri, sütunlarda departmanları göstermek için önce
+    # basit bir çapraz tablo oluşturuyorum.
     matrix = pd.crosstab(frame["terminal_name"], frame["department"])
     figure = px.imshow(
         matrix,
@@ -370,6 +378,8 @@ def terminal_workload_matrix(frame: pd.DataFrame) -> go.Figure:
 
 
 def passenger_volume_vs_resolution(frame: pd.DataFrame) -> go.Figure:
+    # 10.000 noktanın tamamı üst üste binebildiği için grafikte örneklem
+    # gösteriliyor. Trend hesabı aşağıda yine filtrelenmiş tüm veriyi kullanıyor.
     closed = _closed_sample(frame)
     figure = px.scatter(
         closed,
@@ -403,6 +413,8 @@ def passenger_volume_vs_resolution(frame: pd.DataFrame) -> go.Figure:
 
 
 def asset_age_vs_resolution(frame: pd.DataFrame) -> go.Figure:
+    # Yolcu yoğunluğu grafiğinde olduğu gibi burada da okunabilirlik için aynı
+    # sabit örnekleme yöntemini kullanıyorum.
     closed = _closed_sample(frame)
     figure = px.scatter(
         closed,
@@ -553,6 +565,8 @@ def _closed_sample(frame: pd.DataFrame, max_points: int = 2500) -> pd.DataFrame:
     ]
     if len(closed) <= max_points:
         return closed
+    # random_state sabit olduğu için uygulama her yenilendiğinde aynı noktalar
+    # seçiliyor ve grafik gereksiz yere değişmiyor.
     return closed.sample(max_points, random_state=42)
 
 
@@ -562,6 +576,8 @@ def _add_linear_trend(
     clean = frame[[x_column, y_column]].dropna()
     if len(clean) < 2 or clean[x_column].nunique() < 2:
         return
+    # Basit doğrusal eğilim çizgisi için birinci dereceden polinom kullanıyorum.
+    # Korelasyon değeri de ilişkinin yönünü ve gücünü hızlıca okumayı sağlıyor.
     slope, intercept = np.polyfit(clean[x_column], clean[y_column], 1)
     x_values = np.array([clean[x_column].min(), clean[x_column].max()])
     correlation = clean[x_column].corr(clean[y_column])

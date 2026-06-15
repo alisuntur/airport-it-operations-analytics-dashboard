@@ -160,6 +160,8 @@ def load_data(csv_path: str | Path) -> pd.DataFrame:
 
     frame = frame.loc[:, REQUIRED_COLUMNS].copy()
 
+    # CSV'den gelen kolonları başta standart tiplere çeviriyorum. Böylece
+    # grafik ve KPI fonksiyonlarında tekrar tekrar dönüşüm yapmam gerekmiyor.
     for column in TEXT_COLUMNS:
         frame[column] = frame[column].astype("string").str.strip()
     for column in DATE_COLUMNS:
@@ -198,6 +200,8 @@ def _validate_frame(frame: pd.DataFrame) -> None:
     if frame.loc[:, required_numeric].isna().any().any():
         problems.append("required numeric fields contain invalid or missing values")
 
+    # Kapalı ve aktif ticketların veri kuralları farklı olduğu için kontrollerde
+    # aynı maskeleri tekrar kullanıyorum.
     closed_mask = frame["status"].eq("Closed")
     active_mask = ~closed_mask
 
@@ -217,6 +221,8 @@ def _validate_frame(frame: pd.DataFrame) -> None:
     ).any():
         problems.append("closed_datetime cannot be earlier than opened_datetime")
 
+    # SLA etiketi hazır gelse de çözüm süresi ile hedef sürenin gerçekten
+    # birbiriyle uyumlu olup olmadığını ayrıca kontrol ediyorum.
     sla_mismatch = closed_mask & (
         (
             frame["resolution_hours"].le(frame["sla_target_hours"])
@@ -230,6 +236,7 @@ def _validate_frame(frame: pd.DataFrame) -> None:
     if sla_mismatch.any():
         problems.append("sla_status is inconsistent with target and resolution hours")
 
+    # İlk yanıt sonucu da benzer şekilde dakika değerlerinden doğrulanıyor.
     response_mismatch = (
         frame["first_response_minutes"].le(frame["first_response_target_minutes"])
         & frame["first_response_met"].ne("Yes")
@@ -273,6 +280,8 @@ def apply_filters(frame: pd.DataFrame, filters: FilterSelection) -> pd.DataFrame
         raise ValueError("start_date cannot be after end_date")
 
     start = pd.Timestamp(filters.start_date)
+    # Bitiş tarihini de filtreye dahil etmek için ertesi günün başlangıcına
+    # kadar olan kayıtları alıyorum.
     exclusive_end = pd.Timestamp(filters.end_date) + pd.Timedelta(days=1)
     mask = frame["opened_datetime"].ge(start) & frame["opened_datetime"].lt(
         exclusive_end
@@ -289,6 +298,8 @@ def apply_filters(frame: pd.DataFrame, filters: FilterSelection) -> pd.DataFrame
         ("season", filters.seasons),
         ("vendor", filters.vendors),
     )
+    # Boş bırakılan filtreler tüm değerleri kabul ediyor; seçim yapılanlarda
+    # ise yalnız seçilen kategoriler maskeye ekleniyor.
     for column, selected_values in selections:
         mask &= _selection_mask(frame[column], selected_values)
 
@@ -308,6 +319,8 @@ def calculate_kpis(frame: pd.DataFrame) -> KPIValues:
 
     closed_mask = frame["status"].eq("Closed")
     active_mask = ~closed_mask
+    # Açık ticketların SLA sonucu henüz kesinleşmediği için başarı oranına
+    # yalnız Met veya Breached sonucu olan kapalı kayıtları dahil ediyorum.
     sla_eligible_mask = closed_mask & frame["sla_status"].isin(["Met", "Breached"])
     sla_eligible_count = int(sla_eligible_mask.sum())
 
@@ -333,6 +346,8 @@ def calculate_kpis(frame: pd.DataFrame) -> KPIValues:
     escalated_count = int(frame["escalated"].eq("Yes").sum())
     escalation_rate = escalated_count / len(frame) * 100 if len(frame) else None
 
+    # Memnuniyet puanı ticket kapandıktan sonra oluştuğu için açık kayıtlardaki
+    # boş değerleri ortalamaya katmıyorum.
     satisfaction = frame.loc[
         closed_mask & frame["customer_satisfaction"].notna(),
         "customer_satisfaction",

@@ -501,6 +501,8 @@ def render_kpi_cards(cards: Iterable[tuple[str, str, str, str]]) -> None:
                 "</article>"
             )
         )
+    # st.html kullanınca kart yapısı Markdown tarafından kod bloğu olarak
+    # yorumlanmadan doğrudan HTML olarak gösteriliyor.
     st.html('<section class="metric-grid">' + "".join(card_html) + "</section>")
 
 
@@ -602,6 +604,8 @@ def render_empty_state(message: str) -> None:
 
 
 def render_ticket_table(frame: pd.DataFrame, *, key: str) -> None:
+    # Ana tabloda 53 kolon var. Detay ekranında okunabilirliği korumak için
+    # analiz sırasında en sık ihtiyaç duyulan kolonları seçiyorum.
     columns = [
         "ticket_id",
         "opened_datetime",
