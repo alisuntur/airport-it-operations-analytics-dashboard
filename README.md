@@ -1,5 +1,64 @@
 # Airport IT Operations Analytics Dashboard
 
+**Data analytics portfolio | Python · Pandas · Streamlit · Plotly**
+
+[English overview](#english-overview) · [Türkçe](#proje-hakkında) · [Dashboard](#dashboard-görselleri) · [Kurulum](#kurulum-ve-çalıştırma)
+
+## English overview
+
+An interactive IT service analytics dashboard designed around a simulated airport operations scenario. It transforms 10,000 synthetic tickets (53 fields, covering 2025) into operational KPIs and decision-support visualizations. The dataset does not represent any actual airport or company.
+
+### Business questions and reported findings
+
+| Business question | Reported result on the synthetic dataset |
+|---|---|
+| How large is the service workload? | 10,000 tickets; 8,205 closed and 1,795 active |
+| How often is the resolution SLA met? | 76.75% of closed tickets with a recorded SLA outcome |
+| How quickly are tickets resolved? | Mean resolution time: 12.76 hours for closed tickets |
+| How often is the first-response target met? | 87.15% |
+| Which categories warrant SLA review? | Server / Database: 41.33% breach rate; Baggage Systems: 39.01% |
+
+These are previously reported descriptive results, not independently recalculated in this documentation revision. They illustrate a simulated business case, not real operational performance.
+
+### Analytics workflow and architecture
+
+```mermaid
+flowchart LR
+    A[CSV ticket dataset] --> B[Load and type conversion]
+    B --> C[Schema and consistency checks]
+    C --> D[Cached validated data]
+    D --> E[Shared dashboard filters]
+    E --> F[KPI calculations]
+    E --> G[Plotly charts]
+    F --> H[Streamlit dashboard]
+    G --> H
+```
+
+- `app.py`: application entry point, cached loading, navigation and shared filters.
+- `dashboard/data.py`: required-column checks, type conversion, business-rule validation, filter models and KPI calculations.
+- `dashboard/pages.py`, `charts.py` and `ui.py`: dashboard presentation and interaction.
+- `data/`: main CSV and supporting dimension tables.
+
+### Quick start
+
+Run from the repository root with Python 3.11+:
+
+```bash
+python -m venv .venv
+# Linux/macOS
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+Windows PowerShell instructions are in the Turkish setup section below. Streamlit normally serves the application on http://localhost:8501.
+
+### Scope and next steps
+
+This is a descriptive analytics application, not a real-time ticket platform or a predictive ML system. Correlations do not establish causation; simulated costs and operational impacts depend on dataset assumptions. Proposed next steps include PostgreSQL and SQL-based analytics, reproducible data-quality tests, a Power BI report and a time-aware SLA prediction experiment with leakage controls.
+
+## Türkçe dokümantasyon
+
 Python, Pandas, Streamlit ve Plotly kullanılarak hazırlanmış bir havalimanı IT
 operasyonları veri analizi projesidir.
 
@@ -272,4 +331,4 @@ streamlit run app.py
 
 ## Lisans
 
-Bu proje MIT Lisansı ile paylaşılmaktadır.
+Mevcut proje dokümantasyonunda MIT lisansı belirtilmektedir. Lisans koşulları için varsa repodaki LICENSE dosyasına bakın.
