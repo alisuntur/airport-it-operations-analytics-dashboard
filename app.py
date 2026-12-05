@@ -1,6 +1,7 @@
 """Airport IT Ticket Analytics Dashboard entry point."""
 
 from pathlib import Path
+import os
 
 import streamlit as st
 
@@ -26,6 +27,22 @@ st.set_page_config(
         )
     },
 )
+
+# Public synthetic demo by default; private deployments must explicitly enable OIDC.
+if os.environ.get("AIRPORT_REQUIRE_LOGIN", "0") == "1":
+    if not st.user.is_logged_in:
+        st.title("Airport IT Analytics")
+        if st.button("Sign in"):
+            st.login()
+        st.stop()
+    allowed = {email.strip().lower() for email in os.environ.get("AIRPORT_ALLOWED_EMAILS", "").split(",") if email.strip()}
+    if not allowed or str(st.user.get("email", "")).lower() not in allowed or st.user.get("email_verified") is not True:
+        st.error("Access denied.")
+        if st.button("Sign out"):
+            st.logout()
+        st.stop()
+    if st.sidebar.button("Sign out"):
+        st.logout()
 
 inject_styles()
 

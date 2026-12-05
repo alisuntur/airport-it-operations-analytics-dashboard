@@ -332,3 +332,6 @@ streamlit run app.py
 ## Lisans
 
 Mevcut proje dokümantasyonunda MIT lisansı belirtilmektedir. Lisans koşulları için varsa repodaki LICENSE dosyasına bakın.
+
+## Optional private deployment
+Set `AIRPORT_REQUIRE_LOGIN=1` and `AIRPORT_ALLOWED_EMAILS` to comma-separated permitted addresses. Configure Streamlit OIDC `[auth]` secrets in `.streamlit/secrets.toml` (redirect_uri, cookie_secret, client_id, client_secret, server_metadata_url). Never commit credentials. The provider must supply a verified email claim; missing/unverified claims are denied. Public synthetic demo remains the default; this does not protect CSV files already published in the repo. Test login, denial and logout before deployment.
